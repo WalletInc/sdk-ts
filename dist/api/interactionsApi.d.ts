@@ -21,6 +21,7 @@ import { WTGuestCreatePaymentIntentResponse } from '../model/wTGuestCreatePaymen
 import { WTGuestDonationRequest } from '../model/wTGuestDonationRequest';
 import { WTGuestOrderReceipt } from '../model/wTGuestOrderReceipt';
 import { WTPrizeGameActivePromotion } from '../model/wTPrizeGameActivePromotion';
+import { WTPrizeGameActiveRequest } from '../model/wTPrizeGameActiveRequest';
 import { WTPrizeGamePlayRequest } from '../model/wTPrizeGamePlayRequest';
 import { WTPrizeGamePlayResult } from '../model/wTPrizeGamePlayResult';
 import { WTPrizeGameType } from '../model/wTPrizeGameType';
@@ -116,6 +117,14 @@ export declare class InteractionsApi {
         body: Array<DynamicVoucher>;
     }>;
     fetchActivePrizeGamePromotion(merchantID: string, gameType: WTPrizeGameType, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: WTPrizeGameActivePromotion;
+    }>;
+    fetchActivePrizeGamePromotionForGuest(merchantID: string, wTPrizeGameActiveRequest: WTPrizeGameActiveRequest, options?: {
         headers: {
             [name: string]: string;
         };

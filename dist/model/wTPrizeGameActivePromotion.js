@@ -30,6 +30,21 @@ WTPrizeGameActivePromotion.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "sponsorLegalName",
+        "baseName": "sponsorLegalName",
+        "type": "any"
+    },
+    {
+        "name": "sponsorAddress",
+        "baseName": "sponsorAddress",
+        "type": "any"
+    },
+    {
+        "name": "sponsorState",
+        "baseName": "sponsorState",
+        "type": "any"
+    },
+    {
         "name": "title",
         "baseName": "title",
         "type": "any"
@@ -55,6 +70,11 @@ WTPrizeGameActivePromotion.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "timeZone",
+        "baseName": "timeZone",
+        "type": "any"
+    },
+    {
         "name": "perGuestPlayLimit",
         "baseName": "perGuestPlayLimit",
         "type": "any"
@@ -65,8 +85,23 @@ WTPrizeGameActivePromotion.attributeTypeMap = [
         "type": "WTPrizeGamePlayLimitPeriod"
     },
     {
+        "name": "playsRemaining",
+        "baseName": "playsRemaining",
+        "type": "any"
+    },
+    {
         "name": "prizes",
         "baseName": "prizes",
+        "type": "any"
+    },
+    {
+        "name": "items",
+        "baseName": "items",
+        "type": "any"
+    },
+    {
+        "name": "excludedStates",
+        "baseName": "excludedStates",
         "type": "any"
     },
     {

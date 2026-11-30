@@ -494,6 +494,8 @@ export * from './wTPosMachineCreateParams';
 export * from './wTPosMachineUpdateParams';
 export * from './wTPrivacyRequestChannel';
 export * from './wTPrizeGameActivePromotion';
+export * from './wTPrizeGameActiveRequest';
+export * from './wTPrizeGameItem';
 export * from './wTPrizeGamePlayLimitPeriod';
 export * from './wTPrizeGamePlayRequest';
 export * from './wTPrizeGamePlayResult';
@@ -501,8 +503,12 @@ export * from './wTPrizeGamePlayResultOutcome';
 export * from './wTPrizeGamePlayResultPrize';
 export * from './wTPrizeGameTrigger';
 export * from './wTPrizeGameType';
+export * from './wTPrizeItemRules';
 export * from './wTPrizePromotion';
 export * from './wTPrizePromotionCreateParams';
+export * from './wTPrizePromotionItem';
+export * from './wTPrizePromotionItemCreateParams';
+export * from './wTPrizePromotionLargePoolStates';
 export * from './wTPrizePromotionPrizeTier';
 export * from './wTPrizePromotionUpdateParams';
 export * from './wTProductCreateParams';
@@ -608,6 +614,7 @@ export * from './wTWalletConfigurationSaveWalletRecordDonationLabel';
 export * from './wTWalletConfigurationSaveWalletRecordGooglePassStyle';
 export * from './wTWalletConfigurationSaveWalletRecordPassBrandKit';
 export * from './wTWalletConfigurationSaveWalletRecordSmsOptInSourceID';
+export * from './wTWalletCornerStyle';
 export * from './wTWalletHeaderStyle';
 export * from './wTWalletItemRedemption';
 export * from './wTWalletObjectPrefixCounts';
@@ -1137,6 +1144,8 @@ import { WTPosMachineCreateParams } from './wTPosMachineCreateParams';
 import { WTPosMachineUpdateParams } from './wTPosMachineUpdateParams';
 import { WTPrivacyRequestChannel } from './wTPrivacyRequestChannel';
 import { WTPrizeGameActivePromotion } from './wTPrizeGameActivePromotion';
+import { WTPrizeGameActiveRequest } from './wTPrizeGameActiveRequest';
+import { WTPrizeGameItem } from './wTPrizeGameItem';
 import { WTPrizeGamePlayLimitPeriod } from './wTPrizeGamePlayLimitPeriod';
 import { WTPrizeGamePlayRequest } from './wTPrizeGamePlayRequest';
 import { WTPrizeGamePlayResult } from './wTPrizeGamePlayResult';
@@ -1144,8 +1153,12 @@ import { WTPrizeGamePlayResultOutcome } from './wTPrizeGamePlayResultOutcome';
 import { WTPrizeGamePlayResultPrize } from './wTPrizeGamePlayResultPrize';
 import { WTPrizeGameTrigger } from './wTPrizeGameTrigger';
 import { WTPrizeGameType } from './wTPrizeGameType';
+import { WTPrizeItemRules } from './wTPrizeItemRules';
 import { WTPrizePromotion } from './wTPrizePromotion';
 import { WTPrizePromotionCreateParams } from './wTPrizePromotionCreateParams';
+import { WTPrizePromotionItem } from './wTPrizePromotionItem';
+import { WTPrizePromotionItemCreateParams } from './wTPrizePromotionItemCreateParams';
+import { WTPrizePromotionLargePoolStates } from './wTPrizePromotionLargePoolStates';
 import { WTPrizePromotionPrizeTier } from './wTPrizePromotionPrizeTier';
 import { WTPrizePromotionUpdateParams } from './wTPrizePromotionUpdateParams';
 import { WTProductCreateParams } from './wTProductCreateParams';
@@ -1251,6 +1264,7 @@ import { WTWalletConfigurationSaveWalletRecordDonationLabel } from './wTWalletCo
 import { WTWalletConfigurationSaveWalletRecordGooglePassStyle } from './wTWalletConfigurationSaveWalletRecordGooglePassStyle';
 import { WTWalletConfigurationSaveWalletRecordPassBrandKit } from './wTWalletConfigurationSaveWalletRecordPassBrandKit';
 import { WTWalletConfigurationSaveWalletRecordSmsOptInSourceID } from './wTWalletConfigurationSaveWalletRecordSmsOptInSourceID';
+import { WTWalletCornerStyle } from './wTWalletCornerStyle';
 import { WTWalletHeaderStyle } from './wTWalletHeaderStyle';
 import { WTWalletItemRedemption } from './wTWalletItemRedemption';
 import { WTWalletObjectPrefixCounts } from './wTWalletObjectPrefixCounts';
@@ -1789,6 +1803,8 @@ let typeMap: {[index: string]: any} = {
     "WTPosMachineUpdateParams": WTPosMachineUpdateParams,
     "WTPrivacyRequestChannel": WTPrivacyRequestChannel,
     "WTPrizeGameActivePromotion": WTPrizeGameActivePromotion,
+    "WTPrizeGameActiveRequest": WTPrizeGameActiveRequest,
+    "WTPrizeGameItem": WTPrizeGameItem,
     "WTPrizeGamePlayLimitPeriod": WTPrizeGamePlayLimitPeriod,
     "WTPrizeGamePlayRequest": WTPrizeGamePlayRequest,
     "WTPrizeGamePlayResult": WTPrizeGamePlayResult,
@@ -1796,8 +1812,12 @@ let typeMap: {[index: string]: any} = {
     "WTPrizeGamePlayResultPrize": WTPrizeGamePlayResultPrize,
     "WTPrizeGameTrigger": WTPrizeGameTrigger,
     "WTPrizeGameType": WTPrizeGameType,
+    "WTPrizeItemRules": WTPrizeItemRules,
     "WTPrizePromotion": WTPrizePromotion,
     "WTPrizePromotionCreateParams": WTPrizePromotionCreateParams,
+    "WTPrizePromotionItem": WTPrizePromotionItem,
+    "WTPrizePromotionItemCreateParams": WTPrizePromotionItemCreateParams,
+    "WTPrizePromotionLargePoolStates": WTPrizePromotionLargePoolStates,
     "WTPrizePromotionPrizeTier": WTPrizePromotionPrizeTier,
     "WTPrizePromotionUpdateParams": WTPrizePromotionUpdateParams,
     "WTProductCreateParams": WTProductCreateParams,
@@ -1903,6 +1923,7 @@ let typeMap: {[index: string]: any} = {
     "WTWalletConfigurationSaveWalletRecordGooglePassStyle": WTWalletConfigurationSaveWalletRecordGooglePassStyle,
     "WTWalletConfigurationSaveWalletRecordPassBrandKit": WTWalletConfigurationSaveWalletRecordPassBrandKit,
     "WTWalletConfigurationSaveWalletRecordSmsOptInSourceID": WTWalletConfigurationSaveWalletRecordSmsOptInSourceID,
+    "WTWalletCornerStyle": WTWalletCornerStyle,
     "WTWalletHeaderStyle": WTWalletHeaderStyle,
     "WTWalletItemRedemption": WTWalletItemRedemption,
     "WTWalletObjectPrefixCounts": WTWalletObjectPrefixCounts,

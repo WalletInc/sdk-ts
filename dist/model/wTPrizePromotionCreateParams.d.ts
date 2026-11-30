@@ -1,18 +1,26 @@
 import { WTPrizeGamePlayLimitPeriod } from './wTPrizeGamePlayLimitPeriod';
 import { WTPrizeGameTrigger } from './wTPrizeGameTrigger';
 import { WTPrizeGameType } from './wTPrizeGameType';
+import { WTPrizePromotionLargePoolStates } from './wTPrizePromotionLargePoolStates';
 export declare class WTPrizePromotionCreateParams extends null<String, any> {
     'gameType': WTPrizeGameType;
     'title': any | null;
-    'winOdds': any | null;
-    'prizeTiers': any | null;
-    'perGuestPlayLimit': number;
+    'winOdds'?: any | null;
+    'prizeTiers'?: any | null;
+    'items'?: any | null;
+    'noRestrictedItemsAttested'?: any | null;
+    'sponsorTermsAccepted'?: any | null;
+    'sponsorLegalName'?: any | null;
+    'perGuestPlayLimit': any | null;
     'playLimitPeriod': WTPrizeGamePlayLimitPeriod;
-    'startDate': Date;
-    'endDate': Date;
+    'startDate': any | null;
+    'endDate': any | null;
+    'timeZone'?: any | null;
     'triggerType': WTPrizeGameTrigger;
     'minimumAge'?: any | null;
-    'registrationAttested'?: boolean;
+    'registrationAttested'?: any | null;
+    'largePoolStates'?: WTPrizePromotionLargePoolStates;
+    'floridaNewYorkRegistrationAttested'?: any | null;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

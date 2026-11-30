@@ -4,6 +4,7 @@ import { WTAdvertisementCredit } from '../model/wTAdvertisementCredit';
 import { WTAdvertisementCreditCreateParams } from '../model/wTAdvertisementCreditCreateParams';
 import { WTAdvertisementCreditScan } from '../model/wTAdvertisementCreditScan';
 import { WTAdvertisementCreditUpdateParams } from '../model/wTAdvertisementCreditUpdateParams';
+import { WTPrizeItemRules } from '../model/wTPrizeItemRules';
 import { WTPrizePromotion } from '../model/wTPrizePromotion';
 import { WTPrizePromotionCreateParams } from '../model/wTPrizePromotionCreateParams';
 import { WTPrizePromotionUpdateParams } from '../model/wTPrizePromotionUpdateParams';
@@ -79,6 +80,14 @@ export declare class PrizesApi {
     }): Promise<{
         response: http.IncomingMessage;
         body: Array<WTAdvertisementCredit>;
+    }>;
+    fetchPrizeItemRules(options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: WTPrizeItemRules;
     }>;
     fetchPrizePromotions(options?: {
         headers: {

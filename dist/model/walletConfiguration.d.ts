@@ -3,11 +3,17 @@ import { WTWalletConfigurationSaveWalletRecordDonationLabel } from './wTWalletCo
 import { WTWalletConfigurationSaveWalletRecordGooglePassStyle } from './wTWalletConfigurationSaveWalletRecordGooglePassStyle';
 import { WTWalletConfigurationSaveWalletRecordPassBrandKit } from './wTWalletConfigurationSaveWalletRecordPassBrandKit';
 import { WTWalletConfigurationSaveWalletRecordSmsOptInSourceID } from './wTWalletConfigurationSaveWalletRecordSmsOptInSourceID';
+import { WTWalletCornerStyle } from './wTWalletCornerStyle';
 import { WTWalletHeaderStyle } from './wTWalletHeaderStyle';
 export declare class WalletConfiguration extends null<String, any> {
     'headerBackgroundColor': any | null;
     'headerButtonColor': any | null;
     'headerStyle'?: WTWalletHeaderStyle;
+    'pageBackgroundColor'?: any | null;
+    'cardBackgroundColor'?: any | null;
+    'cardTextColor'?: any | null;
+    'accentColor'?: any | null;
+    'cornerStyle'?: WTWalletCornerStyle;
     'leftMenuHeaderBackgroundColor': any | null;
     'leftMenuHeaderFontColor': any | null;
     'leftMenuSectionBackgroundColor': any | null;

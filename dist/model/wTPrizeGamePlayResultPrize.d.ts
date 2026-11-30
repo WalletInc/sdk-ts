@@ -1,4 +1,7 @@
 export declare class WTPrizeGamePlayResultPrize {
+    'claimByDate'?: any | null;
+    'claimTerms'?: any | null;
+    'itemID'?: any | null;
     'title'?: any | null;
     'scanID': any | null;
     'advertisementCreditID': any | null;

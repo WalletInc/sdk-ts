@@ -509,6 +509,8 @@ __exportStar(require("./wTPosMachineCreateParams"), exports);
 __exportStar(require("./wTPosMachineUpdateParams"), exports);
 __exportStar(require("./wTPrivacyRequestChannel"), exports);
 __exportStar(require("./wTPrizeGameActivePromotion"), exports);
+__exportStar(require("./wTPrizeGameActiveRequest"), exports);
+__exportStar(require("./wTPrizeGameItem"), exports);
 __exportStar(require("./wTPrizeGamePlayLimitPeriod"), exports);
 __exportStar(require("./wTPrizeGamePlayRequest"), exports);
 __exportStar(require("./wTPrizeGamePlayResult"), exports);
@@ -516,8 +518,12 @@ __exportStar(require("./wTPrizeGamePlayResultOutcome"), exports);
 __exportStar(require("./wTPrizeGamePlayResultPrize"), exports);
 __exportStar(require("./wTPrizeGameTrigger"), exports);
 __exportStar(require("./wTPrizeGameType"), exports);
+__exportStar(require("./wTPrizeItemRules"), exports);
 __exportStar(require("./wTPrizePromotion"), exports);
 __exportStar(require("./wTPrizePromotionCreateParams"), exports);
+__exportStar(require("./wTPrizePromotionItem"), exports);
+__exportStar(require("./wTPrizePromotionItemCreateParams"), exports);
+__exportStar(require("./wTPrizePromotionLargePoolStates"), exports);
 __exportStar(require("./wTPrizePromotionPrizeTier"), exports);
 __exportStar(require("./wTPrizePromotionUpdateParams"), exports);
 __exportStar(require("./wTProductCreateParams"), exports);
@@ -623,6 +629,7 @@ __exportStar(require("./wTWalletConfigurationSaveWalletRecordDonationLabel"), ex
 __exportStar(require("./wTWalletConfigurationSaveWalletRecordGooglePassStyle"), exports);
 __exportStar(require("./wTWalletConfigurationSaveWalletRecordPassBrandKit"), exports);
 __exportStar(require("./wTWalletConfigurationSaveWalletRecordSmsOptInSourceID"), exports);
+__exportStar(require("./wTWalletCornerStyle"), exports);
 __exportStar(require("./wTWalletHeaderStyle"), exports);
 __exportStar(require("./wTWalletItemRedemption"), exports);
 __exportStar(require("./wTWalletObjectPrefixCounts"), exports);
@@ -1138,6 +1145,8 @@ const wTPosMachineCreateParams_1 = require("./wTPosMachineCreateParams");
 const wTPosMachineUpdateParams_1 = require("./wTPosMachineUpdateParams");
 const wTPrivacyRequestChannel_1 = require("./wTPrivacyRequestChannel");
 const wTPrizeGameActivePromotion_1 = require("./wTPrizeGameActivePromotion");
+const wTPrizeGameActiveRequest_1 = require("./wTPrizeGameActiveRequest");
+const wTPrizeGameItem_1 = require("./wTPrizeGameItem");
 const wTPrizeGamePlayLimitPeriod_1 = require("./wTPrizeGamePlayLimitPeriod");
 const wTPrizeGamePlayRequest_1 = require("./wTPrizeGamePlayRequest");
 const wTPrizeGamePlayResult_1 = require("./wTPrizeGamePlayResult");
@@ -1145,8 +1154,12 @@ const wTPrizeGamePlayResultOutcome_1 = require("./wTPrizeGamePlayResultOutcome")
 const wTPrizeGamePlayResultPrize_1 = require("./wTPrizeGamePlayResultPrize");
 const wTPrizeGameTrigger_1 = require("./wTPrizeGameTrigger");
 const wTPrizeGameType_1 = require("./wTPrizeGameType");
+const wTPrizeItemRules_1 = require("./wTPrizeItemRules");
 const wTPrizePromotion_1 = require("./wTPrizePromotion");
 const wTPrizePromotionCreateParams_1 = require("./wTPrizePromotionCreateParams");
+const wTPrizePromotionItem_1 = require("./wTPrizePromotionItem");
+const wTPrizePromotionItemCreateParams_1 = require("./wTPrizePromotionItemCreateParams");
+const wTPrizePromotionLargePoolStates_1 = require("./wTPrizePromotionLargePoolStates");
 const wTPrizePromotionPrizeTier_1 = require("./wTPrizePromotionPrizeTier");
 const wTPrizePromotionUpdateParams_1 = require("./wTPrizePromotionUpdateParams");
 const wTProductCreateParams_1 = require("./wTProductCreateParams");
@@ -1252,6 +1265,7 @@ const wTWalletConfigurationSaveWalletRecordDonationLabel_1 = require("./wTWallet
 const wTWalletConfigurationSaveWalletRecordGooglePassStyle_1 = require("./wTWalletConfigurationSaveWalletRecordGooglePassStyle");
 const wTWalletConfigurationSaveWalletRecordPassBrandKit_1 = require("./wTWalletConfigurationSaveWalletRecordPassBrandKit");
 const wTWalletConfigurationSaveWalletRecordSmsOptInSourceID_1 = require("./wTWalletConfigurationSaveWalletRecordSmsOptInSourceID");
+const wTWalletCornerStyle_1 = require("./wTWalletCornerStyle");
 const wTWalletHeaderStyle_1 = require("./wTWalletHeaderStyle");
 const wTWalletItemRedemption_1 = require("./wTWalletItemRedemption");
 const wTWalletObjectPrefixCounts_1 = require("./wTWalletObjectPrefixCounts");
@@ -1786,6 +1800,8 @@ let typeMap = {
     "WTPosMachineUpdateParams": wTPosMachineUpdateParams_1.WTPosMachineUpdateParams,
     "WTPrivacyRequestChannel": wTPrivacyRequestChannel_1.WTPrivacyRequestChannel,
     "WTPrizeGameActivePromotion": wTPrizeGameActivePromotion_1.WTPrizeGameActivePromotion,
+    "WTPrizeGameActiveRequest": wTPrizeGameActiveRequest_1.WTPrizeGameActiveRequest,
+    "WTPrizeGameItem": wTPrizeGameItem_1.WTPrizeGameItem,
     "WTPrizeGamePlayLimitPeriod": wTPrizeGamePlayLimitPeriod_1.WTPrizeGamePlayLimitPeriod,
     "WTPrizeGamePlayRequest": wTPrizeGamePlayRequest_1.WTPrizeGamePlayRequest,
     "WTPrizeGamePlayResult": wTPrizeGamePlayResult_1.WTPrizeGamePlayResult,
@@ -1793,8 +1809,12 @@ let typeMap = {
     "WTPrizeGamePlayResultPrize": wTPrizeGamePlayResultPrize_1.WTPrizeGamePlayResultPrize,
     "WTPrizeGameTrigger": wTPrizeGameTrigger_1.WTPrizeGameTrigger,
     "WTPrizeGameType": wTPrizeGameType_1.WTPrizeGameType,
+    "WTPrizeItemRules": wTPrizeItemRules_1.WTPrizeItemRules,
     "WTPrizePromotion": wTPrizePromotion_1.WTPrizePromotion,
     "WTPrizePromotionCreateParams": wTPrizePromotionCreateParams_1.WTPrizePromotionCreateParams,
+    "WTPrizePromotionItem": wTPrizePromotionItem_1.WTPrizePromotionItem,
+    "WTPrizePromotionItemCreateParams": wTPrizePromotionItemCreateParams_1.WTPrizePromotionItemCreateParams,
+    "WTPrizePromotionLargePoolStates": wTPrizePromotionLargePoolStates_1.WTPrizePromotionLargePoolStates,
     "WTPrizePromotionPrizeTier": wTPrizePromotionPrizeTier_1.WTPrizePromotionPrizeTier,
     "WTPrizePromotionUpdateParams": wTPrizePromotionUpdateParams_1.WTPrizePromotionUpdateParams,
     "WTProductCreateParams": wTProductCreateParams_1.WTProductCreateParams,
@@ -1900,6 +1920,7 @@ let typeMap = {
     "WTWalletConfigurationSaveWalletRecordGooglePassStyle": wTWalletConfigurationSaveWalletRecordGooglePassStyle_1.WTWalletConfigurationSaveWalletRecordGooglePassStyle,
     "WTWalletConfigurationSaveWalletRecordPassBrandKit": wTWalletConfigurationSaveWalletRecordPassBrandKit_1.WTWalletConfigurationSaveWalletRecordPassBrandKit,
     "WTWalletConfigurationSaveWalletRecordSmsOptInSourceID": wTWalletConfigurationSaveWalletRecordSmsOptInSourceID_1.WTWalletConfigurationSaveWalletRecordSmsOptInSourceID,
+    "WTWalletCornerStyle": wTWalletCornerStyle_1.WTWalletCornerStyle,
     "WTWalletHeaderStyle": wTWalletHeaderStyle_1.WTWalletHeaderStyle,
     "WTWalletItemRedemption": wTWalletItemRedemption_1.WTWalletItemRedemption,
     "WTWalletObjectPrefixCounts": wTWalletObjectPrefixCounts_1.WTWalletObjectPrefixCounts,

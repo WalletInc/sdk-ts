@@ -25,6 +25,31 @@ WalletConfiguration.attributeTypeMap = [
         "type": "WTWalletHeaderStyle"
     },
     {
+        "name": "pageBackgroundColor",
+        "baseName": "pageBackgroundColor",
+        "type": "any"
+    },
+    {
+        "name": "cardBackgroundColor",
+        "baseName": "cardBackgroundColor",
+        "type": "any"
+    },
+    {
+        "name": "cardTextColor",
+        "baseName": "cardTextColor",
+        "type": "any"
+    },
+    {
+        "name": "accentColor",
+        "baseName": "accentColor",
+        "type": "any"
+    },
+    {
+        "name": "cornerStyle",
+        "baseName": "cornerStyle",
+        "type": "WTWalletCornerStyle"
+    },
+    {
         "name": "leftMenuHeaderBackgroundColor",
         "baseName": "leftMenuHeaderBackgroundColor",
         "type": "any"

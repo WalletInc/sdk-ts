@@ -30,6 +30,26 @@ WTPrizePromotion.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "items",
+        "baseName": "items",
+        "type": "any"
+    },
+    {
+        "name": "noRestrictedItemsAttested",
+        "baseName": "noRestrictedItemsAttested",
+        "type": "any"
+    },
+    {
+        "name": "sponsorTermsAccepted",
+        "baseName": "sponsorTermsAccepted",
+        "type": "any"
+    },
+    {
+        "name": "sponsorLegalName",
+        "baseName": "sponsorLegalName",
+        "type": "any"
+    },
+    {
         "name": "perGuestPlayLimit",
         "baseName": "perGuestPlayLimit",
         "type": "any"
@@ -50,6 +70,11 @@ WTPrizePromotion.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "timeZone",
+        "baseName": "timeZone",
+        "type": "any"
+    },
+    {
         "name": "triggerType",
         "baseName": "triggerType",
         "type": "WTPrizeGameTrigger"
@@ -65,8 +90,38 @@ WTPrizePromotion.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "largePoolStates",
+        "baseName": "largePoolStates",
+        "type": "WTPrizePromotionLargePoolStates"
+    },
+    {
+        "name": "floridaNewYorkRegistrationAttested",
+        "baseName": "floridaNewYorkRegistrationAttested",
+        "type": "any"
+    },
+    {
         "name": "id",
         "baseName": "id",
+        "type": "any"
+    },
+    {
+        "name": "excludedStates",
+        "baseName": "excludedStates",
+        "type": "any"
+    },
+    {
+        "name": "sponsorTermsAcceptedAt",
+        "baseName": "sponsorTermsAcceptedAt",
+        "type": "any"
+    },
+    {
+        "name": "sponsorAddress",
+        "baseName": "sponsorAddress",
+        "type": "any"
+    },
+    {
+        "name": "sponsorState",
+        "baseName": "sponsorState",
         "type": "any"
     },
     {

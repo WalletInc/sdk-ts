@@ -30,9 +30,29 @@ WTPrizePromotionCreateParams.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "items",
+        "baseName": "items",
+        "type": "any"
+    },
+    {
+        "name": "noRestrictedItemsAttested",
+        "baseName": "noRestrictedItemsAttested",
+        "type": "any"
+    },
+    {
+        "name": "sponsorTermsAccepted",
+        "baseName": "sponsorTermsAccepted",
+        "type": "any"
+    },
+    {
+        "name": "sponsorLegalName",
+        "baseName": "sponsorLegalName",
+        "type": "any"
+    },
+    {
         "name": "perGuestPlayLimit",
         "baseName": "perGuestPlayLimit",
-        "type": "number"
+        "type": "any"
     },
     {
         "name": "playLimitPeriod",
@@ -42,12 +62,17 @@ WTPrizePromotionCreateParams.attributeTypeMap = [
     {
         "name": "startDate",
         "baseName": "startDate",
-        "type": "Date"
+        "type": "any"
     },
     {
         "name": "endDate",
         "baseName": "endDate",
-        "type": "Date"
+        "type": "any"
+    },
+    {
+        "name": "timeZone",
+        "baseName": "timeZone",
+        "type": "any"
     },
     {
         "name": "triggerType",
@@ -62,7 +87,17 @@ WTPrizePromotionCreateParams.attributeTypeMap = [
     {
         "name": "registrationAttested",
         "baseName": "registrationAttested",
-        "type": "boolean"
+        "type": "any"
+    },
+    {
+        "name": "largePoolStates",
+        "baseName": "largePoolStates",
+        "type": "WTPrizePromotionLargePoolStates"
+    },
+    {
+        "name": "floridaNewYorkRegistrationAttested",
+        "baseName": "floridaNewYorkRegistrationAttested",
+        "type": "any"
     }
 ];
 //# sourceMappingURL=wTPrizePromotionCreateParams.js.map

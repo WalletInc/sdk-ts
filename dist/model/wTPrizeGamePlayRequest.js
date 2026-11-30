@@ -18,6 +18,11 @@ WTPrizeGamePlayRequest.attributeTypeMap = [
         "name": "phoneVerificationToken",
         "baseName": "phoneVerificationToken",
         "type": "any"
+    },
+    {
+        "name": "excludedStatesResidencyConfirmed",
+        "baseName": "excludedStatesResidencyConfirmed",
+        "type": "any"
     }
 ];
 //# sourceMappingURL=wTPrizeGamePlayRequest.js.map

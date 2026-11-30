@@ -10,6 +10,21 @@ exports.WTPrizeGamePlayResultPrize = WTPrizeGamePlayResultPrize;
 WTPrizeGamePlayResultPrize.discriminator = undefined;
 WTPrizeGamePlayResultPrize.attributeTypeMap = [
     {
+        "name": "claimByDate",
+        "baseName": "claimByDate",
+        "type": "any"
+    },
+    {
+        "name": "claimTerms",
+        "baseName": "claimTerms",
+        "type": "any"
+    },
+    {
+        "name": "itemID",
+        "baseName": "itemID",
+        "type": "any"
+    },
+    {
         "name": "title",
         "baseName": "title",
         "type": "any"

@@ -562,6 +562,8 @@ model/wTPosMachineCreateParams.ts
 model/wTPosMachineUpdateParams.ts
 model/wTPrivacyRequestChannel.ts
 model/wTPrizeGameActivePromotion.ts
+model/wTPrizeGameActiveRequest.ts
+model/wTPrizeGameItem.ts
 model/wTPrizeGamePlayLimitPeriod.ts
 model/wTPrizeGamePlayRequest.ts
 model/wTPrizeGamePlayResult.ts
@@ -569,8 +571,12 @@ model/wTPrizeGamePlayResultOutcome.ts
 model/wTPrizeGamePlayResultPrize.ts
 model/wTPrizeGameTrigger.ts
 model/wTPrizeGameType.ts
+model/wTPrizeItemRules.ts
 model/wTPrizePromotion.ts
 model/wTPrizePromotionCreateParams.ts
+model/wTPrizePromotionItem.ts
+model/wTPrizePromotionItemCreateParams.ts
+model/wTPrizePromotionLargePoolStates.ts
 model/wTPrizePromotionPrizeTier.ts
 model/wTPrizePromotionUpdateParams.ts
 model/wTProductCreateParams.ts
@@ -676,6 +682,7 @@ model/wTWalletConfigurationSaveWalletRecordDonationLabel.ts
 model/wTWalletConfigurationSaveWalletRecordGooglePassStyle.ts
 model/wTWalletConfigurationSaveWalletRecordPassBrandKit.ts
 model/wTWalletConfigurationSaveWalletRecordSmsOptInSourceID.ts
+model/wTWalletCornerStyle.ts
 model/wTWalletHeaderStyle.ts
 model/wTWalletItemRedemption.ts
 model/wTWalletObjectPrefixCounts.ts
