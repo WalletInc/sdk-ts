@@ -20,11 +20,8 @@ import { WTGuestCreatePaymentIntentRequest } from '../model/wTGuestCreatePayment
 import { WTGuestCreatePaymentIntentResponse } from '../model/wTGuestCreatePaymentIntentResponse';
 import { WTGuestDonationRequest } from '../model/wTGuestDonationRequest';
 import { WTGuestOrderReceipt } from '../model/wTGuestOrderReceipt';
-import { WTPrizeGameActivePromotion } from '../model/wTPrizeGameActivePromotion';
-import { WTPrizeGameActiveRequest } from '../model/wTPrizeGameActiveRequest';
 import { WTPrizeGamePlayRequest } from '../model/wTPrizeGamePlayRequest';
 import { WTPrizeGamePlayResult } from '../model/wTPrizeGamePlayResult';
-import { WTPrizeGameType } from '../model/wTPrizeGameType';
 import { WTSmsSubscriberCreateParamsWalletUI } from '../model/wTSmsSubscriberCreateParamsWalletUI';
 import { WalletConfiguration } from '../model/walletConfiguration';
 import { Authentication, Interceptor } from '../model/models';
@@ -115,22 +112,6 @@ export declare class InteractionsApi {
     }): Promise<{
         response: http.IncomingMessage;
         body: Array<DynamicVoucher>;
-    }>;
-    fetchActivePrizeGamePromotion(merchantID: string, gameType: WTPrizeGameType, options?: {
-        headers: {
-            [name: string]: string;
-        };
-    }): Promise<{
-        response: http.IncomingMessage;
-        body: WTPrizeGameActivePromotion;
-    }>;
-    fetchActivePrizeGamePromotionForGuest(merchantID: string, wTPrizeGameActiveRequest: WTPrizeGameActiveRequest, options?: {
-        headers: {
-            [name: string]: string;
-        };
-    }): Promise<{
-        response: http.IncomingMessage;
-        body: WTPrizeGameActivePromotion;
     }>;
     fetchAdvertisementCreditScansFromList(merchantID: string, fetchAdvertisementCreditScansFromListRequest: FetchAdvertisementCreditScansFromListRequest, options?: {
         headers: {

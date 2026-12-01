@@ -183,6 +183,11 @@ WTAuthenticationRegister.attributeTypeMap = [
         "name": "firstPromoterAffiliateID",
         "baseName": "firstPromoterAffiliateID",
         "type": "any"
+    },
+    {
+        "name": "referringMerchantID",
+        "baseName": "referringMerchantID",
+        "type": "any"
     }
 ];
 //# sourceMappingURL=wTAuthenticationRegister.js.map

@@ -1,6 +1,6 @@
 /**
  * wallet-api
- * Wallet Inc. API reference.  **Spec version 2.69.1**, built 2026-12-01T18:24:32.497Z
+ * Wallet Inc. API reference.  **Spec version 2.69.1**, built 2026-12-01T20:16:09.641Z
  *
  * The version of the OpenAPI document: 2.69.1
  * Contact: development@wallet.inc
@@ -39,11 +39,8 @@ import { WTGuestCreatePaymentIntentRequest } from '../model/wTGuestCreatePayment
 import { WTGuestCreatePaymentIntentResponse } from '../model/wTGuestCreatePaymentIntentResponse';
 import { WTGuestDonationRequest } from '../model/wTGuestDonationRequest';
 import { WTGuestOrderReceipt } from '../model/wTGuestOrderReceipt';
-import { WTPrizeGameActivePromotion } from '../model/wTPrizeGameActivePromotion';
-import { WTPrizeGameActiveRequest } from '../model/wTPrizeGameActiveRequest';
 import { WTPrizeGamePlayRequest } from '../model/wTPrizeGamePlayRequest';
 import { WTPrizeGamePlayResult } from '../model/wTPrizeGamePlayResult';
-import { WTPrizeGameType } from '../model/wTPrizeGameType';
 import { WTSmsSubscriberCreateParamsWalletUI } from '../model/wTSmsSubscriberCreateParamsWalletUI';
 import { WalletConfiguration } from '../model/walletConfiguration';
 
@@ -674,161 +671,6 @@ export class InteractionsApi {
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
                             body = ObjectSerializer.deserialize(body, "Array<DynamicVoucher>");
-                            resolve({ response: response, body: body });
-                        } else {
-                            reject(new HttpError(response, body, response.statusCode));
-                        }
-                    }
-                });
-            });
-        });
-    }
-    /**
-     * 
-     * @summary Get the active prize-game promotion Guest-facing read that drives the game UI and the Official Rules surface: sponsor (the merchant), title, honest odds disclosure, prize list, play limits, and the minimum age. Returns { active: false } when the merchant has no live promotion for the game.
-     * @param merchantID 
-     * @param gameType 
-     */
-    public async fetchActivePrizeGamePromotion (merchantID: string, gameType: WTPrizeGameType, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: WTPrizeGameActivePromotion;  }> {
-        const localVarPath = this.basePath + '/wallet/prizeGame/active/{merchantID}'
-            .replace('{' + 'merchantID' + '}', encodeURIComponent(String(merchantID)));
-        let localVarQueryParameters: any = {};
-        let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
-        const produces = ['application/json'];
-        // give precedence to 'application/json'
-        if (produces.indexOf('application/json') >= 0) {
-            localVarHeaderParams.Accept = 'application/json';
-        } else {
-            localVarHeaderParams.Accept = produces.join(',');
-        }
-        let localVarFormParams: any = {};
-
-        // verify required parameter 'merchantID' is not null or undefined
-        if (merchantID === null || merchantID === undefined) {
-            throw new Error('Required parameter merchantID was null or undefined when calling fetchActivePrizeGamePromotion.');
-        }
-
-        // verify required parameter 'gameType' is not null or undefined
-        if (gameType === null || gameType === undefined) {
-            throw new Error('Required parameter gameType was null or undefined when calling fetchActivePrizeGamePromotion.');
-        }
-
-        if (gameType !== undefined) {
-            localVarQueryParameters['gameType'] = ObjectSerializer.serialize(gameType, "WTPrizeGameType");
-        }
-
-        (<any>Object).assign(localVarHeaderParams, options.headers);
-
-        let localVarUseFormData = false;
-
-        let localVarRequestOptions: localVarRequest.Options = {
-            method: 'GET',
-            qs: localVarQueryParameters,
-            headers: localVarHeaderParams,
-            uri: localVarPath,
-            useQuerystring: this._useQuerystring,
-            json: true,
-        };
-
-        let authenticationPromise = Promise.resolve();
-        authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
-
-        let interceptorPromise = authenticationPromise;
-        for (const interceptor of this.interceptors) {
-            interceptorPromise = interceptorPromise.then(() => interceptor(localVarRequestOptions));
-        }
-
-        return interceptorPromise.then(() => {
-            if (Object.keys(localVarFormParams).length) {
-                if (localVarUseFormData) {
-                    (<any>localVarRequestOptions).formData = localVarFormParams;
-                } else {
-                    localVarRequestOptions.form = localVarFormParams;
-                }
-            }
-            return new Promise<{ response: http.IncomingMessage; body: WTPrizeGameActivePromotion;  }>((resolve, reject) => {
-                localVarRequest(localVarRequestOptions, (error, response, body) => {
-                    if (error) {
-                        reject(error);
-                    } else {
-                        if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "WTPrizeGameActivePromotion");
-                            resolve({ response: response, body: body });
-                        } else {
-                            reject(new HttpError(response, body, response.statusCode));
-                        }
-                    }
-                });
-            });
-        });
-    }
-    /**
-     * 
-     * @summary Get the active prize-game promotion, with this guest\'s plays left The same read as the GET, with the guest\'s phone-verification token in the body instead of the URL, so it stays out of proxy access logs. Returns playsRemaining when the token is valid.
-     * @param merchantID 
-     * @param wTPrizeGameActiveRequest 
-     */
-    public async fetchActivePrizeGamePromotionForGuest (merchantID: string, wTPrizeGameActiveRequest: WTPrizeGameActiveRequest, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: WTPrizeGameActivePromotion;  }> {
-        const localVarPath = this.basePath + '/wallet/prizeGame/active/{merchantID}'
-            .replace('{' + 'merchantID' + '}', encodeURIComponent(String(merchantID)));
-        let localVarQueryParameters: any = {};
-        let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
-        const produces = ['application/json'];
-        // give precedence to 'application/json'
-        if (produces.indexOf('application/json') >= 0) {
-            localVarHeaderParams.Accept = 'application/json';
-        } else {
-            localVarHeaderParams.Accept = produces.join(',');
-        }
-        let localVarFormParams: any = {};
-
-        // verify required parameter 'merchantID' is not null or undefined
-        if (merchantID === null || merchantID === undefined) {
-            throw new Error('Required parameter merchantID was null or undefined when calling fetchActivePrizeGamePromotionForGuest.');
-        }
-
-        // verify required parameter 'wTPrizeGameActiveRequest' is not null or undefined
-        if (wTPrizeGameActiveRequest === null || wTPrizeGameActiveRequest === undefined) {
-            throw new Error('Required parameter wTPrizeGameActiveRequest was null or undefined when calling fetchActivePrizeGamePromotionForGuest.');
-        }
-
-        (<any>Object).assign(localVarHeaderParams, options.headers);
-
-        let localVarUseFormData = false;
-
-        let localVarRequestOptions: localVarRequest.Options = {
-            method: 'POST',
-            qs: localVarQueryParameters,
-            headers: localVarHeaderParams,
-            uri: localVarPath,
-            useQuerystring: this._useQuerystring,
-            json: true,
-            body: ObjectSerializer.serialize(wTPrizeGameActiveRequest, "WTPrizeGameActiveRequest")
-        };
-
-        let authenticationPromise = Promise.resolve();
-        authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
-
-        let interceptorPromise = authenticationPromise;
-        for (const interceptor of this.interceptors) {
-            interceptorPromise = interceptorPromise.then(() => interceptor(localVarRequestOptions));
-        }
-
-        return interceptorPromise.then(() => {
-            if (Object.keys(localVarFormParams).length) {
-                if (localVarUseFormData) {
-                    (<any>localVarRequestOptions).formData = localVarFormParams;
-                } else {
-                    localVarRequestOptions.form = localVarFormParams;
-                }
-            }
-            return new Promise<{ response: http.IncomingMessage; body: WTPrizeGameActivePromotion;  }>((resolve, reject) => {
-                localVarRequest(localVarRequestOptions, (error, response, body) => {
-                    if (error) {
-                        reject(error);
-                    } else {
-                        if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "WTPrizeGameActivePromotion");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

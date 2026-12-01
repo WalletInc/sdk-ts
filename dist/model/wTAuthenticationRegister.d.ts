@@ -34,6 +34,7 @@ export declare class WTAuthenticationRegister extends null<String, any> {
     'affiliateID'?: any | null;
     'firstPromoterTrackingID'?: any | null;
     'firstPromoterAffiliateID'?: any | null;
+    'referringMerchantID'?: any | null;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

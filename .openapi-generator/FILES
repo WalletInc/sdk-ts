@@ -561,16 +561,12 @@ model/wTPosMachine.ts
 model/wTPosMachineCreateParams.ts
 model/wTPosMachineUpdateParams.ts
 model/wTPrivacyRequestChannel.ts
-model/wTPrizeGameActivePromotion.ts
-model/wTPrizeGameActiveRequest.ts
-model/wTPrizeGameItem.ts
 model/wTPrizeGamePlacement.ts
 model/wTPrizeGamePlayLimitPeriod.ts
 model/wTPrizeGamePlayRequest.ts
 model/wTPrizeGamePlayResult.ts
 model/wTPrizeGamePlayResultOutcome.ts
 model/wTPrizeGamePlayResultPrize.ts
-model/wTPrizeGameState.ts
 model/wTPrizeGameTrigger.ts
 model/wTPrizeGameType.ts
 model/wTPrizeItemRules.ts
