@@ -123,6 +123,16 @@ WTPrizeGameActivePromotion.attributeTypeMap = [
         "name": "noPurchaseNecessary",
         "baseName": "noPurchaseNecessary",
         "type": "any"
+    },
+    {
+        "name": "state",
+        "baseName": "state",
+        "type": "WTPrizeGameState"
+    },
+    {
+        "name": "placement",
+        "baseName": "placement",
+        "type": "WTPrizeGamePlacement"
     }
 ];
 //# sourceMappingURL=wTPrizeGameActivePromotion.js.map

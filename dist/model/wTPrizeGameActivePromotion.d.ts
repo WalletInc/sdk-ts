@@ -1,4 +1,6 @@
+import { WTPrizeGamePlacement } from './wTPrizeGamePlacement';
 import { WTPrizeGamePlayLimitPeriod } from './wTPrizeGamePlayLimitPeriod';
+import { WTPrizeGameState } from './wTPrizeGameState';
 import { WTPrizeGameTrigger } from './wTPrizeGameTrigger';
 import { WTPrizeGameType } from './wTPrizeGameType';
 export declare class WTPrizeGameActivePromotion extends null<String, any> {
@@ -25,6 +27,8 @@ export declare class WTPrizeGameActivePromotion extends null<String, any> {
     'items'?: any | null;
     'excludedStates'?: any | null;
     'noPurchaseNecessary'?: any | null;
+    'state'?: WTPrizeGameState;
+    'placement'?: WTPrizeGamePlacement;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

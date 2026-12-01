@@ -1,6 +1,6 @@
 /**
  * wallet-api
- * Wallet Inc. API reference.  **Spec version 2.69.1**, built 2026-12-01T03:13:19.888Z
+ * Wallet Inc. API reference.  **Spec version 2.69.1**, built 2026-12-01T18:24:32.497Z
  *
  * The version of the OpenAPI document: 2.69.1
  * Contact: development@wallet.inc
@@ -11,6 +11,7 @@
  */
 
 import { RequestFile } from './models';
+import { WTPrizeGamePlacement } from './wTPrizeGamePlacement';
 import { WTPrizeGamePlayLimitPeriod } from './wTPrizeGamePlayLimitPeriod';
 import { WTPrizeGameTrigger } from './wTPrizeGameTrigger';
 import { WTPrizeGameType } from './wTPrizeGameType';
@@ -37,6 +38,7 @@ export class WTPrizePromotion extends null<String, any> {
     'registrationAttested'?: any | null;
     'largePoolStates'?: WTPrizePromotionLargePoolStates;
     'floridaNewYorkRegistrationAttested'?: any | null;
+    'placement'?: WTPrizeGamePlacement;
     'id': any | null;
     'excludedStates'?: any | null;
     'sponsorTermsAcceptedAt'?: any | null;
@@ -149,6 +151,11 @@ export class WTPrizePromotion extends null<String, any> {
             "name": "floridaNewYorkRegistrationAttested",
             "baseName": "floridaNewYorkRegistrationAttested",
             "type": "any"
+        },
+        {
+            "name": "placement",
+            "baseName": "placement",
+            "type": "WTPrizeGamePlacement"
         },
         {
             "name": "id",

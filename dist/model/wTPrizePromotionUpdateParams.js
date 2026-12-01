@@ -15,6 +15,11 @@ WTPrizePromotionUpdateParams.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "placement",
+        "baseName": "placement",
+        "type": "WTPrizeGamePlacement"
+    },
+    {
         "name": "endDate",
         "baseName": "endDate",
         "type": "any"

@@ -511,11 +511,13 @@ __exportStar(require("./wTPrivacyRequestChannel"), exports);
 __exportStar(require("./wTPrizeGameActivePromotion"), exports);
 __exportStar(require("./wTPrizeGameActiveRequest"), exports);
 __exportStar(require("./wTPrizeGameItem"), exports);
+__exportStar(require("./wTPrizeGamePlacement"), exports);
 __exportStar(require("./wTPrizeGamePlayLimitPeriod"), exports);
 __exportStar(require("./wTPrizeGamePlayRequest"), exports);
 __exportStar(require("./wTPrizeGamePlayResult"), exports);
 __exportStar(require("./wTPrizeGamePlayResultOutcome"), exports);
 __exportStar(require("./wTPrizeGamePlayResultPrize"), exports);
+__exportStar(require("./wTPrizeGameState"), exports);
 __exportStar(require("./wTPrizeGameTrigger"), exports);
 __exportStar(require("./wTPrizeGameType"), exports);
 __exportStar(require("./wTPrizeItemRules"), exports);
@@ -1147,11 +1149,13 @@ const wTPrivacyRequestChannel_1 = require("./wTPrivacyRequestChannel");
 const wTPrizeGameActivePromotion_1 = require("./wTPrizeGameActivePromotion");
 const wTPrizeGameActiveRequest_1 = require("./wTPrizeGameActiveRequest");
 const wTPrizeGameItem_1 = require("./wTPrizeGameItem");
+const wTPrizeGamePlacement_1 = require("./wTPrizeGamePlacement");
 const wTPrizeGamePlayLimitPeriod_1 = require("./wTPrizeGamePlayLimitPeriod");
 const wTPrizeGamePlayRequest_1 = require("./wTPrizeGamePlayRequest");
 const wTPrizeGamePlayResult_1 = require("./wTPrizeGamePlayResult");
 const wTPrizeGamePlayResultOutcome_1 = require("./wTPrizeGamePlayResultOutcome");
 const wTPrizeGamePlayResultPrize_1 = require("./wTPrizeGamePlayResultPrize");
+const wTPrizeGameState_1 = require("./wTPrizeGameState");
 const wTPrizeGameTrigger_1 = require("./wTPrizeGameTrigger");
 const wTPrizeGameType_1 = require("./wTPrizeGameType");
 const wTPrizeItemRules_1 = require("./wTPrizeItemRules");
@@ -1802,11 +1806,13 @@ let typeMap = {
     "WTPrizeGameActivePromotion": wTPrizeGameActivePromotion_1.WTPrizeGameActivePromotion,
     "WTPrizeGameActiveRequest": wTPrizeGameActiveRequest_1.WTPrizeGameActiveRequest,
     "WTPrizeGameItem": wTPrizeGameItem_1.WTPrizeGameItem,
+    "WTPrizeGamePlacement": wTPrizeGamePlacement_1.WTPrizeGamePlacement,
     "WTPrizeGamePlayLimitPeriod": wTPrizeGamePlayLimitPeriod_1.WTPrizeGamePlayLimitPeriod,
     "WTPrizeGamePlayRequest": wTPrizeGamePlayRequest_1.WTPrizeGamePlayRequest,
     "WTPrizeGamePlayResult": wTPrizeGamePlayResult_1.WTPrizeGamePlayResult,
     "WTPrizeGamePlayResultOutcome": wTPrizeGamePlayResultOutcome_1.WTPrizeGamePlayResultOutcome,
     "WTPrizeGamePlayResultPrize": wTPrizeGamePlayResultPrize_1.WTPrizeGamePlayResultPrize,
+    "WTPrizeGameState": wTPrizeGameState_1.WTPrizeGameState,
     "WTPrizeGameTrigger": wTPrizeGameTrigger_1.WTPrizeGameTrigger,
     "WTPrizeGameType": wTPrizeGameType_1.WTPrizeGameType,
     "WTPrizeItemRules": wTPrizeItemRules_1.WTPrizeItemRules,

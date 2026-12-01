@@ -110,6 +110,11 @@ WTPrizePromotion.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "placement",
+        "baseName": "placement",
+        "type": "WTPrizeGamePlacement"
+    },
+    {
         "name": "id",
         "baseName": "id",
         "type": "any"

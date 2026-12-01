@@ -496,11 +496,13 @@ export * from './wTPrivacyRequestChannel';
 export * from './wTPrizeGameActivePromotion';
 export * from './wTPrizeGameActiveRequest';
 export * from './wTPrizeGameItem';
+export * from './wTPrizeGamePlacement';
 export * from './wTPrizeGamePlayLimitPeriod';
 export * from './wTPrizeGamePlayRequest';
 export * from './wTPrizeGamePlayResult';
 export * from './wTPrizeGamePlayResultOutcome';
 export * from './wTPrizeGamePlayResultPrize';
+export * from './wTPrizeGameState';
 export * from './wTPrizeGameTrigger';
 export * from './wTPrizeGameType';
 export * from './wTPrizeItemRules';
@@ -1146,11 +1148,13 @@ import { WTPrivacyRequestChannel } from './wTPrivacyRequestChannel';
 import { WTPrizeGameActivePromotion } from './wTPrizeGameActivePromotion';
 import { WTPrizeGameActiveRequest } from './wTPrizeGameActiveRequest';
 import { WTPrizeGameItem } from './wTPrizeGameItem';
+import { WTPrizeGamePlacement } from './wTPrizeGamePlacement';
 import { WTPrizeGamePlayLimitPeriod } from './wTPrizeGamePlayLimitPeriod';
 import { WTPrizeGamePlayRequest } from './wTPrizeGamePlayRequest';
 import { WTPrizeGamePlayResult } from './wTPrizeGamePlayResult';
 import { WTPrizeGamePlayResultOutcome } from './wTPrizeGamePlayResultOutcome';
 import { WTPrizeGamePlayResultPrize } from './wTPrizeGamePlayResultPrize';
+import { WTPrizeGameState } from './wTPrizeGameState';
 import { WTPrizeGameTrigger } from './wTPrizeGameTrigger';
 import { WTPrizeGameType } from './wTPrizeGameType';
 import { WTPrizeItemRules } from './wTPrizeItemRules';
@@ -1805,11 +1809,13 @@ let typeMap: {[index: string]: any} = {
     "WTPrizeGameActivePromotion": WTPrizeGameActivePromotion,
     "WTPrizeGameActiveRequest": WTPrizeGameActiveRequest,
     "WTPrizeGameItem": WTPrizeGameItem,
+    "WTPrizeGamePlacement": WTPrizeGamePlacement,
     "WTPrizeGamePlayLimitPeriod": WTPrizeGamePlayLimitPeriod,
     "WTPrizeGamePlayRequest": WTPrizeGamePlayRequest,
     "WTPrizeGamePlayResult": WTPrizeGamePlayResult,
     "WTPrizeGamePlayResultOutcome": WTPrizeGamePlayResultOutcome,
     "WTPrizeGamePlayResultPrize": WTPrizeGamePlayResultPrize,
+    "WTPrizeGameState": WTPrizeGameState,
     "WTPrizeGameTrigger": WTPrizeGameTrigger,
     "WTPrizeGameType": WTPrizeGameType,
     "WTPrizeItemRules": WTPrizeItemRules,

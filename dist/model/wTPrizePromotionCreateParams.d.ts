@@ -1,3 +1,4 @@
+import { WTPrizeGamePlacement } from './wTPrizeGamePlacement';
 import { WTPrizeGamePlayLimitPeriod } from './wTPrizeGamePlayLimitPeriod';
 import { WTPrizeGameTrigger } from './wTPrizeGameTrigger';
 import { WTPrizeGameType } from './wTPrizeGameType';
@@ -23,6 +24,7 @@ export declare class WTPrizePromotionCreateParams extends null<String, any> {
     'registrationAttested'?: any | null;
     'largePoolStates'?: WTPrizePromotionLargePoolStates;
     'floridaNewYorkRegistrationAttested'?: any | null;
+    'placement'?: WTPrizeGamePlacement;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

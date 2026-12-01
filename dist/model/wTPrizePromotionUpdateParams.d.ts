@@ -1,5 +1,7 @@
+import { WTPrizeGamePlacement } from './wTPrizeGamePlacement';
 export declare class WTPrizePromotionUpdateParams extends null<String, any> {
     'isActive'?: any | null;
+    'placement'?: WTPrizeGamePlacement;
     'endDate'?: any | null;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

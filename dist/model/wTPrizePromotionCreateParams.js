@@ -108,6 +108,11 @@ WTPrizePromotionCreateParams.attributeTypeMap = [
         "name": "floridaNewYorkRegistrationAttested",
         "baseName": "floridaNewYorkRegistrationAttested",
         "type": "any"
+    },
+    {
+        "name": "placement",
+        "baseName": "placement",
+        "type": "WTPrizeGamePlacement"
     }
 ];
 //# sourceMappingURL=wTPrizePromotionCreateParams.js.map
