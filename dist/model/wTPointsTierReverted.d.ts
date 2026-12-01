@@ -1,6 +1,6 @@
 export declare class WTPointsTierReverted extends null<String, any> {
-    'fromTierID': string;
-    'toTierID': string;
+    'fromTierID': any | null;
+    'toTierID': any | null;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

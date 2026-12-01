@@ -1,11 +1,11 @@
 import { WTPointsLedgerEntryType } from './wTPointsLedgerEntryType';
 export declare class WTPointsLedgerEntry extends null<String, any> {
-    'id': string;
+    'id': any | null;
     'entryType': WTPointsLedgerEntryType;
     'points': any | null;
-    'source': string;
+    'source': any | null;
     'sourceLabel': any | null;
-    'createdAt': Date;
+    'createdAt': any | null;
     'employeeName': any | null;
     'reason': any | null;
     'eligibleAmountCents': any | null;

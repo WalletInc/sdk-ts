@@ -12,12 +12,12 @@ WTPointsTierReverted.attributeTypeMap = [
     {
         "name": "fromTierID",
         "baseName": "fromTierID",
-        "type": "string"
+        "type": "any"
     },
     {
         "name": "toTierID",
         "baseName": "toTierID",
-        "type": "string"
+        "type": "any"
     }
 ];
 //# sourceMappingURL=wTPointsTierReverted.js.map

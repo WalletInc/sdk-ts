@@ -7,9 +7,14 @@ import { MemberSearch } from '../model/memberSearch';
 import { PaginatedWTMembers } from '../model/paginatedWTMembers';
 import { PaginationRequestWithIDAndWithoutSortOptions } from '../model/paginationRequestWithIDAndWithoutSortOptions';
 import { PaginationRequestWithSortOptions } from '../model/paginationRequestWithSortOptions';
-import { PickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday } from '../model/pickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday';
 import { WTMember } from '../model/wTMember';
 import { WTMemberCreationParams } from '../model/wTMemberCreationParams';
+import { WTMemberUpdateParams } from '../model/wTMemberUpdateParams';
+import { WTPointsAdjustParams } from '../model/wTPointsAdjustParams';
+import { WTPointsAdjustResult } from '../model/wTPointsAdjustResult';
+import { WTPointsLedgerPage } from '../model/wTPointsLedgerPage';
+import { WTPointsSettings } from '../model/wTPointsSettings';
+import { WTPointsSettingsSaveParams } from '../model/wTPointsSettingsSaveParams';
 import { Authentication, Interceptor } from '../model/models';
 import { ApiKeyAuth } from '../model/models';
 export declare enum ClubMembersApiApiKeys {
@@ -35,6 +40,14 @@ export declare class ClubMembersApi {
     setDefaultAuthentication(auth: Authentication): void;
     setApiKey(key: ClubMembersApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
+    adjustMemberPoints(memberID: string, wTPointsAdjustParams: WTPointsAdjustParams, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: WTPointsAdjustResult;
+    }>;
     archiveMember(id: string, options?: {
         headers: {
             [name: string]: string;
@@ -67,6 +80,14 @@ export declare class ClubMembersApi {
         response: http.IncomingMessage;
         body: MSMemberHistoryPagination;
     }>;
+    fetchMemberPointsLedger(memberID: string, pageNum?: number, pageSize?: number, startDate?: Date, endDate?: Date, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: WTPointsLedgerPage;
+    }>;
     fetchMemberRedemptionLog(paginationRequestWithIDAndWithoutSortOptions: PaginationRequestWithIDAndWithoutSortOptions, options?: {
         headers: {
             [name: string]: string;
@@ -91,6 +112,14 @@ export declare class ClubMembersApi {
         response: http.IncomingMessage;
         body: FetchMembersCount200Response;
     }>;
+    fetchPointsSettings(options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: WTPointsSettings;
+    }>;
     restoreMember(id: string, options?: {
         headers: {
             [name: string]: string;
@@ -98,6 +127,14 @@ export declare class ClubMembersApi {
     }): Promise<{
         response: http.IncomingMessage;
         body: WTMember;
+    }>;
+    savePointsSettings(wTPointsSettingsSaveParams: WTPointsSettingsSaveParams, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: WTPointsSettings;
     }>;
     searchMembers(memberSearch: MemberSearch, options?: {
         headers: {
@@ -107,7 +144,7 @@ export declare class ClubMembersApi {
         response: http.IncomingMessage;
         body: PaginatedWTMembers;
     }>;
-    updateMember(id: string, pickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday: PickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday, options?: {
+    updateMember(id: string, wTMemberUpdateParams: WTMemberUpdateParams, options?: {
         headers: {
             [name: string]: string;
         };

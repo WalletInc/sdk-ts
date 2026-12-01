@@ -17,27 +17,27 @@ WTPointsAwardResult.attributeTypeMap = [
     {
         "name": "entryID",
         "baseName": "entryID",
-        "type": "string"
+        "type": "any"
     },
     {
         "name": "pointsAwarded",
         "baseName": "pointsAwarded",
-        "type": "number"
+        "type": "any"
     },
     {
         "name": "balance",
         "baseName": "balance",
-        "type": "number"
+        "type": "any"
     },
     {
         "name": "lifetimeEarned",
         "baseName": "lifetimeEarned",
-        "type": "number"
+        "type": "any"
     },
     {
         "name": "earned12Months",
         "baseName": "earned12Months",
-        "type": "number"
+        "type": "any"
     },
     {
         "name": "previousTierID",
@@ -52,7 +52,7 @@ WTPointsAwardResult.attributeTypeMap = [
     {
         "name": "tierChanged",
         "baseName": "tierChanged",
-        "type": "boolean"
+        "type": "any"
     },
     {
         "name": "newTierName",

@@ -1,6 +1,6 @@
 export declare class WTTierThresholdApplyResult extends null<String, any> {
-    'versionID': string;
-    'upgraded': number;
+    'versionID': any | null;
+    'upgraded': any | null;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

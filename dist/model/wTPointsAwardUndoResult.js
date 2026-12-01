@@ -12,12 +12,12 @@ WTPointsAwardUndoResult.attributeTypeMap = [
     {
         "name": "pointsReversed",
         "baseName": "pointsReversed",
-        "type": "number"
+        "type": "any"
     },
     {
         "name": "balance",
         "baseName": "balance",
-        "type": "number"
+        "type": "any"
     },
     {
         "name": "tierReverted",
@@ -27,7 +27,7 @@ WTPointsAwardUndoResult.attributeTypeMap = [
     {
         "name": "replayed",
         "baseName": "replayed",
-        "type": "boolean"
+        "type": "any"
     }
 ];
 //# sourceMappingURL=wTPointsAwardUndoResult.js.map

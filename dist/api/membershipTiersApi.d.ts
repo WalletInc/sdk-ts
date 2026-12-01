@@ -7,6 +7,12 @@ import { WTMembershipTier } from '../model/wTMembershipTier';
 import { WTMembershipTierCreationParams } from '../model/wTMembershipTierCreationParams';
 import { WTMembershipTierUpdateParams } from '../model/wTMembershipTierUpdateParams';
 import { WTMembershipTierWithMemberCount } from '../model/wTMembershipTierWithMemberCount';
+import { WTTierThresholdApplyResult } from '../model/wTTierThresholdApplyResult';
+import { WTTierThresholdParams } from '../model/wTTierThresholdParams';
+import { WTTierThresholdPreview } from '../model/wTTierThresholdPreview';
+import { WTTierThresholdUndoParams } from '../model/wTTierThresholdUndoParams';
+import { WTTierThresholdUndoResult } from '../model/wTTierThresholdUndoResult';
+import { WTTierThresholdVersion } from '../model/wTTierThresholdVersion';
 import { Authentication, Interceptor } from '../model/models';
 import { ApiKeyAuth } from '../model/models';
 export declare enum MembershipTiersApiApiKeys {
@@ -88,6 +94,22 @@ export declare class MembershipTiersApi {
         response: http.IncomingMessage;
         body: MSMembershipTierRedemptionPagination;
     }>;
+    fetchTierThresholdVersions(tierID: string, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: Array<WTTierThresholdVersion>;
+    }>;
+    previewTierThreshold(tierID: string, wTTierThresholdParams: WTTierThresholdParams, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: WTTierThresholdPreview;
+    }>;
     restoreMembershipTier(id: string, options?: {
         headers: {
             [name: string]: string;
@@ -95,6 +117,22 @@ export declare class MembershipTiersApi {
     }): Promise<{
         response: http.IncomingMessage;
         body: WTMembershipTier;
+    }>;
+    saveTierThreshold(tierID: string, wTTierThresholdParams: WTTierThresholdParams, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: WTTierThresholdApplyResult;
+    }>;
+    undoTierThreshold(versionID: string, wTTierThresholdUndoParams: WTTierThresholdUndoParams, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: WTTierThresholdUndoResult;
     }>;
     updateMembershipTier(id: string, wTMembershipTierUpdateParams: WTMembershipTierUpdateParams, options?: {
         headers: {

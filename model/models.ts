@@ -199,7 +199,6 @@ export * from './pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleSt
 export * from './pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartHour';
 export * from './pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMeridiem';
 export * from './pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMinute';
-export * from './pickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday';
 export * from './pickWTMerchantCreditMemberIDOrCreditAmountOrMobileNumber';
 export * from './pickWTMerchantURLUpdateExcludeKeyofWTMerchantURLUpdateUrlID';
 export * from './pickWTNewsArticleUpdateParamsExcludeKeyofWTNewsArticleUpdateParamsId';
@@ -419,6 +418,7 @@ export * from './wTMemberUpdateAppliedReportStatus';
 export * from './wTMemberUpdateJob';
 export * from './wTMemberUpdateJobRequest';
 export * from './wTMemberUpdateJobStatus';
+export * from './wTMemberUpdateParams';
 export * from './wTMemberUpdatePreviewReport';
 export * from './wTMemberUpdateRevertRefusal';
 export * from './wTMemberUpdateRevertRefusalReason';
@@ -849,7 +849,6 @@ import { PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartDay }
 import { PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartHour } from './pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartHour';
 import { PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMeridiem } from './pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMeridiem';
 import { PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMinute } from './pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMinute';
-import { PickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday } from './pickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday';
 import { PickWTMerchantCreditMemberIDOrCreditAmountOrMobileNumber } from './pickWTMerchantCreditMemberIDOrCreditAmountOrMobileNumber';
 import { PickWTMerchantURLUpdateExcludeKeyofWTMerchantURLUpdateUrlID } from './pickWTMerchantURLUpdateExcludeKeyofWTMerchantURLUpdateUrlID';
 import { PickWTNewsArticleUpdateParamsExcludeKeyofWTNewsArticleUpdateParamsId } from './pickWTNewsArticleUpdateParamsExcludeKeyofWTNewsArticleUpdateParamsId';
@@ -1069,6 +1068,7 @@ import { WTMemberUpdateAppliedReportStatus } from './wTMemberUpdateAppliedReport
 import { WTMemberUpdateJob } from './wTMemberUpdateJob';
 import { WTMemberUpdateJobRequest } from './wTMemberUpdateJobRequest';
 import { WTMemberUpdateJobStatus } from './wTMemberUpdateJobStatus';
+import { WTMemberUpdateParams } from './wTMemberUpdateParams';
 import { WTMemberUpdatePreviewReport } from './wTMemberUpdatePreviewReport';
 import { WTMemberUpdateRevertRefusal } from './wTMemberUpdateRevertRefusal';
 import { WTMemberUpdateRevertRefusalReason } from './wTMemberUpdateRevertRefusalReason';
@@ -1514,7 +1514,6 @@ let typeMap: {[index: string]: any} = {
     "PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartHour": PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartHour,
     "PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMeridiem": PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMeridiem,
     "PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMinute": PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMinute,
-    "PickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday": PickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday,
     "PickWTMerchantCreditMemberIDOrCreditAmountOrMobileNumber": PickWTMerchantCreditMemberIDOrCreditAmountOrMobileNumber,
     "PickWTMerchantURLUpdateExcludeKeyofWTMerchantURLUpdateUrlID": PickWTMerchantURLUpdateExcludeKeyofWTMerchantURLUpdateUrlID,
     "PickWTNewsArticleUpdateParamsExcludeKeyofWTNewsArticleUpdateParamsId": PickWTNewsArticleUpdateParamsExcludeKeyofWTNewsArticleUpdateParamsId,
@@ -1729,6 +1728,7 @@ let typeMap: {[index: string]: any} = {
     "WTMemberUpdateJob": WTMemberUpdateJob,
     "WTMemberUpdateJobRequest": WTMemberUpdateJobRequest,
     "WTMemberUpdateJobStatus": WTMemberUpdateJobStatus,
+    "WTMemberUpdateParams": WTMemberUpdateParams,
     "WTMemberUpdatePreviewReport": WTMemberUpdatePreviewReport,
     "WTMemberUpdateRevertRefusal": WTMemberUpdateRevertRefusal,
     "WTMemberUpdateRevertRefusalReason": WTMemberUpdateRevertRefusalReason,

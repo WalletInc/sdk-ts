@@ -12,12 +12,12 @@ WTTierThresholdApplyResult.attributeTypeMap = [
     {
         "name": "versionID",
         "baseName": "versionID",
-        "type": "string"
+        "type": "any"
     },
     {
         "name": "upgraded",
         "baseName": "upgraded",
-        "type": "number"
+        "type": "any"
     }
 ];
 //# sourceMappingURL=wTTierThresholdApplyResult.js.map

@@ -395,6 +395,16 @@ WTWalletConfigurationSaveWalletRecord.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "socialSpotifyURL",
+        "baseName": "socialSpotifyURL",
+        "type": "any"
+    },
+    {
+        "name": "socialAppleMusicURL",
+        "baseName": "socialAppleMusicURL",
+        "type": "any"
+    },
+    {
         "name": "socialBackgroundColor",
         "baseName": "socialBackgroundColor",
         "type": "any"

@@ -17,12 +17,12 @@ WTPointsLedgerPage.attributeTypeMap = [
     {
         "name": "length",
         "baseName": "length",
-        "type": "number"
+        "type": "any"
     },
     {
         "name": "total",
         "baseName": "total",
-        "type": "number"
+        "type": "any"
     }
 ];
 //# sourceMappingURL=wTPointsLedgerPage.js.map

@@ -83,6 +83,8 @@ export declare class WTWalletConfigurationSaveWalletRecord extends null<String, 
     'socialTwitterURL'?: any | null;
     'socialLinkedInURL'?: any | null;
     'socialTikTokURL'?: any | null;
+    'socialSpotifyURL'?: any | null;
+    'socialAppleMusicURL'?: any | null;
     'socialBackgroundColor'?: any | null;
     'socialFontColor'?: any | null;
     'primaryPhoneNumber'?: any | null;

@@ -1,7 +1,7 @@
 export declare class WTPointsLedgerPage extends null<String, any> {
     'results': any | null;
-    'length': number;
-    'total': number;
+    'length': any | null;
+    'total': any | null;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

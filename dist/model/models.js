@@ -214,7 +214,6 @@ __exportStar(require("./pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailSch
 __exportStar(require("./pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartHour"), exports);
 __exportStar(require("./pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMeridiem"), exports);
 __exportStar(require("./pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMinute"), exports);
-__exportStar(require("./pickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday"), exports);
 __exportStar(require("./pickWTMerchantCreditMemberIDOrCreditAmountOrMobileNumber"), exports);
 __exportStar(require("./pickWTMerchantURLUpdateExcludeKeyofWTMerchantURLUpdateUrlID"), exports);
 __exportStar(require("./pickWTNewsArticleUpdateParamsExcludeKeyofWTNewsArticleUpdateParamsId"), exports);
@@ -434,6 +433,7 @@ __exportStar(require("./wTMemberUpdateAppliedReportStatus"), exports);
 __exportStar(require("./wTMemberUpdateJob"), exports);
 __exportStar(require("./wTMemberUpdateJobRequest"), exports);
 __exportStar(require("./wTMemberUpdateJobStatus"), exports);
+__exportStar(require("./wTMemberUpdateParams"), exports);
 __exportStar(require("./wTMemberUpdatePreviewReport"), exports);
 __exportStar(require("./wTMemberUpdateRevertRefusal"), exports);
 __exportStar(require("./wTMemberUpdateRevertRefusalReason"), exports);
@@ -850,7 +850,6 @@ const pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartDay_1 = 
 const pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartHour_1 = require("./pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartHour");
 const pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMeridiem_1 = require("./pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMeridiem");
 const pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMinute_1 = require("./pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMinute");
-const pickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday_1 = require("./pickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday");
 const pickWTMerchantCreditMemberIDOrCreditAmountOrMobileNumber_1 = require("./pickWTMerchantCreditMemberIDOrCreditAmountOrMobileNumber");
 const pickWTMerchantURLUpdateExcludeKeyofWTMerchantURLUpdateUrlID_1 = require("./pickWTMerchantURLUpdateExcludeKeyofWTMerchantURLUpdateUrlID");
 const pickWTNewsArticleUpdateParamsExcludeKeyofWTNewsArticleUpdateParamsId_1 = require("./pickWTNewsArticleUpdateParamsExcludeKeyofWTNewsArticleUpdateParamsId");
@@ -1070,6 +1069,7 @@ const wTMemberUpdateAppliedReportStatus_1 = require("./wTMemberUpdateAppliedRepo
 const wTMemberUpdateJob_1 = require("./wTMemberUpdateJob");
 const wTMemberUpdateJobRequest_1 = require("./wTMemberUpdateJobRequest");
 const wTMemberUpdateJobStatus_1 = require("./wTMemberUpdateJobStatus");
+const wTMemberUpdateParams_1 = require("./wTMemberUpdateParams");
 const wTMemberUpdatePreviewReport_1 = require("./wTMemberUpdatePreviewReport");
 const wTMemberUpdateRevertRefusal_1 = require("./wTMemberUpdateRevertRefusal");
 const wTMemberUpdateRevertRefusalReason_1 = require("./wTMemberUpdateRevertRefusalReason");
@@ -1511,7 +1511,6 @@ let typeMap = {
     "PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartHour": pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartHour_1.PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartHour,
     "PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMeridiem": pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMeridiem_1.PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMeridiem,
     "PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMinute": pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMinute_1.PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMinute,
-    "PickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday": pickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday_1.PickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday,
     "PickWTMerchantCreditMemberIDOrCreditAmountOrMobileNumber": pickWTMerchantCreditMemberIDOrCreditAmountOrMobileNumber_1.PickWTMerchantCreditMemberIDOrCreditAmountOrMobileNumber,
     "PickWTMerchantURLUpdateExcludeKeyofWTMerchantURLUpdateUrlID": pickWTMerchantURLUpdateExcludeKeyofWTMerchantURLUpdateUrlID_1.PickWTMerchantURLUpdateExcludeKeyofWTMerchantURLUpdateUrlID,
     "PickWTNewsArticleUpdateParamsExcludeKeyofWTNewsArticleUpdateParamsId": pickWTNewsArticleUpdateParamsExcludeKeyofWTNewsArticleUpdateParamsId_1.PickWTNewsArticleUpdateParamsExcludeKeyofWTNewsArticleUpdateParamsId,
@@ -1726,6 +1725,7 @@ let typeMap = {
     "WTMemberUpdateJob": wTMemberUpdateJob_1.WTMemberUpdateJob,
     "WTMemberUpdateJobRequest": wTMemberUpdateJobRequest_1.WTMemberUpdateJobRequest,
     "WTMemberUpdateJobStatus": wTMemberUpdateJobStatus_1.WTMemberUpdateJobStatus,
+    "WTMemberUpdateParams": wTMemberUpdateParams_1.WTMemberUpdateParams,
     "WTMemberUpdatePreviewReport": wTMemberUpdatePreviewReport_1.WTMemberUpdatePreviewReport,
     "WTMemberUpdateRevertRefusal": wTMemberUpdateRevertRefusal_1.WTMemberUpdateRevertRefusal,
     "WTMemberUpdateRevertRefusalReason": wTMemberUpdateRevertRefusalReason_1.WTMemberUpdateRevertRefusalReason,

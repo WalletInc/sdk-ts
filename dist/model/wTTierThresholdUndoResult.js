@@ -12,17 +12,17 @@ WTTierThresholdUndoResult.attributeTypeMap = [
     {
         "name": "movedAtSave",
         "baseName": "movedAtSave",
-        "type": "number"
+        "type": "any"
     },
     {
         "name": "movedByPurchasesSince",
         "baseName": "movedByPurchasesSince",
-        "type": "number"
+        "type": "any"
     },
     {
         "name": "movedAgainSinceLeftAlone",
         "baseName": "movedAgainSinceLeftAlone",
-        "type": "number"
+        "type": "any"
     },
     {
         "name": "discountUses",
@@ -32,7 +32,7 @@ WTTierThresholdUndoResult.attributeTypeMap = [
     {
         "name": "reverted",
         "baseName": "reverted",
-        "type": "number"
+        "type": "any"
     },
     {
         "name": "thresholdRestoredTo",

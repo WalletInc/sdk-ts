@@ -1,6 +1,9 @@
 /// <reference types="node" />
 import http from 'http';
 import { Member } from '../model/member';
+import { WTPointsAwardParams } from '../model/wTPointsAwardParams';
+import { WTPointsAwardResult } from '../model/wTPointsAwardResult';
+import { WTPointsAwardUndoResult } from '../model/wTPointsAwardUndoResult';
 import { WTWalletItemRedemption } from '../model/wTWalletItemRedemption';
 import { Authentication, Interceptor } from '../model/models';
 import { ApiKeyAuth } from '../model/models';
@@ -27,6 +30,14 @@ export declare class WalletMobileTerminalApi {
     setDefaultAuthentication(auth: Authentication): void;
     setApiKey(key: WalletMobileTerminalApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
+    awardPointsFromMobileTerminal(memberID: string, wTPointsAwardParams: WTPointsAwardParams, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: WTPointsAwardResult;
+    }>;
     fetchWalletItemFromMobileTerminal(itemID: string, options?: {
         headers: {
             [name: string]: string;
@@ -50,5 +61,13 @@ export declare class WalletMobileTerminalApi {
     }): Promise<{
         response: http.IncomingMessage;
         body: any;
+    }>;
+    undoPointsAwardFromMobileTerminal(memberID: string, idempotencyKey: string, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: WTPointsAwardUndoResult;
     }>;
 }

@@ -1,9 +1,9 @@
 export declare class WTTierThresholdUndoResult extends null<String, any> {
-    'movedAtSave': number;
-    'movedByPurchasesSince': number;
-    'movedAgainSinceLeftAlone': number;
+    'movedAtSave': any | null;
+    'movedByPurchasesSince': any | null;
+    'movedAgainSinceLeftAlone': any | null;
     'discountUses': any | null;
-    'reverted': number;
+    'reverted': any | null;
     'thresholdRestoredTo': any | null;
     'newVersionID': any | null;
     static discriminator: string | undefined;

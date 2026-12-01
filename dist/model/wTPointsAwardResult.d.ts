@@ -1,14 +1,14 @@
 import { WTPointsSkipReason } from './wTPointsSkipReason';
 export declare class WTPointsAwardResult extends null<String, any> {
     'skipped'?: WTPointsSkipReason;
-    'entryID'?: string;
-    'pointsAwarded'?: number;
-    'balance'?: number;
-    'lifetimeEarned'?: number;
-    'earned12Months'?: number;
+    'entryID'?: any | null;
+    'pointsAwarded'?: any | null;
+    'balance'?: any | null;
+    'lifetimeEarned'?: any | null;
+    'earned12Months'?: any | null;
     'previousTierID'?: any | null;
     'newTierID'?: any | null;
-    'tierChanged'?: boolean;
+    'tierChanged'?: any | null;
     'newTierName'?: any | null;
     'replayed'?: any | null;
     static discriminator: string | undefined;

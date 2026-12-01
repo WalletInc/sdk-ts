@@ -200,7 +200,6 @@ export * from './pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleSt
 export * from './pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartHour';
 export * from './pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMeridiem';
 export * from './pickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmailScheduleStartMinute';
-export * from './pickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday';
 export * from './pickWTMerchantCreditMemberIDOrCreditAmountOrMobileNumber';
 export * from './pickWTMerchantURLUpdateExcludeKeyofWTMerchantURLUpdateUrlID';
 export * from './pickWTNewsArticleUpdateParamsExcludeKeyofWTNewsArticleUpdateParamsId';
@@ -420,6 +419,7 @@ export * from './wTMemberUpdateAppliedReportStatus';
 export * from './wTMemberUpdateJob';
 export * from './wTMemberUpdateJobRequest';
 export * from './wTMemberUpdateJobStatus';
+export * from './wTMemberUpdateParams';
 export * from './wTMemberUpdatePreviewReport';
 export * from './wTMemberUpdateRevertRefusal';
 export * from './wTMemberUpdateRevertRefusalReason';

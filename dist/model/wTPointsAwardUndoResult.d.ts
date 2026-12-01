@@ -1,9 +1,9 @@
 import { WTPointsAwardUndoResultTierReverted } from './wTPointsAwardUndoResultTierReverted';
 export declare class WTPointsAwardUndoResult extends null<String, any> {
-    'pointsReversed': number;
-    'balance': number;
+    'pointsReversed': any | null;
+    'balance': any | null;
     'tierReverted': WTPointsAwardUndoResultTierReverted;
-    'replayed': boolean;
+    'replayed': any | null;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

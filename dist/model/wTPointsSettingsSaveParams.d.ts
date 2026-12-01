@@ -1,5 +1,5 @@
 export declare class WTPointsSettingsSaveParams extends null<String, any> {
-    'earningEnabled': boolean;
+    'earningEnabled': any | null;
     'pointsPerDollar': any | null;
     'awardCapCents': any | null;
     static discriminator: string | undefined;

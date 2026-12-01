@@ -1,7 +1,7 @@
 export declare class WTPointsAdjustResult extends null<String, any> {
-    'entryID': string;
-    'balance': number;
-    'replayed': boolean;
+    'entryID': any | null;
+    'balance': any | null;
+    'replayed': any | null;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

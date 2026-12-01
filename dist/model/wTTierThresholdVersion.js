@@ -12,7 +12,7 @@ WTTierThresholdVersion.attributeTypeMap = [
     {
         "name": "versionID",
         "baseName": "versionID",
-        "type": "string"
+        "type": "any"
     },
     {
         "name": "previousQualifyPoints",
@@ -32,7 +32,7 @@ WTTierThresholdVersion.attributeTypeMap = [
     {
         "name": "upgradedAtSave",
         "baseName": "upgradedAtSave",
-        "type": "number"
+        "type": "any"
     },
     {
         "name": "employeeName",
@@ -42,7 +42,7 @@ WTTierThresholdVersion.attributeTypeMap = [
     {
         "name": "createdAt",
         "baseName": "createdAt",
-        "type": "Date"
+        "type": "any"
     },
     {
         "name": "undoneAt",

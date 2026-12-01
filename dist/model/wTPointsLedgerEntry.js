@@ -12,7 +12,7 @@ WTPointsLedgerEntry.attributeTypeMap = [
     {
         "name": "id",
         "baseName": "id",
-        "type": "string"
+        "type": "any"
     },
     {
         "name": "entryType",
@@ -27,7 +27,7 @@ WTPointsLedgerEntry.attributeTypeMap = [
     {
         "name": "source",
         "baseName": "source",
-        "type": "string"
+        "type": "any"
     },
     {
         "name": "sourceLabel",
@@ -37,7 +37,7 @@ WTPointsLedgerEntry.attributeTypeMap = [
     {
         "name": "createdAt",
         "baseName": "createdAt",
-        "type": "Date"
+        "type": "any"
     },
     {
         "name": "employeeName",

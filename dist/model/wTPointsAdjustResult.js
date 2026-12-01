@@ -12,17 +12,17 @@ WTPointsAdjustResult.attributeTypeMap = [
     {
         "name": "entryID",
         "baseName": "entryID",
-        "type": "string"
+        "type": "any"
     },
     {
         "name": "balance",
         "baseName": "balance",
-        "type": "number"
+        "type": "any"
     },
     {
         "name": "replayed",
         "baseName": "replayed",
-        "type": "boolean"
+        "type": "any"
     }
 ];
 //# sourceMappingURL=wTPointsAdjustResult.js.map

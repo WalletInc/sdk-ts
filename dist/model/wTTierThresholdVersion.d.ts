@@ -1,12 +1,12 @@
 import { WTTierThresholdVersionKind } from './wTTierThresholdVersionKind';
 export declare class WTTierThresholdVersion extends null<String, any> {
-    'versionID': string;
+    'versionID': any | null;
     'previousQualifyPoints': any | null;
     'qualifyPoints': any | null;
     'kind': WTTierThresholdVersionKind;
-    'upgradedAtSave': number;
+    'upgradedAtSave': any | null;
     'employeeName': any | null;
-    'createdAt': Date;
+    'createdAt': any | null;
     'undoneAt': any | null;
     'canUndo': any | null;
     static discriminator: string | undefined;

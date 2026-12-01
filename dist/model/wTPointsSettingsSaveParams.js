@@ -12,7 +12,7 @@ WTPointsSettingsSaveParams.attributeTypeMap = [
     {
         "name": "earningEnabled",
         "baseName": "earningEnabled",
-        "type": "boolean"
+        "type": "any"
     },
     {
         "name": "pointsPerDollar",
