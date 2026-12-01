@@ -11,6 +11,8 @@ export declare class WTPrizePromotionCreateParams extends null<String, any> {
     'noRestrictedItemsAttested'?: any | null;
     'sponsorTermsAccepted'?: any | null;
     'sponsorLegalName'?: any | null;
+    'freePlayLocation'?: any | null;
+    'paymentDesignID'?: any | null;
     'perGuestPlayLimit': any | null;
     'playLimitPeriod': WTPrizeGamePlayLimitPeriod;
     'startDate': any | null;

@@ -25,6 +25,11 @@ WTPrizeGameActivePromotion.attributeTypeMap = [
         "type": "WTPrizeGameType"
     },
     {
+        "name": "triggerType",
+        "baseName": "triggerType",
+        "type": "WTPrizeGameTrigger"
+    },
+    {
         "name": "sponsorName",
         "baseName": "sponsorName",
         "type": "any"
@@ -42,6 +47,16 @@ WTPrizeGameActivePromotion.attributeTypeMap = [
     {
         "name": "sponsorState",
         "baseName": "sponsorState",
+        "type": "any"
+    },
+    {
+        "name": "isPlatformSponsor",
+        "baseName": "isPlatformSponsor",
+        "type": "any"
+    },
+    {
+        "name": "freePlayLocation",
+        "baseName": "freePlayLocation",
         "type": "any"
     },
     {

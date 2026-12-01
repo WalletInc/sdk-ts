@@ -1,13 +1,17 @@
 import { WTPrizeGamePlayLimitPeriod } from './wTPrizeGamePlayLimitPeriod';
+import { WTPrizeGameTrigger } from './wTPrizeGameTrigger';
 import { WTPrizeGameType } from './wTPrizeGameType';
 export declare class WTPrizeGameActivePromotion extends null<String, any> {
     'active': any | null;
     'promotionID'?: any | null;
     'gameType'?: WTPrizeGameType;
+    'triggerType'?: WTPrizeGameTrigger;
     'sponsorName'?: any | null;
     'sponsorLegalName'?: any | null;
     'sponsorAddress'?: any | null;
     'sponsorState'?: any | null;
+    'isPlatformSponsor'?: any | null;
+    'freePlayLocation'?: any | null;
     'title'?: any | null;
     'oddsDisclosure'?: any | null;
     'minimumAge'?: any | null;

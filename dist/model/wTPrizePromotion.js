@@ -50,6 +50,16 @@ WTPrizePromotion.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "freePlayLocation",
+        "baseName": "freePlayLocation",
+        "type": "any"
+    },
+    {
+        "name": "paymentDesignID",
+        "baseName": "paymentDesignID",
+        "type": "any"
+    },
+    {
         "name": "perGuestPlayLimit",
         "baseName": "perGuestPlayLimit",
         "type": "any"
