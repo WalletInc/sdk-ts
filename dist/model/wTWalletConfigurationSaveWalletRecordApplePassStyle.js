@@ -38,6 +38,11 @@ WTWalletConfigurationSaveWalletRecordApplePassStyle.attributeTypeMap = [
         "name": "iconUrl",
         "baseName": "iconUrl",
         "type": "any"
+    },
+    {
+        "name": "bannerImageUrl",
+        "baseName": "bannerImageUrl",
+        "type": "any"
     }
 ];
 //# sourceMappingURL=wTWalletConfigurationSaveWalletRecordApplePassStyle.js.map

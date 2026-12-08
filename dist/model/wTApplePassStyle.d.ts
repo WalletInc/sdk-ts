@@ -5,6 +5,7 @@ export declare class WTApplePassStyle extends null<String, any> {
     'stripColor'?: any | null;
     'logoUrl'?: any | null;
     'iconUrl'?: any | null;
+    'bannerImageUrl'?: any | null;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

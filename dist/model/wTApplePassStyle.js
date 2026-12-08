@@ -38,6 +38,11 @@ WTApplePassStyle.attributeTypeMap = [
         "name": "iconUrl",
         "baseName": "iconUrl",
         "type": "any"
+    },
+    {
+        "name": "bannerImageUrl",
+        "baseName": "bannerImageUrl",
+        "type": "any"
     }
 ];
 //# sourceMappingURL=wTApplePassStyle.js.map
