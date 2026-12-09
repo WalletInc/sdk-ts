@@ -499,6 +499,8 @@ export * from './wTPrizeGamePlayRequest';
 export * from './wTPrizeGamePlayResult';
 export * from './wTPrizeGamePlayResultOutcome';
 export * from './wTPrizeGamePlayResultPrize';
+export * from './wTPrizeGameState';
+export * from './wTPrizeGameStateEntry';
 export * from './wTPrizeGameTrigger';
 export * from './wTPrizeGameType';
 export * from './wTPrizeItemRules';
@@ -1147,6 +1149,8 @@ import { WTPrizeGamePlayRequest } from './wTPrizeGamePlayRequest';
 import { WTPrizeGamePlayResult } from './wTPrizeGamePlayResult';
 import { WTPrizeGamePlayResultOutcome } from './wTPrizeGamePlayResultOutcome';
 import { WTPrizeGamePlayResultPrize } from './wTPrizeGamePlayResultPrize';
+import { WTPrizeGameState } from './wTPrizeGameState';
+import { WTPrizeGameStateEntry } from './wTPrizeGameStateEntry';
 import { WTPrizeGameTrigger } from './wTPrizeGameTrigger';
 import { WTPrizeGameType } from './wTPrizeGameType';
 import { WTPrizeItemRules } from './wTPrizeItemRules';
@@ -1804,6 +1808,8 @@ let typeMap: {[index: string]: any} = {
     "WTPrizeGamePlayResult": WTPrizeGamePlayResult,
     "WTPrizeGamePlayResultOutcome": WTPrizeGamePlayResultOutcome,
     "WTPrizeGamePlayResultPrize": WTPrizeGamePlayResultPrize,
+    "WTPrizeGameState": WTPrizeGameState,
+    "WTPrizeGameStateEntry": WTPrizeGameStateEntry,
     "WTPrizeGameTrigger": WTPrizeGameTrigger,
     "WTPrizeGameType": WTPrizeGameType,
     "WTPrizeItemRules": WTPrizeItemRules,

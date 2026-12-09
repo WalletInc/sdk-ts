@@ -22,6 +22,7 @@ import { WTGuestDonationRequest } from '../model/wTGuestDonationRequest';
 import { WTGuestOrderReceipt } from '../model/wTGuestOrderReceipt';
 import { WTPrizeGamePlayRequest } from '../model/wTPrizeGamePlayRequest';
 import { WTPrizeGamePlayResult } from '../model/wTPrizeGamePlayResult';
+import { WTPrizeGameStateEntry } from '../model/wTPrizeGameStateEntry';
 import { WTSmsSubscriberCreateParamsWalletUI } from '../model/wTSmsSubscriberCreateParamsWalletUI';
 import { WalletConfiguration } from '../model/walletConfiguration';
 import { Authentication, Interceptor } from '../model/models';
@@ -160,6 +161,14 @@ export declare class InteractionsApi {
     }): Promise<{
         response: http.IncomingMessage;
         body: Member;
+    }>;
+    fetchPrizeGameStates(ids: string, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: Array<WTPrizeGameStateEntry>;
     }>;
     fetchStaticVoucherWithVoucherID(voucherID: string, options?: {
         headers: {

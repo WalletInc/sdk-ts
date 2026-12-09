@@ -500,6 +500,8 @@ export * from './wTPrizeGamePlayRequest';
 export * from './wTPrizeGamePlayResult';
 export * from './wTPrizeGamePlayResultOutcome';
 export * from './wTPrizeGamePlayResultPrize';
+export * from './wTPrizeGameState';
+export * from './wTPrizeGameStateEntry';
 export * from './wTPrizeGameTrigger';
 export * from './wTPrizeGameType';
 export * from './wTPrizeItemRules';

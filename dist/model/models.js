@@ -514,6 +514,8 @@ __exportStar(require("./wTPrizeGamePlayRequest"), exports);
 __exportStar(require("./wTPrizeGamePlayResult"), exports);
 __exportStar(require("./wTPrizeGamePlayResultOutcome"), exports);
 __exportStar(require("./wTPrizeGamePlayResultPrize"), exports);
+__exportStar(require("./wTPrizeGameState"), exports);
+__exportStar(require("./wTPrizeGameStateEntry"), exports);
 __exportStar(require("./wTPrizeGameTrigger"), exports);
 __exportStar(require("./wTPrizeGameType"), exports);
 __exportStar(require("./wTPrizeItemRules"), exports);
@@ -1148,6 +1150,8 @@ const wTPrizeGamePlayRequest_1 = require("./wTPrizeGamePlayRequest");
 const wTPrizeGamePlayResult_1 = require("./wTPrizeGamePlayResult");
 const wTPrizeGamePlayResultOutcome_1 = require("./wTPrizeGamePlayResultOutcome");
 const wTPrizeGamePlayResultPrize_1 = require("./wTPrizeGamePlayResultPrize");
+const wTPrizeGameState_1 = require("./wTPrizeGameState");
+const wTPrizeGameStateEntry_1 = require("./wTPrizeGameStateEntry");
 const wTPrizeGameTrigger_1 = require("./wTPrizeGameTrigger");
 const wTPrizeGameType_1 = require("./wTPrizeGameType");
 const wTPrizeItemRules_1 = require("./wTPrizeItemRules");
@@ -1801,6 +1805,8 @@ let typeMap = {
     "WTPrizeGamePlayResult": wTPrizeGamePlayResult_1.WTPrizeGamePlayResult,
     "WTPrizeGamePlayResultOutcome": wTPrizeGamePlayResultOutcome_1.WTPrizeGamePlayResultOutcome,
     "WTPrizeGamePlayResultPrize": wTPrizeGamePlayResultPrize_1.WTPrizeGamePlayResultPrize,
+    "WTPrizeGameState": wTPrizeGameState_1.WTPrizeGameState,
+    "WTPrizeGameStateEntry": wTPrizeGameStateEntry_1.WTPrizeGameStateEntry,
     "WTPrizeGameTrigger": wTPrizeGameTrigger_1.WTPrizeGameTrigger,
     "WTPrizeGameType": wTPrizeGameType_1.WTPrizeGameType,
     "WTPrizeItemRules": wTPrizeItemRules_1.WTPrizeItemRules,

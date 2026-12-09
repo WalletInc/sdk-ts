@@ -567,6 +567,8 @@ model/wTPrizeGamePlayRequest.ts
 model/wTPrizeGamePlayResult.ts
 model/wTPrizeGamePlayResultOutcome.ts
 model/wTPrizeGamePlayResultPrize.ts
+model/wTPrizeGameState.ts
+model/wTPrizeGameStateEntry.ts
 model/wTPrizeGameTrigger.ts
 model/wTPrizeGameType.ts
 model/wTPrizeItemRules.ts
