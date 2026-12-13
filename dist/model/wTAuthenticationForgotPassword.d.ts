@@ -1,5 +1,6 @@
 export declare class WTAuthenticationForgotPassword extends null<String, any> {
     'email': string;
+    'recaptchaToken'?: string;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

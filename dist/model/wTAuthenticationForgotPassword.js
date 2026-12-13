@@ -13,6 +13,11 @@ WTAuthenticationForgotPassword.attributeTypeMap = [
         "name": "email",
         "baseName": "email",
         "type": "string"
+    },
+    {
+        "name": "recaptchaToken",
+        "baseName": "recaptcha_token",
+        "type": "string"
     }
 ];
 //# sourceMappingURL=wTAuthenticationForgotPassword.js.map
