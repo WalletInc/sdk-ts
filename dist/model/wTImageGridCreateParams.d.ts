@@ -4,6 +4,8 @@ export declare class WTImageGridCreateParams extends null<String, any> {
     'mediaURL': any | null;
     'sequenceNumber': number;
     'isPinned'?: boolean;
+    'altText'?: any | null;
+    'album'?: any | null;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

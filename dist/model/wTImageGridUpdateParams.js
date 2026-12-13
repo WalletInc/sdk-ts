@@ -33,6 +33,16 @@ WTImageGridUpdateParams.attributeTypeMap = [
         "name": "isPinned",
         "baseName": "isPinned",
         "type": "boolean"
+    },
+    {
+        "name": "altText",
+        "baseName": "altText",
+        "type": "any"
+    },
+    {
+        "name": "album",
+        "baseName": "album",
+        "type": "any"
     }
 ];
 //# sourceMappingURL=wTImageGridUpdateParams.js.map

@@ -26,7 +26,12 @@ __exportStar(require("./advertisementCredit"), exports);
 __exportStar(require("./advertisementCreditBroadcast"), exports);
 __exportStar(require("./advertisementCreditScan"), exports);
 __exportStar(require("./amenity"), exports);
+__exportStar(require("./amenityAccess"), exports);
+__exportStar(require("./amenityActionType"), exports);
+__exportStar(require("./amenityBadge"), exports);
+__exportStar(require("./amenityHours"), exports);
 __exportStar(require("./amenityId"), exports);
+__exportStar(require("./amenityOpenNow"), exports);
 __exportStar(require("./announcement"), exports);
 __exportStar(require("./applicableTerminals"), exports);
 __exportStar(require("./assistant"), exports);
@@ -62,6 +67,7 @@ __exportStar(require("./createRunOnThreadRequest"), exports);
 __exportStar(require("./createStaticVoucherCampaign"), exports);
 __exportStar(require("./createStaticVoucherCampaignWithVoucherWithCSV"), exports);
 __exportStar(require("./dining"), exports);
+__exportStar(require("./diningDressCode"), exports);
 __exportStar(require("./document"), exports);
 __exportStar(require("./duplicateRowFound"), exports);
 __exportStar(require("./dynamicVoucher"), exports);
@@ -103,6 +109,7 @@ __exportStar(require("./fetchStaticVouchersPage200Response"), exports);
 __exportStar(require("./forbiddenRequest"), exports);
 __exportStar(require("./foreignKeyDoesNotExist"), exports);
 __exportStar(require("./gaming"), exports);
+__exportStar(require("./gamingAgeLimit"), exports);
 __exportStar(require("./helpDeskRequest"), exports);
 __exportStar(require("./imageGrid"), exports);
 __exportStar(require("./importTicketsRequest"), exports);
@@ -243,6 +250,7 @@ __exportStar(require("./response"), exports);
 __exportStar(require("./role"), exports);
 __exportStar(require("./roleAuditLog"), exports);
 __exportStar(require("./roomRate"), exports);
+__exportStar(require("./roomRateRoomSizeUnit"), exports);
 __exportStar(require("./sSImportedListRecipientCreateParams"), exports);
 __exportStar(require("./sSOptInSource"), exports);
 __exportStar(require("./sSOutboundStatuses"), exports);
@@ -291,6 +299,7 @@ __exportStar(require("./wTAdvertisementCreditCreateParams"), exports);
 __exportStar(require("./wTAdvertisementCreditScan"), exports);
 __exportStar(require("./wTAdvertisementCreditUpdateParams"), exports);
 __exportStar(require("./wTAgeRestriction"), exports);
+__exportStar(require("./wTAmenityAccess"), exports);
 __exportStar(require("./wTAmenityCreateParams"), exports);
 __exportStar(require("./wTAmenityUpdateParams"), exports);
 __exportStar(require("./wTAndroidKeystoreResponse"), exports);
@@ -347,6 +356,7 @@ __exportStar(require("./wTCustomerSearchByPhoneNumber"), exports);
 __exportStar(require("./wTDiningCreateParams"), exports);
 __exportStar(require("./wTDiningUpdateParams"), exports);
 __exportStar(require("./wTDisclosureBasis"), exports);
+__exportStar(require("./wTDressCode"), exports);
 __exportStar(require("./wTDynamicVoucher"), exports);
 __exportStar(require("./wTDynamicVoucherCreateParams"), exports);
 __exportStar(require("./wTDynamicVoucherRedemption"), exports);
@@ -400,6 +410,9 @@ __exportStar(require("./wTGuestCreatePaymentIntentResponse"), exports);
 __exportStar(require("./wTGuestDonationRequest"), exports);
 __exportStar(require("./wTGuestDonationRequestType"), exports);
 __exportStar(require("./wTGuestOrderReceipt"), exports);
+__exportStar(require("./wTHours"), exports);
+__exportStar(require("./wTHoursSpecialDate"), exports);
+__exportStar(require("./wTHoursWindow"), exports);
 __exportStar(require("./wTImageGridCreateParams"), exports);
 __exportStar(require("./wTImageGridUpdateParams"), exports);
 __exportStar(require("./wTImportConsentBasis"), exports);
@@ -411,6 +424,9 @@ __exportStar(require("./wTInfoGenesisLookupRequestErrors"), exports);
 __exportStar(require("./wTInfoGenesisRecordFilterParameters"), exports);
 __exportStar(require("./wTInfoGenesisRoutingIDs"), exports);
 __exportStar(require("./wTInfoGenesisUniquePostingIDs"), exports);
+__exportStar(require("./wTItemActionType"), exports);
+__exportStar(require("./wTItemBadge"), exports);
+__exportStar(require("./wTItemPhoto"), exports);
 __exportStar(require("./wTLeadFiConsumerProfile"), exports);
 __exportStar(require("./wTLeadFiConsumerProfileAddress"), exports);
 __exportStar(require("./wTLeadFiConsumerProfileAssets"), exports);
@@ -471,6 +487,7 @@ __exportStar(require("./wTMessageInstance"), exports);
 __exportStar(require("./wTMessageType"), exports);
 __exportStar(require("./wTNewsArticleCreateParams"), exports);
 __exportStar(require("./wTNewsArticleUpdateParams"), exports);
+__exportStar(require("./wTOpenNow"), exports);
 __exportStar(require("./wTOptInList"), exports);
 __exportStar(require("./wTOptInListCreationParams"), exports);
 __exportStar(require("./wTOrder"), exports);
@@ -555,8 +572,10 @@ __exportStar(require("./wTRelatedItemUsage"), exports);
 __exportStar(require("./wTRelatedItems"), exports);
 __exportStar(require("./wTRelatedItemsUpdate"), exports);
 __exportStar(require("./wTRole"), exports);
+__exportStar(require("./wTRoomAmenity"), exports);
 __exportStar(require("./wTRoomRateCreateParams"), exports);
 __exportStar(require("./wTRoomRateUpdateParams"), exports);
+__exportStar(require("./wTRoomSizeUnit"), exports);
 __exportStar(require("./wTSMSAcquirePhoneNumber"), exports);
 __exportStar(require("./wTSMSImportOptInListSubscribers"), exports);
 __exportStar(require("./wTSMSImportedListCreate"), exports);
@@ -612,6 +631,7 @@ __exportStar(require("./wTTrafficClass"), exports);
 __exportStar(require("./wTTwilioRequestAuthyCode"), exports);
 __exportStar(require("./wTTwilioVerifyAuthyCode"), exports);
 __exportStar(require("./wTTwilioVerifyAuthyCodeResponse"), exports);
+__exportStar(require("./wTVenueAgeLimit"), exports);
 __exportStar(require("./wTVideoCreateParams"), exports);
 __exportStar(require("./wTVideoOrientation"), exports);
 __exportStar(require("./wTVideoPlaybackSource"), exports);
@@ -662,7 +682,12 @@ const advertisementCredit_1 = require("./advertisementCredit");
 const advertisementCreditBroadcast_1 = require("./advertisementCreditBroadcast");
 const advertisementCreditScan_1 = require("./advertisementCreditScan");
 const amenity_1 = require("./amenity");
+const amenityAccess_1 = require("./amenityAccess");
+const amenityActionType_1 = require("./amenityActionType");
+const amenityBadge_1 = require("./amenityBadge");
+const amenityHours_1 = require("./amenityHours");
 const amenityId_1 = require("./amenityId");
+const amenityOpenNow_1 = require("./amenityOpenNow");
 const announcement_1 = require("./announcement");
 const applicableTerminals_1 = require("./applicableTerminals");
 const assistant_1 = require("./assistant");
@@ -698,6 +723,7 @@ const createRunOnThreadRequest_1 = require("./createRunOnThreadRequest");
 const createStaticVoucherCampaign_1 = require("./createStaticVoucherCampaign");
 const createStaticVoucherCampaignWithVoucherWithCSV_1 = require("./createStaticVoucherCampaignWithVoucherWithCSV");
 const dining_1 = require("./dining");
+const diningDressCode_1 = require("./diningDressCode");
 const document_1 = require("./document");
 const duplicateRowFound_1 = require("./duplicateRowFound");
 const dynamicVoucher_1 = require("./dynamicVoucher");
@@ -739,6 +765,7 @@ const fetchStaticVouchersPage200Response_1 = require("./fetchStaticVouchersPage2
 const forbiddenRequest_1 = require("./forbiddenRequest");
 const foreignKeyDoesNotExist_1 = require("./foreignKeyDoesNotExist");
 const gaming_1 = require("./gaming");
+const gamingAgeLimit_1 = require("./gamingAgeLimit");
 const helpDeskRequest_1 = require("./helpDeskRequest");
 const imageGrid_1 = require("./imageGrid");
 const importTicketsRequest_1 = require("./importTicketsRequest");
@@ -879,6 +906,7 @@ const response_1 = require("./response");
 const role_1 = require("./role");
 const roleAuditLog_1 = require("./roleAuditLog");
 const roomRate_1 = require("./roomRate");
+const roomRateRoomSizeUnit_1 = require("./roomRateRoomSizeUnit");
 const sSImportedListRecipientCreateParams_1 = require("./sSImportedListRecipientCreateParams");
 const sSOptInSource_1 = require("./sSOptInSource");
 const sSOutboundStatuses_1 = require("./sSOutboundStatuses");
@@ -927,6 +955,7 @@ const wTAdvertisementCreditCreateParams_1 = require("./wTAdvertisementCreditCrea
 const wTAdvertisementCreditScan_1 = require("./wTAdvertisementCreditScan");
 const wTAdvertisementCreditUpdateParams_1 = require("./wTAdvertisementCreditUpdateParams");
 const wTAgeRestriction_1 = require("./wTAgeRestriction");
+const wTAmenityAccess_1 = require("./wTAmenityAccess");
 const wTAmenityCreateParams_1 = require("./wTAmenityCreateParams");
 const wTAmenityUpdateParams_1 = require("./wTAmenityUpdateParams");
 const wTAndroidKeystoreResponse_1 = require("./wTAndroidKeystoreResponse");
@@ -983,6 +1012,7 @@ const wTCustomerSearchByPhoneNumber_1 = require("./wTCustomerSearchByPhoneNumber
 const wTDiningCreateParams_1 = require("./wTDiningCreateParams");
 const wTDiningUpdateParams_1 = require("./wTDiningUpdateParams");
 const wTDisclosureBasis_1 = require("./wTDisclosureBasis");
+const wTDressCode_1 = require("./wTDressCode");
 const wTDynamicVoucher_1 = require("./wTDynamicVoucher");
 const wTDynamicVoucherCreateParams_1 = require("./wTDynamicVoucherCreateParams");
 const wTDynamicVoucherRedemption_1 = require("./wTDynamicVoucherRedemption");
@@ -1036,6 +1066,9 @@ const wTGuestCreatePaymentIntentResponse_1 = require("./wTGuestCreatePaymentInte
 const wTGuestDonationRequest_1 = require("./wTGuestDonationRequest");
 const wTGuestDonationRequestType_1 = require("./wTGuestDonationRequestType");
 const wTGuestOrderReceipt_1 = require("./wTGuestOrderReceipt");
+const wTHours_1 = require("./wTHours");
+const wTHoursSpecialDate_1 = require("./wTHoursSpecialDate");
+const wTHoursWindow_1 = require("./wTHoursWindow");
 const wTImageGridCreateParams_1 = require("./wTImageGridCreateParams");
 const wTImageGridUpdateParams_1 = require("./wTImageGridUpdateParams");
 const wTImportConsentBasis_1 = require("./wTImportConsentBasis");
@@ -1047,6 +1080,9 @@ const wTInfoGenesisLookupRequestErrors_1 = require("./wTInfoGenesisLookupRequest
 const wTInfoGenesisRecordFilterParameters_1 = require("./wTInfoGenesisRecordFilterParameters");
 const wTInfoGenesisRoutingIDs_1 = require("./wTInfoGenesisRoutingIDs");
 const wTInfoGenesisUniquePostingIDs_1 = require("./wTInfoGenesisUniquePostingIDs");
+const wTItemActionType_1 = require("./wTItemActionType");
+const wTItemBadge_1 = require("./wTItemBadge");
+const wTItemPhoto_1 = require("./wTItemPhoto");
 const wTLeadFiConsumerProfile_1 = require("./wTLeadFiConsumerProfile");
 const wTLeadFiConsumerProfileAddress_1 = require("./wTLeadFiConsumerProfileAddress");
 const wTLeadFiConsumerProfileAssets_1 = require("./wTLeadFiConsumerProfileAssets");
@@ -1107,6 +1143,7 @@ const wTMessageInstance_1 = require("./wTMessageInstance");
 const wTMessageType_1 = require("./wTMessageType");
 const wTNewsArticleCreateParams_1 = require("./wTNewsArticleCreateParams");
 const wTNewsArticleUpdateParams_1 = require("./wTNewsArticleUpdateParams");
+const wTOpenNow_1 = require("./wTOpenNow");
 const wTOptInList_1 = require("./wTOptInList");
 const wTOptInListCreationParams_1 = require("./wTOptInListCreationParams");
 const wTOrder_1 = require("./wTOrder");
@@ -1191,8 +1228,10 @@ const wTRelatedItemUsage_1 = require("./wTRelatedItemUsage");
 const wTRelatedItems_1 = require("./wTRelatedItems");
 const wTRelatedItemsUpdate_1 = require("./wTRelatedItemsUpdate");
 const wTRole_1 = require("./wTRole");
+const wTRoomAmenity_1 = require("./wTRoomAmenity");
 const wTRoomRateCreateParams_1 = require("./wTRoomRateCreateParams");
 const wTRoomRateUpdateParams_1 = require("./wTRoomRateUpdateParams");
+const wTRoomSizeUnit_1 = require("./wTRoomSizeUnit");
 const wTSMSAcquirePhoneNumber_1 = require("./wTSMSAcquirePhoneNumber");
 const wTSMSImportOptInListSubscribers_1 = require("./wTSMSImportOptInListSubscribers");
 const wTSMSImportedListCreate_1 = require("./wTSMSImportedListCreate");
@@ -1248,6 +1287,7 @@ const wTTrafficClass_1 = require("./wTTrafficClass");
 const wTTwilioRequestAuthyCode_1 = require("./wTTwilioRequestAuthyCode");
 const wTTwilioVerifyAuthyCode_1 = require("./wTTwilioVerifyAuthyCode");
 const wTTwilioVerifyAuthyCodeResponse_1 = require("./wTTwilioVerifyAuthyCodeResponse");
+const wTVenueAgeLimit_1 = require("./wTVenueAgeLimit");
 const wTVideoCreateParams_1 = require("./wTVideoCreateParams");
 const wTVideoOrientation_1 = require("./wTVideoOrientation");
 const wTVideoPlaybackSource_1 = require("./wTVideoPlaybackSource");
@@ -1338,7 +1378,12 @@ let typeMap = {
     "AdvertisementCreditBroadcast": advertisementCreditBroadcast_1.AdvertisementCreditBroadcast,
     "AdvertisementCreditScan": advertisementCreditScan_1.AdvertisementCreditScan,
     "Amenity": amenity_1.Amenity,
+    "AmenityAccess": amenityAccess_1.AmenityAccess,
+    "AmenityActionType": amenityActionType_1.AmenityActionType,
+    "AmenityBadge": amenityBadge_1.AmenityBadge,
+    "AmenityHours": amenityHours_1.AmenityHours,
     "AmenityId": amenityId_1.AmenityId,
+    "AmenityOpenNow": amenityOpenNow_1.AmenityOpenNow,
     "Announcement": announcement_1.Announcement,
     "ApplicableTerminals": applicableTerminals_1.ApplicableTerminals,
     "Assistant": assistant_1.Assistant,
@@ -1360,6 +1405,7 @@ let typeMap = {
     "CreateStaticVoucherCampaign": createStaticVoucherCampaign_1.CreateStaticVoucherCampaign,
     "CreateStaticVoucherCampaignWithVoucherWithCSV": createStaticVoucherCampaignWithVoucherWithCSV_1.CreateStaticVoucherCampaignWithVoucherWithCSV,
     "Dining": dining_1.Dining,
+    "DiningDressCode": diningDressCode_1.DiningDressCode,
     "Document": document_1.Document,
     "DuplicateRowFound": duplicateRowFound_1.DuplicateRowFound,
     "DynamicVoucher": dynamicVoucher_1.DynamicVoucher,
@@ -1401,6 +1447,7 @@ let typeMap = {
     "ForbiddenRequest": forbiddenRequest_1.ForbiddenRequest,
     "ForeignKeyDoesNotExist": foreignKeyDoesNotExist_1.ForeignKeyDoesNotExist,
     "Gaming": gaming_1.Gaming,
+    "GamingAgeLimit": gamingAgeLimit_1.GamingAgeLimit,
     "HelpDeskRequest": helpDeskRequest_1.HelpDeskRequest,
     "ImageGrid": imageGrid_1.ImageGrid,
     "ImportTicketsRequest": importTicketsRequest_1.ImportTicketsRequest,
@@ -1538,6 +1585,7 @@ let typeMap = {
     "Role": role_1.Role,
     "RoleAuditLog": roleAuditLog_1.RoleAuditLog,
     "RoomRate": roomRate_1.RoomRate,
+    "RoomRateRoomSizeUnit": roomRateRoomSizeUnit_1.RoomRateRoomSizeUnit,
     "SSImportedListRecipientCreateParams": sSImportedListRecipientCreateParams_1.SSImportedListRecipientCreateParams,
     "SSOptInSource": sSOptInSource_1.SSOptInSource,
     "SSOutboundStatuses": sSOutboundStatuses_1.SSOutboundStatuses,
@@ -1583,6 +1631,7 @@ let typeMap = {
     "WTAdvertisementCreditScan": wTAdvertisementCreditScan_1.WTAdvertisementCreditScan,
     "WTAdvertisementCreditUpdateParams": wTAdvertisementCreditUpdateParams_1.WTAdvertisementCreditUpdateParams,
     "WTAgeRestriction": wTAgeRestriction_1.WTAgeRestriction,
+    "WTAmenityAccess": wTAmenityAccess_1.WTAmenityAccess,
     "WTAmenityCreateParams": wTAmenityCreateParams_1.WTAmenityCreateParams,
     "WTAmenityUpdateParams": wTAmenityUpdateParams_1.WTAmenityUpdateParams,
     "WTAndroidKeystoreResponse": wTAndroidKeystoreResponse_1.WTAndroidKeystoreResponse,
@@ -1639,6 +1688,7 @@ let typeMap = {
     "WTDiningCreateParams": wTDiningCreateParams_1.WTDiningCreateParams,
     "WTDiningUpdateParams": wTDiningUpdateParams_1.WTDiningUpdateParams,
     "WTDisclosureBasis": wTDisclosureBasis_1.WTDisclosureBasis,
+    "WTDressCode": wTDressCode_1.WTDressCode,
     "WTDynamicVoucher": wTDynamicVoucher_1.WTDynamicVoucher,
     "WTDynamicVoucherCreateParams": wTDynamicVoucherCreateParams_1.WTDynamicVoucherCreateParams,
     "WTDynamicVoucherRedemption": wTDynamicVoucherRedemption_1.WTDynamicVoucherRedemption,
@@ -1692,6 +1742,9 @@ let typeMap = {
     "WTGuestDonationRequest": wTGuestDonationRequest_1.WTGuestDonationRequest,
     "WTGuestDonationRequestType": wTGuestDonationRequestType_1.WTGuestDonationRequestType,
     "WTGuestOrderReceipt": wTGuestOrderReceipt_1.WTGuestOrderReceipt,
+    "WTHours": wTHours_1.WTHours,
+    "WTHoursSpecialDate": wTHoursSpecialDate_1.WTHoursSpecialDate,
+    "WTHoursWindow": wTHoursWindow_1.WTHoursWindow,
     "WTImageGridCreateParams": wTImageGridCreateParams_1.WTImageGridCreateParams,
     "WTImageGridUpdateParams": wTImageGridUpdateParams_1.WTImageGridUpdateParams,
     "WTImportConsentBasis": wTImportConsentBasis_1.WTImportConsentBasis,
@@ -1703,6 +1756,9 @@ let typeMap = {
     "WTInfoGenesisRecordFilterParameters": wTInfoGenesisRecordFilterParameters_1.WTInfoGenesisRecordFilterParameters,
     "WTInfoGenesisRoutingIDs": wTInfoGenesisRoutingIDs_1.WTInfoGenesisRoutingIDs,
     "WTInfoGenesisUniquePostingIDs": wTInfoGenesisUniquePostingIDs_1.WTInfoGenesisUniquePostingIDs,
+    "WTItemActionType": wTItemActionType_1.WTItemActionType,
+    "WTItemBadge": wTItemBadge_1.WTItemBadge,
+    "WTItemPhoto": wTItemPhoto_1.WTItemPhoto,
     "WTLeadFiConsumerProfile": wTLeadFiConsumerProfile_1.WTLeadFiConsumerProfile,
     "WTLeadFiConsumerProfileAddress": wTLeadFiConsumerProfileAddress_1.WTLeadFiConsumerProfileAddress,
     "WTLeadFiConsumerProfileAssets": wTLeadFiConsumerProfileAssets_1.WTLeadFiConsumerProfileAssets,
@@ -1763,6 +1819,7 @@ let typeMap = {
     "WTMessageType": wTMessageType_1.WTMessageType,
     "WTNewsArticleCreateParams": wTNewsArticleCreateParams_1.WTNewsArticleCreateParams,
     "WTNewsArticleUpdateParams": wTNewsArticleUpdateParams_1.WTNewsArticleUpdateParams,
+    "WTOpenNow": wTOpenNow_1.WTOpenNow,
     "WTOptInList": wTOptInList_1.WTOptInList,
     "WTOptInListCreationParams": wTOptInListCreationParams_1.WTOptInListCreationParams,
     "WTOrder": wTOrder_1.WTOrder,
@@ -1846,8 +1903,10 @@ let typeMap = {
     "WTRelatedItems": wTRelatedItems_1.WTRelatedItems,
     "WTRelatedItemsUpdate": wTRelatedItemsUpdate_1.WTRelatedItemsUpdate,
     "WTRole": wTRole_1.WTRole,
+    "WTRoomAmenity": wTRoomAmenity_1.WTRoomAmenity,
     "WTRoomRateCreateParams": wTRoomRateCreateParams_1.WTRoomRateCreateParams,
     "WTRoomRateUpdateParams": wTRoomRateUpdateParams_1.WTRoomRateUpdateParams,
+    "WTRoomSizeUnit": wTRoomSizeUnit_1.WTRoomSizeUnit,
     "WTSMSAcquirePhoneNumber": wTSMSAcquirePhoneNumber_1.WTSMSAcquirePhoneNumber,
     "WTSMSImportOptInListSubscribers": wTSMSImportOptInListSubscribers_1.WTSMSImportOptInListSubscribers,
     "WTSMSImportedListCreate": wTSMSImportedListCreate_1.WTSMSImportedListCreate,
@@ -1903,6 +1962,7 @@ let typeMap = {
     "WTTwilioRequestAuthyCode": wTTwilioRequestAuthyCode_1.WTTwilioRequestAuthyCode,
     "WTTwilioVerifyAuthyCode": wTTwilioVerifyAuthyCode_1.WTTwilioVerifyAuthyCode,
     "WTTwilioVerifyAuthyCodeResponse": wTTwilioVerifyAuthyCodeResponse_1.WTTwilioVerifyAuthyCodeResponse,
+    "WTVenueAgeLimit": wTVenueAgeLimit_1.WTVenueAgeLimit,
     "WTVideoCreateParams": wTVideoCreateParams_1.WTVideoCreateParams,
     "WTVideoOrientation": wTVideoOrientation_1.WTVideoOrientation,
     "WTVideoPlaybackSource": wTVideoPlaybackSource_1.WTVideoPlaybackSource,

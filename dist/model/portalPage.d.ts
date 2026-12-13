@@ -74,5 +74,6 @@ export declare enum PortalPage {
     StripeConnect,
     AiAssistants,
     N8nIo,
-    WebsiteWidget
+    WebsiteWidget,
+    Orders
 }

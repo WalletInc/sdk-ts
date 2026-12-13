@@ -35,6 +35,16 @@ ImageGrid.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "altText",
+        "baseName": "altText",
+        "type": "any"
+    },
+    {
+        "name": "album",
+        "baseName": "album",
+        "type": "any"
+    },
+    {
         "name": "id",
         "baseName": "id",
         "type": "AmenityId"

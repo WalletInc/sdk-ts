@@ -78,7 +78,12 @@ model/advertisementCredit.ts
 model/advertisementCreditBroadcast.ts
 model/advertisementCreditScan.ts
 model/amenity.ts
+model/amenityAccess.ts
+model/amenityActionType.ts
+model/amenityBadge.ts
+model/amenityHours.ts
 model/amenityId.ts
+model/amenityOpenNow.ts
 model/announcement.ts
 model/applicableTerminals.ts
 model/assistant.ts
@@ -114,6 +119,7 @@ model/createRunOnThreadRequest.ts
 model/createStaticVoucherCampaign.ts
 model/createStaticVoucherCampaignWithVoucherWithCSV.ts
 model/dining.ts
+model/diningDressCode.ts
 model/document.ts
 model/duplicateRowFound.ts
 model/dynamicVoucher.ts
@@ -155,6 +161,7 @@ model/fetchStaticVouchersPage200Response.ts
 model/forbiddenRequest.ts
 model/foreignKeyDoesNotExist.ts
 model/gaming.ts
+model/gamingAgeLimit.ts
 model/helpDeskRequest.ts
 model/imageGrid.ts
 model/importTicketsRequest.ts
@@ -296,6 +303,7 @@ model/response.ts
 model/role.ts
 model/roleAuditLog.ts
 model/roomRate.ts
+model/roomRateRoomSizeUnit.ts
 model/sSImportedListRecipientCreateParams.ts
 model/sSOptInSource.ts
 model/sSOutboundStatuses.ts
@@ -344,6 +352,7 @@ model/wTAdvertisementCreditCreateParams.ts
 model/wTAdvertisementCreditScan.ts
 model/wTAdvertisementCreditUpdateParams.ts
 model/wTAgeRestriction.ts
+model/wTAmenityAccess.ts
 model/wTAmenityCreateParams.ts
 model/wTAmenityUpdateParams.ts
 model/wTAndroidKeystoreResponse.ts
@@ -400,6 +409,7 @@ model/wTCustomerSearchByPhoneNumber.ts
 model/wTDiningCreateParams.ts
 model/wTDiningUpdateParams.ts
 model/wTDisclosureBasis.ts
+model/wTDressCode.ts
 model/wTDynamicVoucher.ts
 model/wTDynamicVoucherCreateParams.ts
 model/wTDynamicVoucherRedemption.ts
@@ -453,6 +463,9 @@ model/wTGuestCreatePaymentIntentResponse.ts
 model/wTGuestDonationRequest.ts
 model/wTGuestDonationRequestType.ts
 model/wTGuestOrderReceipt.ts
+model/wTHours.ts
+model/wTHoursSpecialDate.ts
+model/wTHoursWindow.ts
 model/wTImageGridCreateParams.ts
 model/wTImageGridUpdateParams.ts
 model/wTImportConsentBasis.ts
@@ -464,6 +477,9 @@ model/wTInfoGenesisLookupRequestErrors.ts
 model/wTInfoGenesisRecordFilterParameters.ts
 model/wTInfoGenesisRoutingIDs.ts
 model/wTInfoGenesisUniquePostingIDs.ts
+model/wTItemActionType.ts
+model/wTItemBadge.ts
+model/wTItemPhoto.ts
 model/wTLeadFiConsumerProfile.ts
 model/wTLeadFiConsumerProfileAddress.ts
 model/wTLeadFiConsumerProfileAssets.ts
@@ -524,6 +540,7 @@ model/wTMessageInstance.ts
 model/wTMessageType.ts
 model/wTNewsArticleCreateParams.ts
 model/wTNewsArticleUpdateParams.ts
+model/wTOpenNow.ts
 model/wTOptInList.ts
 model/wTOptInListCreationParams.ts
 model/wTOrder.ts
@@ -608,8 +625,10 @@ model/wTRelatedItemUsage.ts
 model/wTRelatedItems.ts
 model/wTRelatedItemsUpdate.ts
 model/wTRole.ts
+model/wTRoomAmenity.ts
 model/wTRoomRateCreateParams.ts
 model/wTRoomRateUpdateParams.ts
+model/wTRoomSizeUnit.ts
 model/wTSMSAcquirePhoneNumber.ts
 model/wTSMSImportOptInListSubscribers.ts
 model/wTSMSImportedListCreate.ts
@@ -665,6 +684,7 @@ model/wTTrafficClass.ts
 model/wTTwilioRequestAuthyCode.ts
 model/wTTwilioVerifyAuthyCode.ts
 model/wTTwilioVerifyAuthyCodeResponse.ts
+model/wTVenueAgeLimit.ts
 model/wTVideoCreateParams.ts
 model/wTVideoOrientation.ts
 model/wTVideoPlaybackSource.ts

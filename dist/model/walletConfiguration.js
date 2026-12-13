@@ -235,6 +235,11 @@ WalletConfiguration.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "businessHours",
+        "baseName": "businessHours",
+        "type": "AmenityHours"
+    },
+    {
         "name": "isDonationEnabled",
         "baseName": "isDonationEnabled",
         "type": "any"
@@ -528,6 +533,11 @@ WalletConfiguration.attributeTypeMap = [
         "name": "desktopFrameByline",
         "baseName": "desktopFrameByline",
         "type": "any"
+    },
+    {
+        "name": "openNow",
+        "baseName": "openNow",
+        "type": "AmenityOpenNow"
     },
     {
         "name": "id",

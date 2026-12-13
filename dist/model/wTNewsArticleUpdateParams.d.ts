@@ -5,6 +5,7 @@ export declare class WTNewsArticleUpdateParams extends null<String, any> {
     'url': string;
     'mediaURL'?: string;
     'publishedDate'?: Date;
+    'isPinned'?: boolean;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

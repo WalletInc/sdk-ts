@@ -79,5 +79,6 @@ var PortalPage;
     PortalPage[PortalPage["AiAssistants"] = 'ai-assistants'] = "AiAssistants";
     PortalPage[PortalPage["N8nIo"] = 'n8n-io'] = "N8nIo";
     PortalPage[PortalPage["WebsiteWidget"] = 'website-widget'] = "WebsiteWidget";
+    PortalPage[PortalPage["Orders"] = 'orders'] = "Orders";
 })(PortalPage = exports.PortalPage || (exports.PortalPage = {}));
 //# sourceMappingURL=portalPage.js.map

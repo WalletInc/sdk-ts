@@ -38,6 +38,56 @@ WTLoungeCreateParams.attributeTypeMap = [
         "name": "additionalInfoURL",
         "baseName": "additionalInfoURL",
         "type": "any"
+    },
+    {
+        "name": "actionType",
+        "baseName": "actionType",
+        "type": "AmenityActionType"
+    },
+    {
+        "name": "photos",
+        "baseName": "photos",
+        "type": "any"
+    },
+    {
+        "name": "badge",
+        "baseName": "badge",
+        "type": "AmenityBadge"
+    },
+    {
+        "name": "showFrom",
+        "baseName": "showFrom",
+        "type": "any"
+    },
+    {
+        "name": "showUntil",
+        "baseName": "showUntil",
+        "type": "any"
+    },
+    {
+        "name": "hours",
+        "baseName": "hours",
+        "type": "AmenityHours"
+    },
+    {
+        "name": "priceLevel",
+        "baseName": "priceLevel",
+        "type": "any"
+    },
+    {
+        "name": "dressCode",
+        "baseName": "dressCode",
+        "type": "DiningDressCode"
+    },
+    {
+        "name": "ageLimit",
+        "baseName": "ageLimit",
+        "type": "GamingAgeLimit"
+    },
+    {
+        "name": "coverChargeCents",
+        "baseName": "coverChargeCents",
+        "type": "any"
     }
 ];
 //# sourceMappingURL=wTLoungeCreateParams.js.map

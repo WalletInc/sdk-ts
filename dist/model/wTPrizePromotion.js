@@ -158,6 +158,11 @@ WTPrizePromotion.attributeTypeMap = [
         "name": "oddsDisclosure",
         "baseName": "oddsDisclosure",
         "type": "any"
+    },
+    {
+        "name": "rulesUpdatedAt",
+        "baseName": "rulesUpdatedAt",
+        "type": "any"
     }
 ];
 //# sourceMappingURL=wTPrizePromotion.js.map

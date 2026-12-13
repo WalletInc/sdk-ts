@@ -1,3 +1,5 @@
+import { AmenityActionType } from './amenityActionType';
+import { AmenityBadge } from './amenityBadge';
 import { ProductTaxBehavior } from './productTaxBehavior';
 import { WTAgeRestriction } from './wTAgeRestriction';
 export declare class WTProductUpdateParams extends null<String, any> {
@@ -12,6 +14,11 @@ export declare class WTProductUpdateParams extends null<String, any> {
     'orderNumber': number;
     'mediaURL'?: string;
     'additionalInfoURL'?: any | null;
+    'actionType'?: AmenityActionType;
+    'photos'?: any | null;
+    'badge'?: AmenityBadge;
+    'showFrom'?: any | null;
+    'showUntil'?: any | null;
     'priceAmount'?: number;
     'currency'?: any | null;
     'isBuyable'?: boolean;

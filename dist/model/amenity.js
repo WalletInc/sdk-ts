@@ -40,6 +40,46 @@ Amenity.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "actionType",
+        "baseName": "actionType",
+        "type": "AmenityActionType"
+    },
+    {
+        "name": "photos",
+        "baseName": "photos",
+        "type": "any"
+    },
+    {
+        "name": "badge",
+        "baseName": "badge",
+        "type": "AmenityBadge"
+    },
+    {
+        "name": "showFrom",
+        "baseName": "showFrom",
+        "type": "any"
+    },
+    {
+        "name": "showUntil",
+        "baseName": "showUntil",
+        "type": "any"
+    },
+    {
+        "name": "hours",
+        "baseName": "hours",
+        "type": "AmenityHours"
+    },
+    {
+        "name": "location",
+        "baseName": "location",
+        "type": "any"
+    },
+    {
+        "name": "access",
+        "baseName": "access",
+        "type": "AmenityAccess"
+    },
+    {
         "name": "id",
         "baseName": "id",
         "type": "AmenityId"
@@ -58,6 +98,11 @@ Amenity.attributeTypeMap = [
         "name": "isActive",
         "baseName": "isActive",
         "type": "any"
+    },
+    {
+        "name": "openNow",
+        "baseName": "openNow",
+        "type": "AmenityOpenNow"
     },
     {
         "name": "merchantID",

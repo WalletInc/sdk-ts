@@ -40,6 +40,11 @@ NewsArticle.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "isPinned",
+        "baseName": "isPinned",
+        "type": "any"
+    },
+    {
         "name": "id",
         "baseName": "id",
         "type": "AmenityId"

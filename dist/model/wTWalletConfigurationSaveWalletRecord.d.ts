@@ -1,3 +1,4 @@
+import { AmenityHours } from './amenityHours';
 import { WTWalletConfigurationSaveWalletRecordApplePassStyle } from './wTWalletConfigurationSaveWalletRecordApplePassStyle';
 import { WTWalletConfigurationSaveWalletRecordDonationLabel } from './wTWalletConfigurationSaveWalletRecordDonationLabel';
 import { WTWalletConfigurationSaveWalletRecordGooglePassStyle } from './wTWalletConfigurationSaveWalletRecordGooglePassStyle';
@@ -51,6 +52,7 @@ export declare class WTWalletConfigurationSaveWalletRecord extends null<String, 
     'isDining'?: any | null;
     'isLounges'?: any | null;
     'isMapDirections'?: any | null;
+    'businessHours'?: AmenityHours;
     'isDonationEnabled'?: any | null;
     'donationLabel'?: WTWalletConfigurationSaveWalletRecordDonationLabel;
     'isLinkBook'?: any | null;

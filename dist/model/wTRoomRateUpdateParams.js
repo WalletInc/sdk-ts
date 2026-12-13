@@ -38,6 +38,61 @@ WTRoomRateUpdateParams.attributeTypeMap = [
         "name": "additionalInfoURL",
         "baseName": "additionalInfoURL",
         "type": "any"
+    },
+    {
+        "name": "actionType",
+        "baseName": "actionType",
+        "type": "AmenityActionType"
+    },
+    {
+        "name": "photos",
+        "baseName": "photos",
+        "type": "any"
+    },
+    {
+        "name": "badge",
+        "baseName": "badge",
+        "type": "AmenityBadge"
+    },
+    {
+        "name": "showFrom",
+        "baseName": "showFrom",
+        "type": "any"
+    },
+    {
+        "name": "showUntil",
+        "baseName": "showUntil",
+        "type": "any"
+    },
+    {
+        "name": "sleeps",
+        "baseName": "sleeps",
+        "type": "any"
+    },
+    {
+        "name": "bedType",
+        "baseName": "bedType",
+        "type": "any"
+    },
+    {
+        "name": "roomSize",
+        "baseName": "roomSize",
+        "type": "any"
+    },
+    {
+        "name": "roomSizeUnit",
+        "baseName": "roomSizeUnit",
+        "type": "RoomRateRoomSizeUnit"
+    },
+    {
+        "name": "roomAmenities",
+        "baseName": "roomAmenities",
+        "type": "any"
+    },
+    {
+        "name": "isPriceFrom",
+        "baseName": "isPriceFrom",
+        "type": "boolean"
     }
 ];
 //# sourceMappingURL=wTRoomRateUpdateParams.js.map

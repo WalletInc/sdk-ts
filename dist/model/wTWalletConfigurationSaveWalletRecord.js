@@ -235,6 +235,11 @@ WTWalletConfigurationSaveWalletRecord.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "businessHours",
+        "baseName": "businessHours",
+        "type": "AmenityHours"
+    },
+    {
         "name": "isDonationEnabled",
         "baseName": "isDonationEnabled",
         "type": "any"

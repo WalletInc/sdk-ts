@@ -65,6 +65,31 @@ WTProductUpdateParams.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "actionType",
+        "baseName": "actionType",
+        "type": "AmenityActionType"
+    },
+    {
+        "name": "photos",
+        "baseName": "photos",
+        "type": "any"
+    },
+    {
+        "name": "badge",
+        "baseName": "badge",
+        "type": "AmenityBadge"
+    },
+    {
+        "name": "showFrom",
+        "baseName": "showFrom",
+        "type": "any"
+    },
+    {
+        "name": "showUntil",
+        "baseName": "showUntil",
+        "type": "any"
+    },
+    {
         "name": "priceAmount",
         "baseName": "priceAmount",
         "type": "number"

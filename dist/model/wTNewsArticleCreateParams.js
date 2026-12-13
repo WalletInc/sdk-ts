@@ -38,6 +38,11 @@ WTNewsArticleCreateParams.attributeTypeMap = [
         "name": "publishedDate",
         "baseName": "publishedDate",
         "type": "Date"
+    },
+    {
+        "name": "isPinned",
+        "baseName": "isPinned",
+        "type": "boolean"
     }
 ];
 //# sourceMappingURL=wTNewsArticleCreateParams.js.map

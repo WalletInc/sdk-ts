@@ -5,6 +5,7 @@ export declare class PickWTNewsArticleUpdateParamsExcludeKeyofWTNewsArticleUpdat
     'url': string;
     'mediaURL'?: string;
     'publishedDate'?: Date;
+    'isPinned'?: boolean;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

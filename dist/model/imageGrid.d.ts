@@ -5,6 +5,8 @@ export declare class ImageGrid extends null<String, any> {
     'mediaURL': any | null;
     'sequenceNumber': any | null;
     'isPinned'?: any | null;
+    'altText'?: any | null;
+    'album'?: any | null;
     'id': AmenityId;
     'createdAt': any | null;
     'updatedAt': any | null;

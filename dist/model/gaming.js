@@ -40,6 +40,61 @@ Gaming.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "actionType",
+        "baseName": "actionType",
+        "type": "AmenityActionType"
+    },
+    {
+        "name": "photos",
+        "baseName": "photos",
+        "type": "any"
+    },
+    {
+        "name": "badge",
+        "baseName": "badge",
+        "type": "AmenityBadge"
+    },
+    {
+        "name": "showFrom",
+        "baseName": "showFrom",
+        "type": "any"
+    },
+    {
+        "name": "showUntil",
+        "baseName": "showUntil",
+        "type": "any"
+    },
+    {
+        "name": "hours",
+        "baseName": "hours",
+        "type": "AmenityHours"
+    },
+    {
+        "name": "ageLimit",
+        "baseName": "ageLimit",
+        "type": "GamingAgeLimit"
+    },
+    {
+        "name": "gameType",
+        "baseName": "gameType",
+        "type": "any"
+    },
+    {
+        "name": "minBetCents",
+        "baseName": "minBetCents",
+        "type": "any"
+    },
+    {
+        "name": "maxBetCents",
+        "baseName": "maxBetCents",
+        "type": "any"
+    },
+    {
+        "name": "location",
+        "baseName": "location",
+        "type": "any"
+    },
+    {
         "name": "id",
         "baseName": "id",
         "type": "AmenityId"
@@ -58,6 +113,11 @@ Gaming.attributeTypeMap = [
         "name": "isActive",
         "baseName": "isActive",
         "type": "any"
+    },
+    {
+        "name": "openNow",
+        "baseName": "openNow",
+        "type": "AmenityOpenNow"
     },
     {
         "name": "merchantID",

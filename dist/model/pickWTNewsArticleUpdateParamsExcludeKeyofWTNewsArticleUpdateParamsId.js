@@ -38,6 +38,11 @@ PickWTNewsArticleUpdateParamsExcludeKeyofWTNewsArticleUpdateParamsId.attributeTy
         "name": "publishedDate",
         "baseName": "publishedDate",
         "type": "Date"
+    },
+    {
+        "name": "isPinned",
+        "baseName": "isPinned",
+        "type": "boolean"
     }
 ];
 //# sourceMappingURL=pickWTNewsArticleUpdateParamsExcludeKeyofWTNewsArticleUpdateParamsId.js.map

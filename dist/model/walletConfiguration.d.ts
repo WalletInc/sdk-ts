@@ -1,3 +1,5 @@
+import { AmenityHours } from './amenityHours';
+import { AmenityOpenNow } from './amenityOpenNow';
 import { WTWalletConfigurationSaveWalletRecordApplePassStyle } from './wTWalletConfigurationSaveWalletRecordApplePassStyle';
 import { WTWalletConfigurationSaveWalletRecordDonationLabel } from './wTWalletConfigurationSaveWalletRecordDonationLabel';
 import { WTWalletConfigurationSaveWalletRecordGooglePassStyle } from './wTWalletConfigurationSaveWalletRecordGooglePassStyle';
@@ -51,6 +53,7 @@ export declare class WalletConfiguration extends null<String, any> {
     'isDining': any | null;
     'isLounges': any | null;
     'isMapDirections': any | null;
+    'businessHours'?: AmenityHours;
     'isDonationEnabled': any | null;
     'donationLabel'?: WTWalletConfigurationSaveWalletRecordDonationLabel;
     'isLinkBook': any | null;
@@ -110,6 +113,7 @@ export declare class WalletConfiguration extends null<String, any> {
     'desktopFrameBackgroundColor'?: any | null;
     'desktopFrameBackgroundImageURL'?: any | null;
     'desktopFrameByline'?: any | null;
+    'openNow'?: AmenityOpenNow;
     'id': string;
     'createdAt': any | null;
     'updatedAt': any | null;

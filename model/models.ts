@@ -11,7 +11,12 @@ export * from './advertisementCredit';
 export * from './advertisementCreditBroadcast';
 export * from './advertisementCreditScan';
 export * from './amenity';
+export * from './amenityAccess';
+export * from './amenityActionType';
+export * from './amenityBadge';
+export * from './amenityHours';
 export * from './amenityId';
+export * from './amenityOpenNow';
 export * from './announcement';
 export * from './applicableTerminals';
 export * from './assistant';
@@ -47,6 +52,7 @@ export * from './createRunOnThreadRequest';
 export * from './createStaticVoucherCampaign';
 export * from './createStaticVoucherCampaignWithVoucherWithCSV';
 export * from './dining';
+export * from './diningDressCode';
 export * from './document';
 export * from './duplicateRowFound';
 export * from './dynamicVoucher';
@@ -88,6 +94,7 @@ export * from './fetchStaticVouchersPage200Response';
 export * from './forbiddenRequest';
 export * from './foreignKeyDoesNotExist';
 export * from './gaming';
+export * from './gamingAgeLimit';
 export * from './helpDeskRequest';
 export * from './imageGrid';
 export * from './importTicketsRequest';
@@ -228,6 +235,7 @@ export * from './response';
 export * from './role';
 export * from './roleAuditLog';
 export * from './roomRate';
+export * from './roomRateRoomSizeUnit';
 export * from './sSImportedListRecipientCreateParams';
 export * from './sSOptInSource';
 export * from './sSOutboundStatuses';
@@ -276,6 +284,7 @@ export * from './wTAdvertisementCreditCreateParams';
 export * from './wTAdvertisementCreditScan';
 export * from './wTAdvertisementCreditUpdateParams';
 export * from './wTAgeRestriction';
+export * from './wTAmenityAccess';
 export * from './wTAmenityCreateParams';
 export * from './wTAmenityUpdateParams';
 export * from './wTAndroidKeystoreResponse';
@@ -332,6 +341,7 @@ export * from './wTCustomerSearchByPhoneNumber';
 export * from './wTDiningCreateParams';
 export * from './wTDiningUpdateParams';
 export * from './wTDisclosureBasis';
+export * from './wTDressCode';
 export * from './wTDynamicVoucher';
 export * from './wTDynamicVoucherCreateParams';
 export * from './wTDynamicVoucherRedemption';
@@ -385,6 +395,9 @@ export * from './wTGuestCreatePaymentIntentResponse';
 export * from './wTGuestDonationRequest';
 export * from './wTGuestDonationRequestType';
 export * from './wTGuestOrderReceipt';
+export * from './wTHours';
+export * from './wTHoursSpecialDate';
+export * from './wTHoursWindow';
 export * from './wTImageGridCreateParams';
 export * from './wTImageGridUpdateParams';
 export * from './wTImportConsentBasis';
@@ -396,6 +409,9 @@ export * from './wTInfoGenesisLookupRequestErrors';
 export * from './wTInfoGenesisRecordFilterParameters';
 export * from './wTInfoGenesisRoutingIDs';
 export * from './wTInfoGenesisUniquePostingIDs';
+export * from './wTItemActionType';
+export * from './wTItemBadge';
+export * from './wTItemPhoto';
 export * from './wTLeadFiConsumerProfile';
 export * from './wTLeadFiConsumerProfileAddress';
 export * from './wTLeadFiConsumerProfileAssets';
@@ -456,6 +472,7 @@ export * from './wTMessageInstance';
 export * from './wTMessageType';
 export * from './wTNewsArticleCreateParams';
 export * from './wTNewsArticleUpdateParams';
+export * from './wTOpenNow';
 export * from './wTOptInList';
 export * from './wTOptInListCreationParams';
 export * from './wTOrder';
@@ -540,8 +557,10 @@ export * from './wTRelatedItemUsage';
 export * from './wTRelatedItems';
 export * from './wTRelatedItemsUpdate';
 export * from './wTRole';
+export * from './wTRoomAmenity';
 export * from './wTRoomRateCreateParams';
 export * from './wTRoomRateUpdateParams';
+export * from './wTRoomSizeUnit';
 export * from './wTSMSAcquirePhoneNumber';
 export * from './wTSMSImportOptInListSubscribers';
 export * from './wTSMSImportedListCreate';
@@ -597,6 +616,7 @@ export * from './wTTrafficClass';
 export * from './wTTwilioRequestAuthyCode';
 export * from './wTTwilioVerifyAuthyCode';
 export * from './wTTwilioVerifyAuthyCodeResponse';
+export * from './wTVenueAgeLimit';
 export * from './wTVideoCreateParams';
 export * from './wTVideoOrientation';
 export * from './wTVideoPlaybackSource';
@@ -661,7 +681,12 @@ import { AdvertisementCredit } from './advertisementCredit';
 import { AdvertisementCreditBroadcast } from './advertisementCreditBroadcast';
 import { AdvertisementCreditScan } from './advertisementCreditScan';
 import { Amenity } from './amenity';
+import { AmenityAccess } from './amenityAccess';
+import { AmenityActionType } from './amenityActionType';
+import { AmenityBadge } from './amenityBadge';
+import { AmenityHours } from './amenityHours';
 import { AmenityId } from './amenityId';
+import { AmenityOpenNow } from './amenityOpenNow';
 import { Announcement } from './announcement';
 import { ApplicableTerminals } from './applicableTerminals';
 import { Assistant } from './assistant';
@@ -697,6 +722,7 @@ import { CreateRunOnThreadRequest } from './createRunOnThreadRequest';
 import { CreateStaticVoucherCampaign } from './createStaticVoucherCampaign';
 import { CreateStaticVoucherCampaignWithVoucherWithCSV } from './createStaticVoucherCampaignWithVoucherWithCSV';
 import { Dining } from './dining';
+import { DiningDressCode } from './diningDressCode';
 import { Document } from './document';
 import { DuplicateRowFound } from './duplicateRowFound';
 import { DynamicVoucher } from './dynamicVoucher';
@@ -738,6 +764,7 @@ import { FetchStaticVouchersPage200Response } from './fetchStaticVouchersPage200
 import { ForbiddenRequest } from './forbiddenRequest';
 import { ForeignKeyDoesNotExist } from './foreignKeyDoesNotExist';
 import { Gaming } from './gaming';
+import { GamingAgeLimit } from './gamingAgeLimit';
 import { HelpDeskRequest } from './helpDeskRequest';
 import { ImageGrid } from './imageGrid';
 import { ImportTicketsRequest } from './importTicketsRequest';
@@ -878,6 +905,7 @@ import { Response } from './response';
 import { Role } from './role';
 import { RoleAuditLog } from './roleAuditLog';
 import { RoomRate } from './roomRate';
+import { RoomRateRoomSizeUnit } from './roomRateRoomSizeUnit';
 import { SSImportedListRecipientCreateParams } from './sSImportedListRecipientCreateParams';
 import { SSOptInSource } from './sSOptInSource';
 import { SSOutboundStatuses } from './sSOutboundStatuses';
@@ -926,6 +954,7 @@ import { WTAdvertisementCreditCreateParams } from './wTAdvertisementCreditCreate
 import { WTAdvertisementCreditScan } from './wTAdvertisementCreditScan';
 import { WTAdvertisementCreditUpdateParams } from './wTAdvertisementCreditUpdateParams';
 import { WTAgeRestriction } from './wTAgeRestriction';
+import { WTAmenityAccess } from './wTAmenityAccess';
 import { WTAmenityCreateParams } from './wTAmenityCreateParams';
 import { WTAmenityUpdateParams } from './wTAmenityUpdateParams';
 import { WTAndroidKeystoreResponse } from './wTAndroidKeystoreResponse';
@@ -982,6 +1011,7 @@ import { WTCustomerSearchByPhoneNumber } from './wTCustomerSearchByPhoneNumber';
 import { WTDiningCreateParams } from './wTDiningCreateParams';
 import { WTDiningUpdateParams } from './wTDiningUpdateParams';
 import { WTDisclosureBasis } from './wTDisclosureBasis';
+import { WTDressCode } from './wTDressCode';
 import { WTDynamicVoucher } from './wTDynamicVoucher';
 import { WTDynamicVoucherCreateParams } from './wTDynamicVoucherCreateParams';
 import { WTDynamicVoucherRedemption } from './wTDynamicVoucherRedemption';
@@ -1035,6 +1065,9 @@ import { WTGuestCreatePaymentIntentResponse } from './wTGuestCreatePaymentIntent
 import { WTGuestDonationRequest } from './wTGuestDonationRequest';
 import { WTGuestDonationRequestType } from './wTGuestDonationRequestType';
 import { WTGuestOrderReceipt } from './wTGuestOrderReceipt';
+import { WTHours } from './wTHours';
+import { WTHoursSpecialDate } from './wTHoursSpecialDate';
+import { WTHoursWindow } from './wTHoursWindow';
 import { WTImageGridCreateParams } from './wTImageGridCreateParams';
 import { WTImageGridUpdateParams } from './wTImageGridUpdateParams';
 import { WTImportConsentBasis } from './wTImportConsentBasis';
@@ -1046,6 +1079,9 @@ import { WTInfoGenesisLookupRequestErrors } from './wTInfoGenesisLookupRequestEr
 import { WTInfoGenesisRecordFilterParameters } from './wTInfoGenesisRecordFilterParameters';
 import { WTInfoGenesisRoutingIDs } from './wTInfoGenesisRoutingIDs';
 import { WTInfoGenesisUniquePostingIDs } from './wTInfoGenesisUniquePostingIDs';
+import { WTItemActionType } from './wTItemActionType';
+import { WTItemBadge } from './wTItemBadge';
+import { WTItemPhoto } from './wTItemPhoto';
 import { WTLeadFiConsumerProfile } from './wTLeadFiConsumerProfile';
 import { WTLeadFiConsumerProfileAddress } from './wTLeadFiConsumerProfileAddress';
 import { WTLeadFiConsumerProfileAssets } from './wTLeadFiConsumerProfileAssets';
@@ -1106,6 +1142,7 @@ import { WTMessageInstance } from './wTMessageInstance';
 import { WTMessageType } from './wTMessageType';
 import { WTNewsArticleCreateParams } from './wTNewsArticleCreateParams';
 import { WTNewsArticleUpdateParams } from './wTNewsArticleUpdateParams';
+import { WTOpenNow } from './wTOpenNow';
 import { WTOptInList } from './wTOptInList';
 import { WTOptInListCreationParams } from './wTOptInListCreationParams';
 import { WTOrder } from './wTOrder';
@@ -1190,8 +1227,10 @@ import { WTRelatedItemUsage } from './wTRelatedItemUsage';
 import { WTRelatedItems } from './wTRelatedItems';
 import { WTRelatedItemsUpdate } from './wTRelatedItemsUpdate';
 import { WTRole } from './wTRole';
+import { WTRoomAmenity } from './wTRoomAmenity';
 import { WTRoomRateCreateParams } from './wTRoomRateCreateParams';
 import { WTRoomRateUpdateParams } from './wTRoomRateUpdateParams';
+import { WTRoomSizeUnit } from './wTRoomSizeUnit';
 import { WTSMSAcquirePhoneNumber } from './wTSMSAcquirePhoneNumber';
 import { WTSMSImportOptInListSubscribers } from './wTSMSImportOptInListSubscribers';
 import { WTSMSImportedListCreate } from './wTSMSImportedListCreate';
@@ -1247,6 +1286,7 @@ import { WTTrafficClass } from './wTTrafficClass';
 import { WTTwilioRequestAuthyCode } from './wTTwilioRequestAuthyCode';
 import { WTTwilioVerifyAuthyCode } from './wTTwilioVerifyAuthyCode';
 import { WTTwilioVerifyAuthyCodeResponse } from './wTTwilioVerifyAuthyCodeResponse';
+import { WTVenueAgeLimit } from './wTVenueAgeLimit';
 import { WTVideoCreateParams } from './wTVideoCreateParams';
 import { WTVideoOrientation } from './wTVideoOrientation';
 import { WTVideoPlaybackSource } from './wTVideoPlaybackSource';
@@ -1341,7 +1381,12 @@ let typeMap: {[index: string]: any} = {
     "AdvertisementCreditBroadcast": AdvertisementCreditBroadcast,
     "AdvertisementCreditScan": AdvertisementCreditScan,
     "Amenity": Amenity,
+    "AmenityAccess": AmenityAccess,
+    "AmenityActionType": AmenityActionType,
+    "AmenityBadge": AmenityBadge,
+    "AmenityHours": AmenityHours,
     "AmenityId": AmenityId,
+    "AmenityOpenNow": AmenityOpenNow,
     "Announcement": Announcement,
     "ApplicableTerminals": ApplicableTerminals,
     "Assistant": Assistant,
@@ -1363,6 +1408,7 @@ let typeMap: {[index: string]: any} = {
     "CreateStaticVoucherCampaign": CreateStaticVoucherCampaign,
     "CreateStaticVoucherCampaignWithVoucherWithCSV": CreateStaticVoucherCampaignWithVoucherWithCSV,
     "Dining": Dining,
+    "DiningDressCode": DiningDressCode,
     "Document": Document,
     "DuplicateRowFound": DuplicateRowFound,
     "DynamicVoucher": DynamicVoucher,
@@ -1404,6 +1450,7 @@ let typeMap: {[index: string]: any} = {
     "ForbiddenRequest": ForbiddenRequest,
     "ForeignKeyDoesNotExist": ForeignKeyDoesNotExist,
     "Gaming": Gaming,
+    "GamingAgeLimit": GamingAgeLimit,
     "HelpDeskRequest": HelpDeskRequest,
     "ImageGrid": ImageGrid,
     "ImportTicketsRequest": ImportTicketsRequest,
@@ -1541,6 +1588,7 @@ let typeMap: {[index: string]: any} = {
     "Role": Role,
     "RoleAuditLog": RoleAuditLog,
     "RoomRate": RoomRate,
+    "RoomRateRoomSizeUnit": RoomRateRoomSizeUnit,
     "SSImportedListRecipientCreateParams": SSImportedListRecipientCreateParams,
     "SSOptInSource": SSOptInSource,
     "SSOutboundStatuses": SSOutboundStatuses,
@@ -1586,6 +1634,7 @@ let typeMap: {[index: string]: any} = {
     "WTAdvertisementCreditScan": WTAdvertisementCreditScan,
     "WTAdvertisementCreditUpdateParams": WTAdvertisementCreditUpdateParams,
     "WTAgeRestriction": WTAgeRestriction,
+    "WTAmenityAccess": WTAmenityAccess,
     "WTAmenityCreateParams": WTAmenityCreateParams,
     "WTAmenityUpdateParams": WTAmenityUpdateParams,
     "WTAndroidKeystoreResponse": WTAndroidKeystoreResponse,
@@ -1642,6 +1691,7 @@ let typeMap: {[index: string]: any} = {
     "WTDiningCreateParams": WTDiningCreateParams,
     "WTDiningUpdateParams": WTDiningUpdateParams,
     "WTDisclosureBasis": WTDisclosureBasis,
+    "WTDressCode": WTDressCode,
     "WTDynamicVoucher": WTDynamicVoucher,
     "WTDynamicVoucherCreateParams": WTDynamicVoucherCreateParams,
     "WTDynamicVoucherRedemption": WTDynamicVoucherRedemption,
@@ -1695,6 +1745,9 @@ let typeMap: {[index: string]: any} = {
     "WTGuestDonationRequest": WTGuestDonationRequest,
     "WTGuestDonationRequestType": WTGuestDonationRequestType,
     "WTGuestOrderReceipt": WTGuestOrderReceipt,
+    "WTHours": WTHours,
+    "WTHoursSpecialDate": WTHoursSpecialDate,
+    "WTHoursWindow": WTHoursWindow,
     "WTImageGridCreateParams": WTImageGridCreateParams,
     "WTImageGridUpdateParams": WTImageGridUpdateParams,
     "WTImportConsentBasis": WTImportConsentBasis,
@@ -1706,6 +1759,9 @@ let typeMap: {[index: string]: any} = {
     "WTInfoGenesisRecordFilterParameters": WTInfoGenesisRecordFilterParameters,
     "WTInfoGenesisRoutingIDs": WTInfoGenesisRoutingIDs,
     "WTInfoGenesisUniquePostingIDs": WTInfoGenesisUniquePostingIDs,
+    "WTItemActionType": WTItemActionType,
+    "WTItemBadge": WTItemBadge,
+    "WTItemPhoto": WTItemPhoto,
     "WTLeadFiConsumerProfile": WTLeadFiConsumerProfile,
     "WTLeadFiConsumerProfileAddress": WTLeadFiConsumerProfileAddress,
     "WTLeadFiConsumerProfileAssets": WTLeadFiConsumerProfileAssets,
@@ -1766,6 +1822,7 @@ let typeMap: {[index: string]: any} = {
     "WTMessageType": WTMessageType,
     "WTNewsArticleCreateParams": WTNewsArticleCreateParams,
     "WTNewsArticleUpdateParams": WTNewsArticleUpdateParams,
+    "WTOpenNow": WTOpenNow,
     "WTOptInList": WTOptInList,
     "WTOptInListCreationParams": WTOptInListCreationParams,
     "WTOrder": WTOrder,
@@ -1849,8 +1906,10 @@ let typeMap: {[index: string]: any} = {
     "WTRelatedItems": WTRelatedItems,
     "WTRelatedItemsUpdate": WTRelatedItemsUpdate,
     "WTRole": WTRole,
+    "WTRoomAmenity": WTRoomAmenity,
     "WTRoomRateCreateParams": WTRoomRateCreateParams,
     "WTRoomRateUpdateParams": WTRoomRateUpdateParams,
+    "WTRoomSizeUnit": WTRoomSizeUnit,
     "WTSMSAcquirePhoneNumber": WTSMSAcquirePhoneNumber,
     "WTSMSImportOptInListSubscribers": WTSMSImportOptInListSubscribers,
     "WTSMSImportedListCreate": WTSMSImportedListCreate,
@@ -1906,6 +1965,7 @@ let typeMap: {[index: string]: any} = {
     "WTTwilioRequestAuthyCode": WTTwilioRequestAuthyCode,
     "WTTwilioVerifyAuthyCode": WTTwilioVerifyAuthyCode,
     "WTTwilioVerifyAuthyCodeResponse": WTTwilioVerifyAuthyCodeResponse,
+    "WTVenueAgeLimit": WTVenueAgeLimit,
     "WTVideoCreateParams": WTVideoCreateParams,
     "WTVideoOrientation": WTVideoOrientation,
     "WTVideoPlaybackSource": WTVideoPlaybackSource,

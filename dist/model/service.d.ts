@@ -1,3 +1,5 @@
+import { AmenityActionType } from './amenityActionType';
+import { AmenityBadge } from './amenityBadge';
 import { AmenityId } from './amenityId';
 import { ProductTaxBehavior } from './productTaxBehavior';
 import { WTAgeRestriction } from './wTAgeRestriction';
@@ -13,6 +15,13 @@ export declare class Service extends null<String, any> {
     'orderNumber': any | null;
     'mediaURL'?: any | null;
     'additionalInfoURL'?: any | null;
+    'actionType'?: AmenityActionType;
+    'photos'?: any | null;
+    'badge'?: AmenityBadge;
+    'showFrom'?: any | null;
+    'showUntil'?: any | null;
+    'durationMinutes'?: any | null;
+    'isPriceFrom'?: any | null;
     'priceAmount'?: any | null;
     'currency'?: any | null;
     'isBuyable'?: any | null;

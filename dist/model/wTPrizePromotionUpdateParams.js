@@ -23,6 +23,11 @@ WTPrizePromotionUpdateParams.attributeTypeMap = [
         "name": "endDate",
         "baseName": "endDate",
         "type": "any"
+    },
+    {
+        "name": "title",
+        "baseName": "title",
+        "type": "any"
     }
 ];
 //# sourceMappingURL=wTPrizePromotionUpdateParams.js.map

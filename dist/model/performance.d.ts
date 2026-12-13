@@ -1,3 +1,5 @@
+import { AmenityActionType } from './amenityActionType';
+import { AmenityBadge } from './amenityBadge';
 import { AmenityId } from './amenityId';
 export declare class Performance extends null<String, any> {
     'title': any | null;
@@ -5,6 +7,12 @@ export declare class Performance extends null<String, any> {
     'startDateTime': any | null;
     'price': any | null;
     'url': any | null;
+    'actionType'?: AmenityActionType;
+    'photos'?: any | null;
+    'badge'?: AmenityBadge;
+    'showFrom'?: any | null;
+    'showUntil'?: any | null;
+    'endDateTime'?: any | null;
     'orderNumber': any | null;
     'isSoldOut': any | null;
     'mediaURL'?: any | null;

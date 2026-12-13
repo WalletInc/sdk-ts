@@ -34,6 +34,7 @@ export declare class WTPrizePromotion extends null<String, any> {
     'isActive': any | null;
     'totalPrizePoolValue': any | null;
     'oddsDisclosure': any | null;
+    'rulesUpdatedAt'?: any | null;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;
