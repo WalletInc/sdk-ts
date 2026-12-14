@@ -1,6 +1,6 @@
 /**
  * wallet-api
- * Wallet Inc. API reference.  **Spec version 2.75.0**, built 2026-12-14T12:12:25.538Z
+ * Wallet Inc. API reference.  **Spec version 2.75.0**, built 2026-12-14T16:03:03.742Z
  *
  * The version of the OpenAPI document: 2.75.0
  * Contact: development@wallet.inc
@@ -28,6 +28,10 @@ export class FalsumField extends null<String, any> {
     * The provided value
     */
     'value': any | null;
+    /**
+    * A machine-readable reason, when the API gives one (e.g. `MFA_REQUIRED`). Branch on this, not on the message.
+    */
+    'code'?: any | null;
 
     static discriminator: string | undefined = undefined;
 
@@ -45,6 +49,11 @@ export class FalsumField extends null<String, any> {
         {
             "name": "value",
             "baseName": "value",
+            "type": "any"
+        },
+        {
+            "name": "code",
+            "baseName": "code",
             "type": "any"
         }    ];
 

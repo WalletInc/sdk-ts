@@ -18,6 +18,11 @@ FalsumError.attributeTypeMap = [
         "name": "fields",
         "baseName": "fields",
         "type": "any"
+    },
+    {
+        "name": "mfaChallenge",
+        "baseName": "mfaChallenge",
+        "type": "any"
     }
 ];
 //# sourceMappingURL=falsumError.js.map

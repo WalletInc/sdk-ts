@@ -15,6 +15,7 @@ export declare class WTAuthenticationLoginResponse extends null<String, any> {
     'merchantCurrencyAbbreviation'?: any | null;
     'merchantIndustry': any | null;
     'customDomain'?: any | null;
+    'mfaSetupRequired'?: any | null;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

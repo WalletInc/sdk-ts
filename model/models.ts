@@ -293,6 +293,7 @@ export * from './wTAuthenticationCheckSessionTokenStatusResponse';
 export * from './wTAuthenticationForgotPassword';
 export * from './wTAuthenticationLoginRequest';
 export * from './wTAuthenticationLoginResponse';
+export * from './wTAuthenticationLoginSecondFactorRequest';
 export * from './wTAuthenticationRegister';
 export * from './wTAuthenticationRequestResetPassword';
 export * from './wTAuthenticationResetPassword';
@@ -619,6 +620,11 @@ export * from './wTTrafficClass';
 export * from './wTTwilioRequestAuthyCode';
 export * from './wTTwilioVerifyAuthyCode';
 export * from './wTTwilioVerifyAuthyCodeResponse';
+export * from './wTTwoFactorCode';
+export * from './wTTwoFactorDisable';
+export * from './wTTwoFactorRecoveryCodes';
+export * from './wTTwoFactorSetup';
+export * from './wTTwoFactorStatus';
 export * from './wTVenueAgeLimit';
 export * from './wTVideoCreateParams';
 export * from './wTVideoOrientation';
@@ -966,6 +972,7 @@ import { WTAuthenticationCheckSessionTokenStatusResponse } from './wTAuthenticat
 import { WTAuthenticationForgotPassword } from './wTAuthenticationForgotPassword';
 import { WTAuthenticationLoginRequest } from './wTAuthenticationLoginRequest';
 import { WTAuthenticationLoginResponse } from './wTAuthenticationLoginResponse';
+import { WTAuthenticationLoginSecondFactorRequest } from './wTAuthenticationLoginSecondFactorRequest';
 import { WTAuthenticationRegister } from './wTAuthenticationRegister';
 import { WTAuthenticationRequestResetPassword } from './wTAuthenticationRequestResetPassword';
 import { WTAuthenticationResetPassword } from './wTAuthenticationResetPassword';
@@ -1292,6 +1299,11 @@ import { WTTrafficClass } from './wTTrafficClass';
 import { WTTwilioRequestAuthyCode } from './wTTwilioRequestAuthyCode';
 import { WTTwilioVerifyAuthyCode } from './wTTwilioVerifyAuthyCode';
 import { WTTwilioVerifyAuthyCodeResponse } from './wTTwilioVerifyAuthyCodeResponse';
+import { WTTwoFactorCode } from './wTTwoFactorCode';
+import { WTTwoFactorDisable } from './wTTwoFactorDisable';
+import { WTTwoFactorRecoveryCodes } from './wTTwoFactorRecoveryCodes';
+import { WTTwoFactorSetup } from './wTTwoFactorSetup';
+import { WTTwoFactorStatus } from './wTTwoFactorStatus';
 import { WTVenueAgeLimit } from './wTVenueAgeLimit';
 import { WTVideoCreateParams } from './wTVideoCreateParams';
 import { WTVideoOrientation } from './wTVideoOrientation';
@@ -1649,6 +1661,7 @@ let typeMap: {[index: string]: any} = {
     "WTAuthenticationForgotPassword": WTAuthenticationForgotPassword,
     "WTAuthenticationLoginRequest": WTAuthenticationLoginRequest,
     "WTAuthenticationLoginResponse": WTAuthenticationLoginResponse,
+    "WTAuthenticationLoginSecondFactorRequest": WTAuthenticationLoginSecondFactorRequest,
     "WTAuthenticationRegister": WTAuthenticationRegister,
     "WTAuthenticationRequestResetPassword": WTAuthenticationRequestResetPassword,
     "WTAuthenticationResetPassword": WTAuthenticationResetPassword,
@@ -1974,6 +1987,11 @@ let typeMap: {[index: string]: any} = {
     "WTTwilioRequestAuthyCode": WTTwilioRequestAuthyCode,
     "WTTwilioVerifyAuthyCode": WTTwilioVerifyAuthyCode,
     "WTTwilioVerifyAuthyCodeResponse": WTTwilioVerifyAuthyCodeResponse,
+    "WTTwoFactorCode": WTTwoFactorCode,
+    "WTTwoFactorDisable": WTTwoFactorDisable,
+    "WTTwoFactorRecoveryCodes": WTTwoFactorRecoveryCodes,
+    "WTTwoFactorSetup": WTTwoFactorSetup,
+    "WTTwoFactorStatus": WTTwoFactorStatus,
     "WTVenueAgeLimit": WTVenueAgeLimit,
     "WTVideoCreateParams": WTVideoCreateParams,
     "WTVideoOrientation": WTVideoOrientation,

@@ -1,6 +1,6 @@
 /**
  * wallet-api
- * Wallet Inc. API reference.  **Spec version 2.75.0**, built 2026-12-14T12:12:25.538Z
+ * Wallet Inc. API reference.  **Spec version 2.75.0**, built 2026-12-14T16:03:03.742Z
  *
  * The version of the OpenAPI document: 2.75.0
  * Contact: development@wallet.inc
@@ -18,6 +18,10 @@ import { RequestFile } from './models';
 export class FalsumError extends null<String, any> {
     'message': any | null;
     'fields': any | null;
+    /**
+    * Two-factor sign-in only: the single-use challenge to send to `POST /authentication/login/mfa` with the code
+    */
+    'mfaChallenge'?: any | null;
 
     static discriminator: string | undefined = undefined;
 
@@ -30,6 +34,11 @@ export class FalsumError extends null<String, any> {
         {
             "name": "fields",
             "baseName": "fields",
+            "type": "any"
+        },
+        {
+            "name": "mfaChallenge",
+            "baseName": "mfaChallenge",
             "type": "any"
         }    ];
 

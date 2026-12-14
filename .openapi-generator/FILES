@@ -361,6 +361,7 @@ model/wTAuthenticationCheckSessionTokenStatusResponse.ts
 model/wTAuthenticationForgotPassword.ts
 model/wTAuthenticationLoginRequest.ts
 model/wTAuthenticationLoginResponse.ts
+model/wTAuthenticationLoginSecondFactorRequest.ts
 model/wTAuthenticationRegister.ts
 model/wTAuthenticationRequestResetPassword.ts
 model/wTAuthenticationResetPassword.ts
@@ -687,6 +688,11 @@ model/wTTrafficClass.ts
 model/wTTwilioRequestAuthyCode.ts
 model/wTTwilioVerifyAuthyCode.ts
 model/wTTwilioVerifyAuthyCodeResponse.ts
+model/wTTwoFactorCode.ts
+model/wTTwoFactorDisable.ts
+model/wTTwoFactorRecoveryCodes.ts
+model/wTTwoFactorSetup.ts
+model/wTTwoFactorStatus.ts
 model/wTVenueAgeLimit.ts
 model/wTVideoCreateParams.ts
 model/wTVideoOrientation.ts

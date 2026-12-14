@@ -4,7 +4,13 @@ import { Employee } from '../model/employee';
 import { LoginStatus200Response } from '../model/loginStatus200Response';
 import { WTAuthenticationLoginRequest } from '../model/wTAuthenticationLoginRequest';
 import { WTAuthenticationLoginResponse } from '../model/wTAuthenticationLoginResponse';
+import { WTAuthenticationLoginSecondFactorRequest } from '../model/wTAuthenticationLoginSecondFactorRequest';
 import { WTAuthenticationRegister } from '../model/wTAuthenticationRegister';
+import { WTTwoFactorCode } from '../model/wTTwoFactorCode';
+import { WTTwoFactorDisable } from '../model/wTTwoFactorDisable';
+import { WTTwoFactorRecoveryCodes } from '../model/wTTwoFactorRecoveryCodes';
+import { WTTwoFactorSetup } from '../model/wTTwoFactorSetup';
+import { WTTwoFactorStatus } from '../model/wTTwoFactorStatus';
 import { Authentication, Interceptor } from '../model/models';
 import { ApiKeyAuth } from '../model/models';
 export declare enum AuthenticationApiApiKeys {
@@ -38,6 +44,14 @@ export declare class AuthenticationApi {
         response: http.IncomingMessage;
         body: WTAuthenticationLoginResponse;
     }>;
+    loginSecondFactor(wTAuthenticationLoginSecondFactorRequest: WTAuthenticationLoginSecondFactorRequest, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: any;
+    }>;
     loginStatus(token: string, options?: {
         headers: {
             [name: string]: string;
@@ -53,5 +67,45 @@ export declare class AuthenticationApi {
     }): Promise<{
         response: http.IncomingMessage;
         body: Employee;
+    }>;
+    twoFactorConfirm(wTTwoFactorCode: WTTwoFactorCode, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: WTTwoFactorRecoveryCodes;
+    }>;
+    twoFactorDisable(wTTwoFactorDisable: WTTwoFactorDisable, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body?: any;
+    }>;
+    twoFactorReplaceRecoveryCodes(wTTwoFactorCode: WTTwoFactorCode, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: WTTwoFactorRecoveryCodes;
+    }>;
+    twoFactorSetup(options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: WTTwoFactorSetup;
+    }>;
+    twoFactorStatus(options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: WTTwoFactorStatus;
     }>;
 }

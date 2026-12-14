@@ -308,6 +308,7 @@ __exportStar(require("./wTAuthenticationCheckSessionTokenStatusResponse"), expor
 __exportStar(require("./wTAuthenticationForgotPassword"), exports);
 __exportStar(require("./wTAuthenticationLoginRequest"), exports);
 __exportStar(require("./wTAuthenticationLoginResponse"), exports);
+__exportStar(require("./wTAuthenticationLoginSecondFactorRequest"), exports);
 __exportStar(require("./wTAuthenticationRegister"), exports);
 __exportStar(require("./wTAuthenticationRequestResetPassword"), exports);
 __exportStar(require("./wTAuthenticationResetPassword"), exports);
@@ -634,6 +635,11 @@ __exportStar(require("./wTTrafficClass"), exports);
 __exportStar(require("./wTTwilioRequestAuthyCode"), exports);
 __exportStar(require("./wTTwilioVerifyAuthyCode"), exports);
 __exportStar(require("./wTTwilioVerifyAuthyCodeResponse"), exports);
+__exportStar(require("./wTTwoFactorCode"), exports);
+__exportStar(require("./wTTwoFactorDisable"), exports);
+__exportStar(require("./wTTwoFactorRecoveryCodes"), exports);
+__exportStar(require("./wTTwoFactorSetup"), exports);
+__exportStar(require("./wTTwoFactorStatus"), exports);
 __exportStar(require("./wTVenueAgeLimit"), exports);
 __exportStar(require("./wTVideoCreateParams"), exports);
 __exportStar(require("./wTVideoOrientation"), exports);
@@ -967,6 +973,7 @@ const wTAuthenticationCheckSessionTokenStatusResponse_1 = require("./wTAuthentic
 const wTAuthenticationForgotPassword_1 = require("./wTAuthenticationForgotPassword");
 const wTAuthenticationLoginRequest_1 = require("./wTAuthenticationLoginRequest");
 const wTAuthenticationLoginResponse_1 = require("./wTAuthenticationLoginResponse");
+const wTAuthenticationLoginSecondFactorRequest_1 = require("./wTAuthenticationLoginSecondFactorRequest");
 const wTAuthenticationRegister_1 = require("./wTAuthenticationRegister");
 const wTAuthenticationRequestResetPassword_1 = require("./wTAuthenticationRequestResetPassword");
 const wTAuthenticationResetPassword_1 = require("./wTAuthenticationResetPassword");
@@ -1293,6 +1300,11 @@ const wTTrafficClass_1 = require("./wTTrafficClass");
 const wTTwilioRequestAuthyCode_1 = require("./wTTwilioRequestAuthyCode");
 const wTTwilioVerifyAuthyCode_1 = require("./wTTwilioVerifyAuthyCode");
 const wTTwilioVerifyAuthyCodeResponse_1 = require("./wTTwilioVerifyAuthyCodeResponse");
+const wTTwoFactorCode_1 = require("./wTTwoFactorCode");
+const wTTwoFactorDisable_1 = require("./wTTwoFactorDisable");
+const wTTwoFactorRecoveryCodes_1 = require("./wTTwoFactorRecoveryCodes");
+const wTTwoFactorSetup_1 = require("./wTTwoFactorSetup");
+const wTTwoFactorStatus_1 = require("./wTTwoFactorStatus");
 const wTVenueAgeLimit_1 = require("./wTVenueAgeLimit");
 const wTVideoCreateParams_1 = require("./wTVideoCreateParams");
 const wTVideoOrientation_1 = require("./wTVideoOrientation");
@@ -1646,6 +1658,7 @@ let typeMap = {
     "WTAuthenticationForgotPassword": wTAuthenticationForgotPassword_1.WTAuthenticationForgotPassword,
     "WTAuthenticationLoginRequest": wTAuthenticationLoginRequest_1.WTAuthenticationLoginRequest,
     "WTAuthenticationLoginResponse": wTAuthenticationLoginResponse_1.WTAuthenticationLoginResponse,
+    "WTAuthenticationLoginSecondFactorRequest": wTAuthenticationLoginSecondFactorRequest_1.WTAuthenticationLoginSecondFactorRequest,
     "WTAuthenticationRegister": wTAuthenticationRegister_1.WTAuthenticationRegister,
     "WTAuthenticationRequestResetPassword": wTAuthenticationRequestResetPassword_1.WTAuthenticationRequestResetPassword,
     "WTAuthenticationResetPassword": wTAuthenticationResetPassword_1.WTAuthenticationResetPassword,
@@ -1971,6 +1984,11 @@ let typeMap = {
     "WTTwilioRequestAuthyCode": wTTwilioRequestAuthyCode_1.WTTwilioRequestAuthyCode,
     "WTTwilioVerifyAuthyCode": wTTwilioVerifyAuthyCode_1.WTTwilioVerifyAuthyCode,
     "WTTwilioVerifyAuthyCodeResponse": wTTwilioVerifyAuthyCodeResponse_1.WTTwilioVerifyAuthyCodeResponse,
+    "WTTwoFactorCode": wTTwoFactorCode_1.WTTwoFactorCode,
+    "WTTwoFactorDisable": wTTwoFactorDisable_1.WTTwoFactorDisable,
+    "WTTwoFactorRecoveryCodes": wTTwoFactorRecoveryCodes_1.WTTwoFactorRecoveryCodes,
+    "WTTwoFactorSetup": wTTwoFactorSetup_1.WTTwoFactorSetup,
+    "WTTwoFactorStatus": wTTwoFactorStatus_1.WTTwoFactorStatus,
     "WTVenueAgeLimit": wTVenueAgeLimit_1.WTVenueAgeLimit,
     "WTVideoCreateParams": wTVideoCreateParams_1.WTVideoCreateParams,
     "WTVideoOrientation": wTVideoOrientation_1.WTVideoOrientation,

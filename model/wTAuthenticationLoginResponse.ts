@@ -1,6 +1,6 @@
 /**
  * wallet-api
- * Wallet Inc. API reference.  **Spec version 2.75.0**, built 2026-12-14T12:12:25.538Z
+ * Wallet Inc. API reference.  **Spec version 2.75.0**, built 2026-12-14T16:03:03.742Z
  *
  * The version of the OpenAPI document: 2.75.0
  * Contact: development@wallet.inc
@@ -29,6 +29,7 @@ export class WTAuthenticationLoginResponse extends null<String, any> {
     'merchantCurrencyAbbreviation'?: any | null;
     'merchantIndustry': any | null;
     'customDomain'?: any | null;
+    'mfaSetupRequired'?: any | null;
 
     static discriminator: string | undefined = undefined;
 
@@ -111,6 +112,11 @@ export class WTAuthenticationLoginResponse extends null<String, any> {
         {
             "name": "customDomain",
             "baseName": "customDomain",
+            "type": "any"
+        },
+        {
+            "name": "mfaSetupRequired",
+            "baseName": "mfaSetupRequired",
             "type": "any"
         }    ];
 

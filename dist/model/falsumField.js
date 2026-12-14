@@ -23,6 +23,11 @@ FalsumField.attributeTypeMap = [
         "name": "value",
         "baseName": "value",
         "type": "any"
+    },
+    {
+        "name": "code",
+        "baseName": "code",
+        "type": "any"
     }
 ];
 //# sourceMappingURL=falsumField.js.map

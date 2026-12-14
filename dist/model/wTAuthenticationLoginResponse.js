@@ -88,6 +88,11 @@ WTAuthenticationLoginResponse.attributeTypeMap = [
         "name": "customDomain",
         "baseName": "customDomain",
         "type": "any"
+    },
+    {
+        "name": "mfaSetupRequired",
+        "baseName": "mfaSetupRequired",
+        "type": "any"
     }
 ];
 //# sourceMappingURL=wTAuthenticationLoginResponse.js.map
