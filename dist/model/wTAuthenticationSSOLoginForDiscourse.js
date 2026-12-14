@@ -20,6 +20,11 @@ WTAuthenticationSSOLoginForDiscourse.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "turnstileToken",
+        "baseName": "turnstile_token",
+        "type": "string"
+    },
+    {
         "name": "ssoPayload",
         "baseName": "ssoPayload",
         "type": "string"

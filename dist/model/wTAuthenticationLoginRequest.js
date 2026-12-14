@@ -18,6 +18,11 @@ WTAuthenticationLoginRequest.attributeTypeMap = [
         "name": "password",
         "baseName": "password",
         "type": "any"
+    },
+    {
+        "name": "turnstileToken",
+        "baseName": "turnstile_token",
+        "type": "any"
     }
 ];
 //# sourceMappingURL=wTAuthenticationLoginRequest.js.map
