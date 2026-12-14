@@ -170,6 +170,11 @@ WTAuthenticationRegister.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "turnstileToken",
+        "baseName": "turnstile_token",
+        "type": "any"
+    },
+    {
         "name": "affiliateID",
         "baseName": "affiliateID",
         "type": "any"

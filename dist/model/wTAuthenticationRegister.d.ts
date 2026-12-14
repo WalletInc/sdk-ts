@@ -31,6 +31,7 @@ export declare class WTAuthenticationRegister extends null<String, any> {
     'gaMeasurementId'?: any | null;
     'adsConsentDeclined'?: any | null;
     'recaptchaToken'?: any | null;
+    'turnstileToken'?: any | null;
     'affiliateID'?: any | null;
     'firstPromoterTrackingID'?: any | null;
     'firstPromoterAffiliateID'?: any | null;
