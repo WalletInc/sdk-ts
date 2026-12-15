@@ -625,6 +625,7 @@ export * from './wTTwoFactorCode';
 export * from './wTTwoFactorDisable';
 export * from './wTTwoFactorRecoveryCodes';
 export * from './wTTwoFactorSetup';
+export * from './wTTwoFactorSetupRequest';
 export * from './wTTwoFactorStatus';
 export * from './wTVenueAgeLimit';
 export * from './wTVideoCreateParams';

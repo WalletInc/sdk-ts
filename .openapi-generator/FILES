@@ -692,6 +692,7 @@ model/wTTwoFactorCode.ts
 model/wTTwoFactorDisable.ts
 model/wTTwoFactorRecoveryCodes.ts
 model/wTTwoFactorSetup.ts
+model/wTTwoFactorSetupRequest.ts
 model/wTTwoFactorStatus.ts
 model/wTVenueAgeLimit.ts
 model/wTVideoCreateParams.ts

@@ -504,7 +504,7 @@ class AuthenticationApi {
             });
         });
     }
-    twoFactorSetup(options = { headers: {} }) {
+    twoFactorSetup(wTTwoFactorSetupRequest, options = { headers: {} }) {
         return __awaiter(this, void 0, void 0, function* () {
             const localVarPath = this.basePath + '/authentication/mfa/setup';
             let localVarQueryParameters = {};
@@ -526,6 +526,7 @@ class AuthenticationApi {
                 uri: localVarPath,
                 useQuerystring: this._useQuerystring,
                 json: true,
+                body: models_1.ObjectSerializer.serialize(wTTwoFactorSetupRequest, "WTTwoFactorSetupRequest")
             };
             let authenticationPromise = Promise.resolve();
             if (this.authentications.api_token.apiKey) {

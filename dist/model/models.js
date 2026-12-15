@@ -639,6 +639,7 @@ __exportStar(require("./wTTwoFactorCode"), exports);
 __exportStar(require("./wTTwoFactorDisable"), exports);
 __exportStar(require("./wTTwoFactorRecoveryCodes"), exports);
 __exportStar(require("./wTTwoFactorSetup"), exports);
+__exportStar(require("./wTTwoFactorSetupRequest"), exports);
 __exportStar(require("./wTTwoFactorStatus"), exports);
 __exportStar(require("./wTVenueAgeLimit"), exports);
 __exportStar(require("./wTVideoCreateParams"), exports);
@@ -1304,6 +1305,7 @@ const wTTwoFactorCode_1 = require("./wTTwoFactorCode");
 const wTTwoFactorDisable_1 = require("./wTTwoFactorDisable");
 const wTTwoFactorRecoveryCodes_1 = require("./wTTwoFactorRecoveryCodes");
 const wTTwoFactorSetup_1 = require("./wTTwoFactorSetup");
+const wTTwoFactorSetupRequest_1 = require("./wTTwoFactorSetupRequest");
 const wTTwoFactorStatus_1 = require("./wTTwoFactorStatus");
 const wTVenueAgeLimit_1 = require("./wTVenueAgeLimit");
 const wTVideoCreateParams_1 = require("./wTVideoCreateParams");
@@ -1988,6 +1990,7 @@ let typeMap = {
     "WTTwoFactorDisable": wTTwoFactorDisable_1.WTTwoFactorDisable,
     "WTTwoFactorRecoveryCodes": wTTwoFactorRecoveryCodes_1.WTTwoFactorRecoveryCodes,
     "WTTwoFactorSetup": wTTwoFactorSetup_1.WTTwoFactorSetup,
+    "WTTwoFactorSetupRequest": wTTwoFactorSetupRequest_1.WTTwoFactorSetupRequest,
     "WTTwoFactorStatus": wTTwoFactorStatus_1.WTTwoFactorStatus,
     "WTVenueAgeLimit": wTVenueAgeLimit_1.WTVenueAgeLimit,
     "WTVideoCreateParams": wTVideoCreateParams_1.WTVideoCreateParams,

@@ -10,6 +10,7 @@ import { WTTwoFactorCode } from '../model/wTTwoFactorCode';
 import { WTTwoFactorDisable } from '../model/wTTwoFactorDisable';
 import { WTTwoFactorRecoveryCodes } from '../model/wTTwoFactorRecoveryCodes';
 import { WTTwoFactorSetup } from '../model/wTTwoFactorSetup';
+import { WTTwoFactorSetupRequest } from '../model/wTTwoFactorSetupRequest';
 import { WTTwoFactorStatus } from '../model/wTTwoFactorStatus';
 import { Authentication, Interceptor } from '../model/models';
 import { ApiKeyAuth } from '../model/models';
@@ -92,7 +93,7 @@ export declare class AuthenticationApi {
         response: http.IncomingMessage;
         body: WTTwoFactorRecoveryCodes;
     }>;
-    twoFactorSetup(options?: {
+    twoFactorSetup(wTTwoFactorSetupRequest?: WTTwoFactorSetupRequest, options?: {
         headers: {
             [name: string]: string;
         };

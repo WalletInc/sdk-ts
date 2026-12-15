@@ -1,6 +1,6 @@
 /**
  * wallet-api
- * Wallet Inc. API reference.  **Spec version 2.75.0**, built 2026-12-14T16:03:03.742Z
+ * Wallet Inc. API reference.  **Spec version 2.75.0**, built 2026-12-15T15:29:32.533Z
  *
  * The version of the OpenAPI document: 2.75.0
  * Contact: development@wallet.inc
@@ -28,6 +28,7 @@ import { WTTwoFactorCode } from '../model/wTTwoFactorCode';
 import { WTTwoFactorDisable } from '../model/wTTwoFactorDisable';
 import { WTTwoFactorRecoveryCodes } from '../model/wTTwoFactorRecoveryCodes';
 import { WTTwoFactorSetup } from '../model/wTTwoFactorSetup';
+import { WTTwoFactorSetupRequest } from '../model/wTTwoFactorSetupRequest';
 import { WTTwoFactorStatus } from '../model/wTTwoFactorStatus';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
@@ -598,8 +599,9 @@ export class AuthenticationApi {
     /**
      * 
      * @summary Start two-factor setup
+     * @param wTTwoFactorSetupRequest 
      */
-    public async twoFactorSetup (options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: WTTwoFactorSetup;  }> {
+    public async twoFactorSetup (wTTwoFactorSetupRequest?: WTTwoFactorSetupRequest, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: WTTwoFactorSetup;  }> {
         const localVarPath = this.basePath + '/authentication/mfa/setup';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -623,6 +625,7 @@ export class AuthenticationApi {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
+            body: ObjectSerializer.serialize(wTTwoFactorSetupRequest, "WTTwoFactorSetupRequest")
         };
 
         let authenticationPromise = Promise.resolve();

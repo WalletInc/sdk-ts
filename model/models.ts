@@ -624,6 +624,7 @@ export * from './wTTwoFactorCode';
 export * from './wTTwoFactorDisable';
 export * from './wTTwoFactorRecoveryCodes';
 export * from './wTTwoFactorSetup';
+export * from './wTTwoFactorSetupRequest';
 export * from './wTTwoFactorStatus';
 export * from './wTVenueAgeLimit';
 export * from './wTVideoCreateParams';
@@ -1303,6 +1304,7 @@ import { WTTwoFactorCode } from './wTTwoFactorCode';
 import { WTTwoFactorDisable } from './wTTwoFactorDisable';
 import { WTTwoFactorRecoveryCodes } from './wTTwoFactorRecoveryCodes';
 import { WTTwoFactorSetup } from './wTTwoFactorSetup';
+import { WTTwoFactorSetupRequest } from './wTTwoFactorSetupRequest';
 import { WTTwoFactorStatus } from './wTTwoFactorStatus';
 import { WTVenueAgeLimit } from './wTVenueAgeLimit';
 import { WTVideoCreateParams } from './wTVideoCreateParams';
@@ -1991,6 +1993,7 @@ let typeMap: {[index: string]: any} = {
     "WTTwoFactorDisable": WTTwoFactorDisable,
     "WTTwoFactorRecoveryCodes": WTTwoFactorRecoveryCodes,
     "WTTwoFactorSetup": WTTwoFactorSetup,
+    "WTTwoFactorSetupRequest": WTTwoFactorSetupRequest,
     "WTTwoFactorStatus": WTTwoFactorStatus,
     "WTVenueAgeLimit": WTVenueAgeLimit,
     "WTVideoCreateParams": WTVideoCreateParams,
