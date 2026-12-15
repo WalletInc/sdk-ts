@@ -72,7 +72,7 @@ export declare class InteractionsApi {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: string;
+        body: any;
     }>;
     createGuestDonation(wTGuestDonationRequest: WTGuestDonationRequest, options?: {
         headers: {
