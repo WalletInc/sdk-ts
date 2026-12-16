@@ -202,7 +202,7 @@ export declare class InteractionsApi {
         response: http.IncomingMessage;
         body: WalletConfiguration;
     }>;
-    identifyItem(itemID: string, isRefresh?: boolean, phoneVerificationToken?: string, referrer?: string, options?: {
+    identifyItem(itemID: string, isRefresh?: boolean, phoneVerificationToken?: string, referrer?: string, homeTemplate?: string, options?: {
         headers: {
             [name: string]: string;
         };

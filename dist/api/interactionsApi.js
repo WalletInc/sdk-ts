@@ -1259,7 +1259,7 @@ class InteractionsApi {
             });
         });
     }
-    identifyItem(itemID, isRefresh, phoneVerificationToken, referrer, options = { headers: {} }) {
+    identifyItem(itemID, isRefresh, phoneVerificationToken, referrer, homeTemplate, options = { headers: {} }) {
         return __awaiter(this, void 0, void 0, function* () {
             const localVarPath = this.basePath + '/wallet/item/identify/{itemID}'
                 .replace('{' + 'itemID' + '}', encodeURIComponent(String(itemID)));
@@ -1284,6 +1284,9 @@ class InteractionsApi {
             }
             if (referrer !== undefined) {
                 localVarQueryParameters['referrer'] = models_1.ObjectSerializer.serialize(referrer, "string");
+            }
+            if (homeTemplate !== undefined) {
+                localVarQueryParameters['homeTemplate'] = models_1.ObjectSerializer.serialize(homeTemplate, "string");
             }
             Object.assign(localVarHeaderParams, options.headers);
             let localVarUseFormData = false;
