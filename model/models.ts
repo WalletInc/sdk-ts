@@ -296,8 +296,10 @@ export * from './wTAuthenticationLoginResponse';
 export * from './wTAuthenticationLoginSecondFactorRequest';
 export * from './wTAuthenticationRegister';
 export * from './wTAuthenticationRequestResetPassword';
+export * from './wTAuthenticationResendVerification';
 export * from './wTAuthenticationResetPassword';
 export * from './wTAuthenticationSSOLoginForDiscourse';
+export * from './wTAuthenticationVerifyEmail';
 export * from './wTAutoResponder';
 export * from './wTAutoResponderCreateParams';
 export * from './wTAutoResponderHit';
@@ -976,8 +978,10 @@ import { WTAuthenticationLoginResponse } from './wTAuthenticationLoginResponse';
 import { WTAuthenticationLoginSecondFactorRequest } from './wTAuthenticationLoginSecondFactorRequest';
 import { WTAuthenticationRegister } from './wTAuthenticationRegister';
 import { WTAuthenticationRequestResetPassword } from './wTAuthenticationRequestResetPassword';
+import { WTAuthenticationResendVerification } from './wTAuthenticationResendVerification';
 import { WTAuthenticationResetPassword } from './wTAuthenticationResetPassword';
 import { WTAuthenticationSSOLoginForDiscourse } from './wTAuthenticationSSOLoginForDiscourse';
+import { WTAuthenticationVerifyEmail } from './wTAuthenticationVerifyEmail';
 import { WTAutoResponder } from './wTAutoResponder';
 import { WTAutoResponderCreateParams } from './wTAutoResponderCreateParams';
 import { WTAutoResponderHit } from './wTAutoResponderHit';
@@ -1666,8 +1670,10 @@ let typeMap: {[index: string]: any} = {
     "WTAuthenticationLoginSecondFactorRequest": WTAuthenticationLoginSecondFactorRequest,
     "WTAuthenticationRegister": WTAuthenticationRegister,
     "WTAuthenticationRequestResetPassword": WTAuthenticationRequestResetPassword,
+    "WTAuthenticationResendVerification": WTAuthenticationResendVerification,
     "WTAuthenticationResetPassword": WTAuthenticationResetPassword,
     "WTAuthenticationSSOLoginForDiscourse": WTAuthenticationSSOLoginForDiscourse,
+    "WTAuthenticationVerifyEmail": WTAuthenticationVerifyEmail,
     "WTAutoResponder": WTAutoResponder,
     "WTAutoResponderCreateParams": WTAutoResponderCreateParams,
     "WTAutoResponderHit": WTAutoResponderHit,

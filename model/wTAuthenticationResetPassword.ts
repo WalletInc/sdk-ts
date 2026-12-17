@@ -1,6 +1,6 @@
 /**
  * wallet-api
- * Wallet Inc. API reference.  **Spec version 2.76.1**, built 2026-12-17T22:45:11.110Z
+ * Wallet Inc. API reference.  **Spec version 2.76.1**, built 2026-12-17T23:42:37.301Z
  *
  * The version of the OpenAPI document: 2.76.1
  * Contact: development@wallet.inc
@@ -13,10 +13,10 @@
 import { RequestFile } from './models';
 
 export class WTAuthenticationResetPassword extends null<String, any> {
-    'username': any | null;
+    'username'?: any | null;
     'password': any | null;
-    'turnstileToken'?: string;
     'token': any | null;
+    'turnstileToken'?: string;
 
     static discriminator: string | undefined = undefined;
 
@@ -32,14 +32,14 @@ export class WTAuthenticationResetPassword extends null<String, any> {
             "type": "any"
         },
         {
-            "name": "turnstileToken",
-            "baseName": "turnstile_token",
-            "type": "string"
-        },
-        {
             "name": "token",
             "baseName": "token",
             "type": "any"
+        },
+        {
+            "name": "turnstileToken",
+            "baseName": "turnstile_token",
+            "type": "string"
         }    ];
 
     static getAttributeTypeMap() {

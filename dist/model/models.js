@@ -311,8 +311,10 @@ __exportStar(require("./wTAuthenticationLoginResponse"), exports);
 __exportStar(require("./wTAuthenticationLoginSecondFactorRequest"), exports);
 __exportStar(require("./wTAuthenticationRegister"), exports);
 __exportStar(require("./wTAuthenticationRequestResetPassword"), exports);
+__exportStar(require("./wTAuthenticationResendVerification"), exports);
 __exportStar(require("./wTAuthenticationResetPassword"), exports);
 __exportStar(require("./wTAuthenticationSSOLoginForDiscourse"), exports);
+__exportStar(require("./wTAuthenticationVerifyEmail"), exports);
 __exportStar(require("./wTAutoResponder"), exports);
 __exportStar(require("./wTAutoResponderCreateParams"), exports);
 __exportStar(require("./wTAutoResponderHit"), exports);
@@ -977,8 +979,10 @@ const wTAuthenticationLoginResponse_1 = require("./wTAuthenticationLoginResponse
 const wTAuthenticationLoginSecondFactorRequest_1 = require("./wTAuthenticationLoginSecondFactorRequest");
 const wTAuthenticationRegister_1 = require("./wTAuthenticationRegister");
 const wTAuthenticationRequestResetPassword_1 = require("./wTAuthenticationRequestResetPassword");
+const wTAuthenticationResendVerification_1 = require("./wTAuthenticationResendVerification");
 const wTAuthenticationResetPassword_1 = require("./wTAuthenticationResetPassword");
 const wTAuthenticationSSOLoginForDiscourse_1 = require("./wTAuthenticationSSOLoginForDiscourse");
+const wTAuthenticationVerifyEmail_1 = require("./wTAuthenticationVerifyEmail");
 const wTAutoResponder_1 = require("./wTAutoResponder");
 const wTAutoResponderCreateParams_1 = require("./wTAutoResponderCreateParams");
 const wTAutoResponderHit_1 = require("./wTAutoResponderHit");
@@ -1663,8 +1667,10 @@ let typeMap = {
     "WTAuthenticationLoginSecondFactorRequest": wTAuthenticationLoginSecondFactorRequest_1.WTAuthenticationLoginSecondFactorRequest,
     "WTAuthenticationRegister": wTAuthenticationRegister_1.WTAuthenticationRegister,
     "WTAuthenticationRequestResetPassword": wTAuthenticationRequestResetPassword_1.WTAuthenticationRequestResetPassword,
+    "WTAuthenticationResendVerification": wTAuthenticationResendVerification_1.WTAuthenticationResendVerification,
     "WTAuthenticationResetPassword": wTAuthenticationResetPassword_1.WTAuthenticationResetPassword,
     "WTAuthenticationSSOLoginForDiscourse": wTAuthenticationSSOLoginForDiscourse_1.WTAuthenticationSSOLoginForDiscourse,
+    "WTAuthenticationVerifyEmail": wTAuthenticationVerifyEmail_1.WTAuthenticationVerifyEmail,
     "WTAutoResponder": wTAutoResponder_1.WTAutoResponder,
     "WTAutoResponderCreateParams": wTAutoResponderCreateParams_1.WTAutoResponderCreateParams,
     "WTAutoResponderHit": wTAutoResponderHit_1.WTAutoResponderHit,

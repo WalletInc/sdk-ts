@@ -364,8 +364,10 @@ model/wTAuthenticationLoginResponse.ts
 model/wTAuthenticationLoginSecondFactorRequest.ts
 model/wTAuthenticationRegister.ts
 model/wTAuthenticationRequestResetPassword.ts
+model/wTAuthenticationResendVerification.ts
 model/wTAuthenticationResetPassword.ts
 model/wTAuthenticationSSOLoginForDiscourse.ts
+model/wTAuthenticationVerifyEmail.ts
 model/wTAutoResponder.ts
 model/wTAutoResponderCreateParams.ts
 model/wTAutoResponderHit.ts

@@ -20,14 +20,14 @@ WTAuthenticationResetPassword.attributeTypeMap = [
         "type": "any"
     },
     {
-        "name": "turnstileToken",
-        "baseName": "turnstile_token",
-        "type": "string"
-    },
-    {
         "name": "token",
         "baseName": "token",
         "type": "any"
+    },
+    {
+        "name": "turnstileToken",
+        "baseName": "turnstile_token",
+        "type": "string"
     }
 ];
 //# sourceMappingURL=wTAuthenticationResetPassword.js.map

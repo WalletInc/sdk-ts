@@ -1,8 +1,8 @@
 export declare class WTAuthenticationResetPassword extends null<String, any> {
-    'username': any | null;
+    'username'?: any | null;
     'password': any | null;
-    'turnstileToken'?: string;
     'token': any | null;
+    'turnstileToken'?: string;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

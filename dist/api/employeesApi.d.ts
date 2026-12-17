@@ -10,7 +10,6 @@ import { WTEmployeeCreate } from '../model/wTEmployeeCreate';
 import { WTEmployeeCreateMediaFile } from '../model/wTEmployeeCreateMediaFile';
 import { WTEmployeePeerRoles } from '../model/wTEmployeePeerRoles';
 import { WTEmployeeUpdate } from '../model/wTEmployeeUpdate';
-import { Webpage } from '../model/webpage';
 import { Authentication, Interceptor } from '../model/models';
 import { ApiKeyAuth } from '../model/models';
 export declare enum EmployeesApiApiKeys {
@@ -98,7 +97,7 @@ export declare class EmployeesApi {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Array<Webpage>;
+        body: any;
     }>;
     modifyPeersRoles(userID: string, wTEmployeePeerRoles: WTEmployeePeerRoles, options?: {
         headers: {
