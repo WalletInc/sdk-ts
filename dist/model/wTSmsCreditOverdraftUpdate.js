@@ -13,6 +13,11 @@ WTSmsCreditOverdraftUpdate.attributeTypeMap = [
         "name": "overdraft",
         "baseName": "overdraft",
         "type": "any"
+    },
+    {
+        "name": "reason",
+        "baseName": "reason",
+        "type": "any"
     }
 ];
 //# sourceMappingURL=wTSmsCreditOverdraftUpdate.js.map

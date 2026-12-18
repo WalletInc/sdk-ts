@@ -1,6 +1,6 @@
 /**
  * wallet-api
- * Wallet Inc. API reference.  **Spec version 2.76.2**, built 2026-12-18T13:53:23.746Z
+ * Wallet Inc. API reference.  **Spec version 2.76.2**, built 2026-12-18T14:26:46.939Z
  *
  * The version of the OpenAPI document: 2.76.2
  * Contact: development@wallet.inc
@@ -17,6 +17,10 @@ export class WTSmsCreditOverdraftUpdate extends null<String, any> {
     * Segments a contracted account may go below zero, settled on its invoice. 0 for everyone else.
     */
     'overdraft': any | null;
+    /**
+    * Why. Required when Wallet staff change it; recorded in the staff activity log.
+    */
+    'reason'?: any | null;
 
     static discriminator: string | undefined = undefined;
 
@@ -24,6 +28,11 @@ export class WTSmsCreditOverdraftUpdate extends null<String, any> {
         {
             "name": "overdraft",
             "baseName": "overdraft",
+            "type": "any"
+        },
+        {
+            "name": "reason",
+            "baseName": "reason",
             "type": "any"
         }    ];
 
