@@ -1,6 +1,6 @@
 /**
  * wallet-api
- * Wallet Inc. API reference.  **Spec version 2.76.1**, built 2026-12-17T23:42:37.301Z
+ * Wallet Inc. API reference.  **Spec version 2.76.1**, built 2026-12-18T01:12:06.906Z
  *
  * The version of the OpenAPI document: 2.76.1
  * Contact: development@wallet.inc
@@ -13,14 +13,14 @@
 import { RequestFile } from './models';
 
 export class WTMerchantUpdate extends null<String, any> {
-    'companyName': any | null;
-    'address1': any | null;
-    'address2': any | null;
-    'city': any | null;
-    'state': any | null;
-    'country': any | null;
-    'phoneNumber': any | null;
-    'zip': any | null;
+    'companyName'?: any | null;
+    'address1'?: any | null;
+    'address2'?: any | null;
+    'city'?: any | null;
+    'state'?: any | null;
+    'country'?: any | null;
+    'phoneNumber'?: any | null;
+    'zip'?: any | null;
     'currencyAbbreviation'?: any | null;
 
     static discriminator: string | undefined = undefined;
