@@ -608,9 +608,6 @@ __exportStar(require("./wTStaticVoucherCampaign"), exports);
 __exportStar(require("./wTStaticVoucherCampaignPreviewMessagesByPage"), exports);
 __exportStar(require("./wTStaticVoucherCreateParams"), exports);
 __exportStar(require("./wTStaticVoucherUpdateParams"), exports);
-__exportStar(require("./wTSuperUserActiveEmployee"), exports);
-__exportStar(require("./wTSuperUserFreezeMerchantRequest"), exports);
-__exportStar(require("./wTSuperUserFreezeMerchantResponse"), exports);
 __exportStar(require("./wTSystemApprovePhoneNumber"), exports);
 __exportStar(require("./wTSystemRoleCreate"), exports);
 __exportStar(require("./wTTCPAFilter"), exports);
@@ -1276,9 +1273,6 @@ const wTStaticVoucherCampaign_1 = require("./wTStaticVoucherCampaign");
 const wTStaticVoucherCampaignPreviewMessagesByPage_1 = require("./wTStaticVoucherCampaignPreviewMessagesByPage");
 const wTStaticVoucherCreateParams_1 = require("./wTStaticVoucherCreateParams");
 const wTStaticVoucherUpdateParams_1 = require("./wTStaticVoucherUpdateParams");
-const wTSuperUserActiveEmployee_1 = require("./wTSuperUserActiveEmployee");
-const wTSuperUserFreezeMerchantRequest_1 = require("./wTSuperUserFreezeMerchantRequest");
-const wTSuperUserFreezeMerchantResponse_1 = require("./wTSuperUserFreezeMerchantResponse");
 const wTSystemApprovePhoneNumber_1 = require("./wTSystemApprovePhoneNumber");
 const wTSystemRoleCreate_1 = require("./wTSystemRoleCreate");
 const wTTCPAFilter_1 = require("./wTTCPAFilter");
@@ -1963,9 +1957,6 @@ let typeMap = {
     "WTStaticVoucherCampaignPreviewMessagesByPage": wTStaticVoucherCampaignPreviewMessagesByPage_1.WTStaticVoucherCampaignPreviewMessagesByPage,
     "WTStaticVoucherCreateParams": wTStaticVoucherCreateParams_1.WTStaticVoucherCreateParams,
     "WTStaticVoucherUpdateParams": wTStaticVoucherUpdateParams_1.WTStaticVoucherUpdateParams,
-    "WTSuperUserActiveEmployee": wTSuperUserActiveEmployee_1.WTSuperUserActiveEmployee,
-    "WTSuperUserFreezeMerchantRequest": wTSuperUserFreezeMerchantRequest_1.WTSuperUserFreezeMerchantRequest,
-    "WTSuperUserFreezeMerchantResponse": wTSuperUserFreezeMerchantResponse_1.WTSuperUserFreezeMerchantResponse,
     "WTSystemApprovePhoneNumber": wTSystemApprovePhoneNumber_1.WTSystemApprovePhoneNumber,
     "WTSystemRoleCreate": wTSystemRoleCreate_1.WTSystemRoleCreate,
     "WTTCPAFilter": wTTCPAFilter_1.WTTCPAFilter,

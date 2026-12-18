@@ -661,9 +661,6 @@ model/wTStaticVoucherCampaign.ts
 model/wTStaticVoucherCampaignPreviewMessagesByPage.ts
 model/wTStaticVoucherCreateParams.ts
 model/wTStaticVoucherUpdateParams.ts
-model/wTSuperUserActiveEmployee.ts
-model/wTSuperUserFreezeMerchantRequest.ts
-model/wTSuperUserFreezeMerchantResponse.ts
 model/wTSystemApprovePhoneNumber.ts
 model/wTSystemRoleCreate.ts
 model/wTTCPAFilter.ts

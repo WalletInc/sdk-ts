@@ -593,9 +593,6 @@ export * from './wTStaticVoucherCampaign';
 export * from './wTStaticVoucherCampaignPreviewMessagesByPage';
 export * from './wTStaticVoucherCreateParams';
 export * from './wTStaticVoucherUpdateParams';
-export * from './wTSuperUserActiveEmployee';
-export * from './wTSuperUserFreezeMerchantRequest';
-export * from './wTSuperUserFreezeMerchantResponse';
 export * from './wTSystemApprovePhoneNumber';
 export * from './wTSystemRoleCreate';
 export * from './wTTCPAFilter';
@@ -1275,9 +1272,6 @@ import { WTStaticVoucherCampaign } from './wTStaticVoucherCampaign';
 import { WTStaticVoucherCampaignPreviewMessagesByPage } from './wTStaticVoucherCampaignPreviewMessagesByPage';
 import { WTStaticVoucherCreateParams } from './wTStaticVoucherCreateParams';
 import { WTStaticVoucherUpdateParams } from './wTStaticVoucherUpdateParams';
-import { WTSuperUserActiveEmployee } from './wTSuperUserActiveEmployee';
-import { WTSuperUserFreezeMerchantRequest } from './wTSuperUserFreezeMerchantRequest';
-import { WTSuperUserFreezeMerchantResponse } from './wTSuperUserFreezeMerchantResponse';
 import { WTSystemApprovePhoneNumber } from './wTSystemApprovePhoneNumber';
 import { WTSystemRoleCreate } from './wTSystemRoleCreate';
 import { WTTCPAFilter } from './wTTCPAFilter';
@@ -1966,9 +1960,6 @@ let typeMap: {[index: string]: any} = {
     "WTStaticVoucherCampaignPreviewMessagesByPage": WTStaticVoucherCampaignPreviewMessagesByPage,
     "WTStaticVoucherCreateParams": WTStaticVoucherCreateParams,
     "WTStaticVoucherUpdateParams": WTStaticVoucherUpdateParams,
-    "WTSuperUserActiveEmployee": WTSuperUserActiveEmployee,
-    "WTSuperUserFreezeMerchantRequest": WTSuperUserFreezeMerchantRequest,
-    "WTSuperUserFreezeMerchantResponse": WTSuperUserFreezeMerchantResponse,
     "WTSystemApprovePhoneNumber": WTSystemApprovePhoneNumber,
     "WTSystemRoleCreate": WTSystemRoleCreate,
     "WTTCPAFilter": WTTCPAFilter,
