@@ -1,6 +1,6 @@
 /**
  * wallet-api
- * Wallet Inc. API reference.  **Spec version 2.76.2**, built 2026-12-19T05:20:29.373Z
+ * Wallet Inc. API reference.  **Spec version 2.76.2**, built 2026-12-20T15:41:05.134Z
  *
  * The version of the OpenAPI document: 2.76.2
  * Contact: development@wallet.inc
@@ -98,7 +98,7 @@ export class OrdersApi {
 
     /**
      * 
-     * @summary Fetch one of the authenticated merchant\'s orders by id Returns the order with its line items. 403-family error if the order belongs to another merchant (ownership is asserted server-side).
+     * @summary Fetch one of the authenticated merchant\'s orders by id Returns the order with its line items and, for a guest checkout, how it was paid (creditAppliedCents, amountChargedCents). 403-family error if the order belongs to another merchant (ownership is asserted server-side).
      * @param orderId 
      */
     public async fetchOrder (orderId: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: WTOrder;  }> {

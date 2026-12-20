@@ -115,6 +115,16 @@ WTOrder.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "creditAppliedCents",
+        "baseName": "creditAppliedCents",
+        "type": "any"
+    },
+    {
+        "name": "amountChargedCents",
+        "baseName": "amountChargedCents",
+        "type": "any"
+    },
+    {
         "name": "lineItems",
         "baseName": "lineItems",
         "type": "any"

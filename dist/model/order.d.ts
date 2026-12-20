@@ -24,6 +24,8 @@ export declare class Order extends null<String, any> {
     'venueType'?: WTMenuVenueType;
     'venueID'?: any | null;
     'venueTitle'?: any | null;
+    'creditAppliedCents'?: any | null;
+    'amountChargedCents'?: any | null;
     'lineItems': any | null;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

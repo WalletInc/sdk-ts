@@ -408,11 +408,15 @@ __exportStar(require("./wTGiftCardPurchaseRequest"), exports);
 __exportStar(require("./wTGiftClaimRequest"), exports);
 __exportStar(require("./wTGooglePassStyle"), exports);
 __exportStar(require("./wTGuestAmountBreakdown"), exports);
+__exportStar(require("./wTGuestAvailableCredit"), exports);
+__exportStar(require("./wTGuestAvailableCreditRequest"), exports);
 __exportStar(require("./wTGuestCreatePaymentIntentRequest"), exports);
 __exportStar(require("./wTGuestCreatePaymentIntentResponse"), exports);
 __exportStar(require("./wTGuestDonationRequest"), exports);
 __exportStar(require("./wTGuestDonationRequestType"), exports);
 __exportStar(require("./wTGuestOrderReceipt"), exports);
+__exportStar(require("./wTGuestReleaseCheckout"), exports);
+__exportStar(require("./wTGuestReleaseCheckoutRequest"), exports);
 __exportStar(require("./wTHours"), exports);
 __exportStar(require("./wTHoursSpecialDate"), exports);
 __exportStar(require("./wTHoursWindow"), exports);
@@ -1073,11 +1077,15 @@ const wTGiftCardPurchaseRequest_1 = require("./wTGiftCardPurchaseRequest");
 const wTGiftClaimRequest_1 = require("./wTGiftClaimRequest");
 const wTGooglePassStyle_1 = require("./wTGooglePassStyle");
 const wTGuestAmountBreakdown_1 = require("./wTGuestAmountBreakdown");
+const wTGuestAvailableCredit_1 = require("./wTGuestAvailableCredit");
+const wTGuestAvailableCreditRequest_1 = require("./wTGuestAvailableCreditRequest");
 const wTGuestCreatePaymentIntentRequest_1 = require("./wTGuestCreatePaymentIntentRequest");
 const wTGuestCreatePaymentIntentResponse_1 = require("./wTGuestCreatePaymentIntentResponse");
 const wTGuestDonationRequest_1 = require("./wTGuestDonationRequest");
 const wTGuestDonationRequestType_1 = require("./wTGuestDonationRequestType");
 const wTGuestOrderReceipt_1 = require("./wTGuestOrderReceipt");
+const wTGuestReleaseCheckout_1 = require("./wTGuestReleaseCheckout");
+const wTGuestReleaseCheckoutRequest_1 = require("./wTGuestReleaseCheckoutRequest");
 const wTHours_1 = require("./wTHours");
 const wTHoursSpecialDate_1 = require("./wTHoursSpecialDate");
 const wTHoursWindow_1 = require("./wTHoursWindow");
@@ -1758,11 +1766,15 @@ let typeMap = {
     "WTGiftClaimRequest": wTGiftClaimRequest_1.WTGiftClaimRequest,
     "WTGooglePassStyle": wTGooglePassStyle_1.WTGooglePassStyle,
     "WTGuestAmountBreakdown": wTGuestAmountBreakdown_1.WTGuestAmountBreakdown,
+    "WTGuestAvailableCredit": wTGuestAvailableCredit_1.WTGuestAvailableCredit,
+    "WTGuestAvailableCreditRequest": wTGuestAvailableCreditRequest_1.WTGuestAvailableCreditRequest,
     "WTGuestCreatePaymentIntentRequest": wTGuestCreatePaymentIntentRequest_1.WTGuestCreatePaymentIntentRequest,
     "WTGuestCreatePaymentIntentResponse": wTGuestCreatePaymentIntentResponse_1.WTGuestCreatePaymentIntentResponse,
     "WTGuestDonationRequest": wTGuestDonationRequest_1.WTGuestDonationRequest,
     "WTGuestDonationRequestType": wTGuestDonationRequestType_1.WTGuestDonationRequestType,
     "WTGuestOrderReceipt": wTGuestOrderReceipt_1.WTGuestOrderReceipt,
+    "WTGuestReleaseCheckout": wTGuestReleaseCheckout_1.WTGuestReleaseCheckout,
+    "WTGuestReleaseCheckoutRequest": wTGuestReleaseCheckoutRequest_1.WTGuestReleaseCheckoutRequest,
     "WTHours": wTHours_1.WTHours,
     "WTHoursSpecialDate": wTHoursSpecialDate_1.WTHoursSpecialDate,
     "WTHoursWindow": wTHoursWindow_1.WTHoursWindow,

@@ -393,11 +393,15 @@ export * from './wTGiftCardPurchaseRequest';
 export * from './wTGiftClaimRequest';
 export * from './wTGooglePassStyle';
 export * from './wTGuestAmountBreakdown';
+export * from './wTGuestAvailableCredit';
+export * from './wTGuestAvailableCreditRequest';
 export * from './wTGuestCreatePaymentIntentRequest';
 export * from './wTGuestCreatePaymentIntentResponse';
 export * from './wTGuestDonationRequest';
 export * from './wTGuestDonationRequestType';
 export * from './wTGuestOrderReceipt';
+export * from './wTGuestReleaseCheckout';
+export * from './wTGuestReleaseCheckoutRequest';
 export * from './wTHours';
 export * from './wTHoursSpecialDate';
 export * from './wTHoursWindow';
@@ -1072,11 +1076,15 @@ import { WTGiftCardPurchaseRequest } from './wTGiftCardPurchaseRequest';
 import { WTGiftClaimRequest } from './wTGiftClaimRequest';
 import { WTGooglePassStyle } from './wTGooglePassStyle';
 import { WTGuestAmountBreakdown } from './wTGuestAmountBreakdown';
+import { WTGuestAvailableCredit } from './wTGuestAvailableCredit';
+import { WTGuestAvailableCreditRequest } from './wTGuestAvailableCreditRequest';
 import { WTGuestCreatePaymentIntentRequest } from './wTGuestCreatePaymentIntentRequest';
 import { WTGuestCreatePaymentIntentResponse } from './wTGuestCreatePaymentIntentResponse';
 import { WTGuestDonationRequest } from './wTGuestDonationRequest';
 import { WTGuestDonationRequestType } from './wTGuestDonationRequestType';
 import { WTGuestOrderReceipt } from './wTGuestOrderReceipt';
+import { WTGuestReleaseCheckout } from './wTGuestReleaseCheckout';
+import { WTGuestReleaseCheckoutRequest } from './wTGuestReleaseCheckoutRequest';
 import { WTHours } from './wTHours';
 import { WTHoursSpecialDate } from './wTHoursSpecialDate';
 import { WTHoursWindow } from './wTHoursWindow';
@@ -1761,11 +1769,15 @@ let typeMap: {[index: string]: any} = {
     "WTGiftClaimRequest": WTGiftClaimRequest,
     "WTGooglePassStyle": WTGooglePassStyle,
     "WTGuestAmountBreakdown": WTGuestAmountBreakdown,
+    "WTGuestAvailableCredit": WTGuestAvailableCredit,
+    "WTGuestAvailableCreditRequest": WTGuestAvailableCreditRequest,
     "WTGuestCreatePaymentIntentRequest": WTGuestCreatePaymentIntentRequest,
     "WTGuestCreatePaymentIntentResponse": WTGuestCreatePaymentIntentResponse,
     "WTGuestDonationRequest": WTGuestDonationRequest,
     "WTGuestDonationRequestType": WTGuestDonationRequestType,
     "WTGuestOrderReceipt": WTGuestOrderReceipt,
+    "WTGuestReleaseCheckout": WTGuestReleaseCheckout,
+    "WTGuestReleaseCheckoutRequest": WTGuestReleaseCheckoutRequest,
     "WTHours": WTHours,
     "WTHoursSpecialDate": WTHoursSpecialDate,
     "WTHoursWindow": WTHoursWindow,

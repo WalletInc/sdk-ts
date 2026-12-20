@@ -16,10 +16,14 @@ import { WTCartPriceRequest } from '../model/wTCartPriceRequest';
 import { WTCartQuote } from '../model/wTCartQuote';
 import { WTEmailSubscriberCreateParamsWalletUI } from '../model/wTEmailSubscriberCreateParamsWalletUI';
 import { WTFetchWalletPaymentObjectsWithToken } from '../model/wTFetchWalletPaymentObjectsWithToken';
+import { WTGuestAvailableCredit } from '../model/wTGuestAvailableCredit';
+import { WTGuestAvailableCreditRequest } from '../model/wTGuestAvailableCreditRequest';
 import { WTGuestCreatePaymentIntentRequest } from '../model/wTGuestCreatePaymentIntentRequest';
 import { WTGuestCreatePaymentIntentResponse } from '../model/wTGuestCreatePaymentIntentResponse';
 import { WTGuestDonationRequest } from '../model/wTGuestDonationRequest';
 import { WTGuestOrderReceipt } from '../model/wTGuestOrderReceipt';
+import { WTGuestReleaseCheckout } from '../model/wTGuestReleaseCheckout';
+import { WTGuestReleaseCheckoutRequest } from '../model/wTGuestReleaseCheckoutRequest';
 import { WTPrizeGamePlayRequest } from '../model/wTPrizeGamePlayRequest';
 import { WTPrizeGamePlayResult } from '../model/wTPrizeGamePlayResult';
 import { WTPrizeGameStateEntry } from '../model/wTPrizeGameStateEntry';
@@ -146,6 +150,14 @@ export declare class InteractionsApi {
         response: http.IncomingMessage;
         body: DynamicVoucher;
     }>;
+    fetchGuestAvailableCredit(wTGuestAvailableCreditRequest: WTGuestAvailableCreditRequest, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: WTGuestAvailableCredit;
+    }>;
     fetchGuestOrder(id: string, phoneVerificationToken: string, options?: {
         headers: {
             [name: string]: string;
@@ -225,6 +237,14 @@ export declare class InteractionsApi {
     }): Promise<{
         response: http.IncomingMessage;
         body: WTCartQuote;
+    }>;
+    releaseGuestCheckout(wTGuestReleaseCheckoutRequest: WTGuestReleaseCheckoutRequest, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: WTGuestReleaseCheckout;
     }>;
     requestMerchantURLRedirect(itemID: string, browserDetails: BrowserDetails, options?: {
         headers: {

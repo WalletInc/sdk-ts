@@ -461,11 +461,15 @@ model/wTGiftCardPurchaseRequest.ts
 model/wTGiftClaimRequest.ts
 model/wTGooglePassStyle.ts
 model/wTGuestAmountBreakdown.ts
+model/wTGuestAvailableCredit.ts
+model/wTGuestAvailableCreditRequest.ts
 model/wTGuestCreatePaymentIntentRequest.ts
 model/wTGuestCreatePaymentIntentResponse.ts
 model/wTGuestDonationRequest.ts
 model/wTGuestDonationRequestType.ts
 model/wTGuestOrderReceipt.ts
+model/wTGuestReleaseCheckout.ts
+model/wTGuestReleaseCheckoutRequest.ts
 model/wTHours.ts
 model/wTHoursSpecialDate.ts
 model/wTHoursWindow.ts

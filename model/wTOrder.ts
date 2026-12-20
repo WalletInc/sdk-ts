@@ -1,6 +1,6 @@
 /**
  * wallet-api
- * Wallet Inc. API reference.  **Spec version 2.76.2**, built 2026-12-19T05:20:29.373Z
+ * Wallet Inc. API reference.  **Spec version 2.76.2**, built 2026-12-20T15:41:05.134Z
  *
  * The version of the OpenAPI document: 2.76.2
  * Contact: development@wallet.inc
@@ -38,6 +38,8 @@ export class WTOrder extends null<String, any> {
     'venueType'?: WTMenuVenueType;
     'venueID'?: any | null;
     'venueTitle'?: any | null;
+    'creditAppliedCents'?: any | null;
+    'amountChargedCents'?: any | null;
     'lineItems': any | null;
 
     static discriminator: string | undefined = undefined;
@@ -146,6 +148,16 @@ export class WTOrder extends null<String, any> {
         {
             "name": "venueTitle",
             "baseName": "venueTitle",
+            "type": "any"
+        },
+        {
+            "name": "creditAppliedCents",
+            "baseName": "creditAppliedCents",
+            "type": "any"
+        },
+        {
+            "name": "amountChargedCents",
+            "baseName": "amountChargedCents",
             "type": "any"
         },
         {
