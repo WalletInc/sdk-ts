@@ -1,15 +1,17 @@
 /// <reference types="node" />
 import http from 'http';
-import { CountClaimedComps200Response } from '../model/countClaimedComps200Response';
 import { FetchPerformanceTicketsPage200Response } from '../model/fetchPerformanceTicketsPage200Response';
 import { ImportTicketsRequest } from '../model/importTicketsRequest';
 import { Performance } from '../model/performance';
 import { SaveTicketSettingsRequest } from '../model/saveTicketSettingsRequest';
+import { SeatCount } from '../model/seatCount';
 import { SortDirection } from '../model/sortDirection';
 import { Ticket } from '../model/ticket';
 import { TicketSortKeys } from '../model/ticketSortKeys';
+import { WTEmployeeImportRecords } from '../model/wTEmployeeImportRecords';
 import { WTPerformanceCreateParams } from '../model/wTPerformanceCreateParams';
 import { WTPerformanceUpdateParams } from '../model/wTPerformanceUpdateParams';
+import { WTTicketImportStarted } from '../model/wTTicketImportStarted';
 import { WTTicketReachStats } from '../model/wTTicketReachStats';
 import { Authentication, Interceptor } from '../model/models';
 import { ApiKeyAuth } from '../model/models';
@@ -50,7 +52,7 @@ export declare class PerformancesApi {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: CountClaimedComps200Response;
+        body: SeatCount;
     }>;
     countRedeemedComps(id: string, options?: {
         headers: {
@@ -58,7 +60,7 @@ export declare class PerformancesApi {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: CountClaimedComps200Response;
+        body: SeatCount;
     }>;
     createPerformance(wTPerformanceCreateParams: WTPerformanceCreateParams, options?: {
         headers: {
@@ -131,6 +133,14 @@ export declare class PerformancesApi {
     }): Promise<{
         response: http.IncomingMessage;
         body: string;
+    }>;
+    importTicketsFromFile(id: string, wTEmployeeImportRecords: WTEmployeeImportRecords, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: WTTicketImportStarted;
     }>;
     restorePerformance(id: string, options?: {
         headers: {

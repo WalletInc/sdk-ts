@@ -61,7 +61,6 @@ __exportStar(require("./chatCompletionMessageToolCall"), exports);
 __exportStar(require("./chatCompletionMessageToolCallFunction"), exports);
 __exportStar(require("./claimTicketRequest"), exports);
 __exportStar(require("./contentStatus"), exports);
-__exportStar(require("./countClaimedComps200Response"), exports);
 __exportStar(require("./createFile200Response"), exports);
 __exportStar(require("./createRunOnThreadRequest"), exports);
 __exportStar(require("./createStaticVoucherCampaign"), exports);
@@ -112,6 +111,7 @@ __exportStar(require("./gaming"), exports);
 __exportStar(require("./gamingAgeLimit"), exports);
 __exportStar(require("./helpDeskRequest"), exports);
 __exportStar(require("./imageGrid"), exports);
+__exportStar(require("./importTicketsFromFile409Response"), exports);
 __exportStar(require("./importTicketsRequest"), exports);
 __exportStar(require("./importedList"), exports);
 __exportStar(require("./importedListRecipient"), exports);
@@ -124,7 +124,6 @@ __exportStar(require("./ledgerEntryTransactionType"), exports);
 __exportStar(require("./linkBook"), exports);
 __exportStar(require("./linkBookSection"), exports);
 __exportStar(require("./loginStatus200Response"), exports);
-__exportStar(require("./loginStatus200ResponseAnyOf"), exports);
 __exportStar(require("./lounge"), exports);
 __exportStar(require("./mSAnalyticsMemberCountPartitionedByDate"), exports);
 __exportStar(require("./mSAnalyticsMemberPointsRedeemedPartitionedByDate"), exports);
@@ -256,6 +255,7 @@ __exportStar(require("./sSOptInSource"), exports);
 __exportStar(require("./sSOutboundStatuses"), exports);
 __exportStar(require("./saveMerchantCreditPaymentDesignRequest"), exports);
 __exportStar(require("./saveTicketSettingsRequest"), exports);
+__exportStar(require("./seatCount"), exports);
 __exportStar(require("./service"), exports);
 __exportStar(require("./setDefaultPaymentMethodRequest"), exports);
 __exportStar(require("./simpleSMSBroadcast"), exports);
@@ -381,6 +381,8 @@ __exportStar(require("./wTEmployee"), exports);
 __exportStar(require("./wTEmployeeAPIKey"), exports);
 __exportStar(require("./wTEmployeeAPIKeyCreateParams"), exports);
 __exportStar(require("./wTEmployeeAPIKeyUpdateParams"), exports);
+__exportStar(require("./wTEmployeeAlertServiceCreate"), exports);
+__exportStar(require("./wTEmployeeAlertStatus"), exports);
 __exportStar(require("./wTEmployeeCreate"), exports);
 __exportStar(require("./wTEmployeeCreateDocument"), exports);
 __exportStar(require("./wTEmployeeCreateMediaFile"), exports);
@@ -624,6 +626,7 @@ __exportStar(require("./wTTCPAPrivacyRequestForMerchantMerchantID"), exports);
 __exportStar(require("./wTTCPAPrivacyRequestResult"), exports);
 __exportStar(require("./wTTicket"), exports);
 __exportStar(require("./wTTicketCreateParams"), exports);
+__exportStar(require("./wTTicketImportStarted"), exports);
 __exportStar(require("./wTTicketReachStats"), exports);
 __exportStar(require("./wTTicketUpdateParams"), exports);
 __exportStar(require("./wTTierThresholdApplyResult"), exports);
@@ -665,6 +668,8 @@ __exportStar(require("./wTWalletConfigurationSaveWalletRecordSmsOptInSourceID"),
 __exportStar(require("./wTWalletCornerStyle"), exports);
 __exportStar(require("./wTWalletHeaderStyle"), exports);
 __exportStar(require("./wTWalletItemRedemption"), exports);
+__exportStar(require("./wTWalletMenuSectionColors"), exports);
+__exportStar(require("./wTWalletMenuStyle"), exports);
 __exportStar(require("./wTWalletObjectPrefixCounts"), exports);
 __exportStar(require("./wTWalletOrdering"), exports);
 __exportStar(require("./wTWalletPageView"), exports);
@@ -730,7 +735,6 @@ const chatCompletionMessageToolCall_1 = require("./chatCompletionMessageToolCall
 const chatCompletionMessageToolCallFunction_1 = require("./chatCompletionMessageToolCallFunction");
 const claimTicketRequest_1 = require("./claimTicketRequest");
 const contentStatus_1 = require("./contentStatus");
-const countClaimedComps200Response_1 = require("./countClaimedComps200Response");
 const createFile200Response_1 = require("./createFile200Response");
 const createRunOnThreadRequest_1 = require("./createRunOnThreadRequest");
 const createStaticVoucherCampaign_1 = require("./createStaticVoucherCampaign");
@@ -781,6 +785,7 @@ const gaming_1 = require("./gaming");
 const gamingAgeLimit_1 = require("./gamingAgeLimit");
 const helpDeskRequest_1 = require("./helpDeskRequest");
 const imageGrid_1 = require("./imageGrid");
+const importTicketsFromFile409Response_1 = require("./importTicketsFromFile409Response");
 const importTicketsRequest_1 = require("./importTicketsRequest");
 const importedList_1 = require("./importedList");
 const importedListRecipient_1 = require("./importedListRecipient");
@@ -793,7 +798,6 @@ const ledgerEntryTransactionType_1 = require("./ledgerEntryTransactionType");
 const linkBook_1 = require("./linkBook");
 const linkBookSection_1 = require("./linkBookSection");
 const loginStatus200Response_1 = require("./loginStatus200Response");
-const loginStatus200ResponseAnyOf_1 = require("./loginStatus200ResponseAnyOf");
 const lounge_1 = require("./lounge");
 const mSAnalyticsMemberCountPartitionedByDate_1 = require("./mSAnalyticsMemberCountPartitionedByDate");
 const mSAnalyticsMemberPointsRedeemedPartitionedByDate_1 = require("./mSAnalyticsMemberPointsRedeemedPartitionedByDate");
@@ -925,6 +929,7 @@ const sSOptInSource_1 = require("./sSOptInSource");
 const sSOutboundStatuses_1 = require("./sSOutboundStatuses");
 const saveMerchantCreditPaymentDesignRequest_1 = require("./saveMerchantCreditPaymentDesignRequest");
 const saveTicketSettingsRequest_1 = require("./saveTicketSettingsRequest");
+const seatCount_1 = require("./seatCount");
 const service_1 = require("./service");
 const setDefaultPaymentMethodRequest_1 = require("./setDefaultPaymentMethodRequest");
 const simpleSMSBroadcast_1 = require("./simpleSMSBroadcast");
@@ -1050,6 +1055,8 @@ const wTEmployee_1 = require("./wTEmployee");
 const wTEmployeeAPIKey_1 = require("./wTEmployeeAPIKey");
 const wTEmployeeAPIKeyCreateParams_1 = require("./wTEmployeeAPIKeyCreateParams");
 const wTEmployeeAPIKeyUpdateParams_1 = require("./wTEmployeeAPIKeyUpdateParams");
+const wTEmployeeAlertServiceCreate_1 = require("./wTEmployeeAlertServiceCreate");
+const wTEmployeeAlertStatus_1 = require("./wTEmployeeAlertStatus");
 const wTEmployeeCreate_1 = require("./wTEmployeeCreate");
 const wTEmployeeCreateDocument_1 = require("./wTEmployeeCreateDocument");
 const wTEmployeeCreateMediaFile_1 = require("./wTEmployeeCreateMediaFile");
@@ -1293,6 +1300,7 @@ const wTTCPAPrivacyRequestForMerchantMerchantID_1 = require("./wTTCPAPrivacyRequ
 const wTTCPAPrivacyRequestResult_1 = require("./wTTCPAPrivacyRequestResult");
 const wTTicket_1 = require("./wTTicket");
 const wTTicketCreateParams_1 = require("./wTTicketCreateParams");
+const wTTicketImportStarted_1 = require("./wTTicketImportStarted");
 const wTTicketReachStats_1 = require("./wTTicketReachStats");
 const wTTicketUpdateParams_1 = require("./wTTicketUpdateParams");
 const wTTierThresholdApplyResult_1 = require("./wTTierThresholdApplyResult");
@@ -1334,6 +1342,8 @@ const wTWalletConfigurationSaveWalletRecordSmsOptInSourceID_1 = require("./wTWal
 const wTWalletCornerStyle_1 = require("./wTWalletCornerStyle");
 const wTWalletHeaderStyle_1 = require("./wTWalletHeaderStyle");
 const wTWalletItemRedemption_1 = require("./wTWalletItemRedemption");
+const wTWalletMenuSectionColors_1 = require("./wTWalletMenuSectionColors");
+const wTWalletMenuStyle_1 = require("./wTWalletMenuStyle");
 const wTWalletObjectPrefixCounts_1 = require("./wTWalletObjectPrefixCounts");
 const wTWalletOrdering_1 = require("./wTWalletOrdering");
 const wTWalletPageView_1 = require("./wTWalletPageView");
@@ -1425,7 +1435,6 @@ let typeMap = {
     "ChatCompletionMessageToolCallFunction": chatCompletionMessageToolCallFunction_1.ChatCompletionMessageToolCallFunction,
     "ClaimTicketRequest": claimTicketRequest_1.ClaimTicketRequest,
     "ContentStatus": contentStatus_1.ContentStatus,
-    "CountClaimedComps200Response": countClaimedComps200Response_1.CountClaimedComps200Response,
     "CreateFile200Response": createFile200Response_1.CreateFile200Response,
     "CreateRunOnThreadRequest": createRunOnThreadRequest_1.CreateRunOnThreadRequest,
     "CreateStaticVoucherCampaign": createStaticVoucherCampaign_1.CreateStaticVoucherCampaign,
@@ -1476,6 +1485,7 @@ let typeMap = {
     "GamingAgeLimit": gamingAgeLimit_1.GamingAgeLimit,
     "HelpDeskRequest": helpDeskRequest_1.HelpDeskRequest,
     "ImageGrid": imageGrid_1.ImageGrid,
+    "ImportTicketsFromFile409Response": importTicketsFromFile409Response_1.ImportTicketsFromFile409Response,
     "ImportTicketsRequest": importTicketsRequest_1.ImportTicketsRequest,
     "ImportedList": importedList_1.ImportedList,
     "ImportedListRecipient": importedListRecipient_1.ImportedListRecipient,
@@ -1487,7 +1497,6 @@ let typeMap = {
     "LinkBook": linkBook_1.LinkBook,
     "LinkBookSection": linkBookSection_1.LinkBookSection,
     "LoginStatus200Response": loginStatus200Response_1.LoginStatus200Response,
-    "LoginStatus200ResponseAnyOf": loginStatus200ResponseAnyOf_1.LoginStatus200ResponseAnyOf,
     "Lounge": lounge_1.Lounge,
     "MSAnalyticsMemberCountPartitionedByDate": mSAnalyticsMemberCountPartitionedByDate_1.MSAnalyticsMemberCountPartitionedByDate,
     "MSAnalyticsMemberPointsRedeemedPartitionedByDate": mSAnalyticsMemberPointsRedeemedPartitionedByDate_1.MSAnalyticsMemberPointsRedeemedPartitionedByDate,
@@ -1617,6 +1626,7 @@ let typeMap = {
     "SSOutboundStatuses": sSOutboundStatuses_1.SSOutboundStatuses,
     "SaveMerchantCreditPaymentDesignRequest": saveMerchantCreditPaymentDesignRequest_1.SaveMerchantCreditPaymentDesignRequest,
     "SaveTicketSettingsRequest": saveTicketSettingsRequest_1.SaveTicketSettingsRequest,
+    "SeatCount": seatCount_1.SeatCount,
     "Service": service_1.Service,
     "SetDefaultPaymentMethodRequest": setDefaultPaymentMethodRequest_1.SetDefaultPaymentMethodRequest,
     "SimpleSMSBroadcast": simpleSMSBroadcast_1.SimpleSMSBroadcast,
@@ -1739,6 +1749,8 @@ let typeMap = {
     "WTEmployeeAPIKey": wTEmployeeAPIKey_1.WTEmployeeAPIKey,
     "WTEmployeeAPIKeyCreateParams": wTEmployeeAPIKeyCreateParams_1.WTEmployeeAPIKeyCreateParams,
     "WTEmployeeAPIKeyUpdateParams": wTEmployeeAPIKeyUpdateParams_1.WTEmployeeAPIKeyUpdateParams,
+    "WTEmployeeAlertServiceCreate": wTEmployeeAlertServiceCreate_1.WTEmployeeAlertServiceCreate,
+    "WTEmployeeAlertStatus": wTEmployeeAlertStatus_1.WTEmployeeAlertStatus,
     "WTEmployeeCreate": wTEmployeeCreate_1.WTEmployeeCreate,
     "WTEmployeeCreateDocument": wTEmployeeCreateDocument_1.WTEmployeeCreateDocument,
     "WTEmployeeCreateMediaFile": wTEmployeeCreateMediaFile_1.WTEmployeeCreateMediaFile,
@@ -1981,6 +1993,7 @@ let typeMap = {
     "WTTCPAPrivacyRequestResult": wTTCPAPrivacyRequestResult_1.WTTCPAPrivacyRequestResult,
     "WTTicket": wTTicket_1.WTTicket,
     "WTTicketCreateParams": wTTicketCreateParams_1.WTTicketCreateParams,
+    "WTTicketImportStarted": wTTicketImportStarted_1.WTTicketImportStarted,
     "WTTicketReachStats": wTTicketReachStats_1.WTTicketReachStats,
     "WTTicketUpdateParams": wTTicketUpdateParams_1.WTTicketUpdateParams,
     "WTTierThresholdApplyResult": wTTierThresholdApplyResult_1.WTTierThresholdApplyResult,
@@ -2022,6 +2035,8 @@ let typeMap = {
     "WTWalletCornerStyle": wTWalletCornerStyle_1.WTWalletCornerStyle,
     "WTWalletHeaderStyle": wTWalletHeaderStyle_1.WTWalletHeaderStyle,
     "WTWalletItemRedemption": wTWalletItemRedemption_1.WTWalletItemRedemption,
+    "WTWalletMenuSectionColors": wTWalletMenuSectionColors_1.WTWalletMenuSectionColors,
+    "WTWalletMenuStyle": wTWalletMenuStyle_1.WTWalletMenuStyle,
     "WTWalletObjectPrefixCounts": wTWalletObjectPrefixCounts_1.WTWalletObjectPrefixCounts,
     "WTWalletOrdering": wTWalletOrdering_1.WTWalletOrdering,
     "WTWalletPageView": wTWalletPageView_1.WTWalletPageView,

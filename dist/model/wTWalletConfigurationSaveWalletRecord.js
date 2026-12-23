@@ -25,6 +25,16 @@ WTWalletConfigurationSaveWalletRecord.attributeTypeMap = [
         "type": "WTWalletHeaderStyle"
     },
     {
+        "name": "menuStyle",
+        "baseName": "menuStyle",
+        "type": "WTWalletMenuStyle"
+    },
+    {
+        "name": "menuSectionColors",
+        "baseName": "menuSectionColors",
+        "type": "WTWalletMenuSectionColors"
+    },
+    {
         "name": "pageBackgroundColor",
         "baseName": "pageBackgroundColor",
         "type": "any"

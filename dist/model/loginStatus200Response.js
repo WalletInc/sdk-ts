@@ -10,13 +10,13 @@ exports.LoginStatus200Response = LoginStatus200Response;
 LoginStatus200Response.discriminator = undefined;
 LoginStatus200Response.attributeTypeMap = [
     {
-        "name": "message",
-        "baseName": "message",
+        "name": "code",
+        "baseName": "code",
         "type": "any"
     },
     {
-        "name": "code",
-        "baseName": "code",
+        "name": "message",
+        "baseName": "message",
         "type": "any"
     },
     {

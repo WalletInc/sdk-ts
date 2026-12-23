@@ -113,7 +113,6 @@ model/chatCompletionMessageToolCall.ts
 model/chatCompletionMessageToolCallFunction.ts
 model/claimTicketRequest.ts
 model/contentStatus.ts
-model/countClaimedComps200Response.ts
 model/createFile200Response.ts
 model/createRunOnThreadRequest.ts
 model/createStaticVoucherCampaign.ts
@@ -164,6 +163,7 @@ model/gaming.ts
 model/gamingAgeLimit.ts
 model/helpDeskRequest.ts
 model/imageGrid.ts
+model/importTicketsFromFile409Response.ts
 model/importTicketsRequest.ts
 model/importedList.ts
 model/importedListRecipient.ts
@@ -176,7 +176,6 @@ model/ledgerEntryTransactionType.ts
 model/linkBook.ts
 model/linkBookSection.ts
 model/loginStatus200Response.ts
-model/loginStatus200ResponseAnyOf.ts
 model/lounge.ts
 model/mSAnalyticsMemberCountPartitionedByDate.ts
 model/mSAnalyticsMemberPointsRedeemedPartitionedByDate.ts
@@ -309,6 +308,7 @@ model/sSOptInSource.ts
 model/sSOutboundStatuses.ts
 model/saveMerchantCreditPaymentDesignRequest.ts
 model/saveTicketSettingsRequest.ts
+model/seatCount.ts
 model/service.ts
 model/setDefaultPaymentMethodRequest.ts
 model/simpleSMSBroadcast.ts
@@ -434,6 +434,8 @@ model/wTEmployee.ts
 model/wTEmployeeAPIKey.ts
 model/wTEmployeeAPIKeyCreateParams.ts
 model/wTEmployeeAPIKeyUpdateParams.ts
+model/wTEmployeeAlertServiceCreate.ts
+model/wTEmployeeAlertStatus.ts
 model/wTEmployeeCreate.ts
 model/wTEmployeeCreateDocument.ts
 model/wTEmployeeCreateMediaFile.ts
@@ -677,6 +679,7 @@ model/wTTCPAPrivacyRequestForMerchantMerchantID.ts
 model/wTTCPAPrivacyRequestResult.ts
 model/wTTicket.ts
 model/wTTicketCreateParams.ts
+model/wTTicketImportStarted.ts
 model/wTTicketReachStats.ts
 model/wTTicketUpdateParams.ts
 model/wTTierThresholdApplyResult.ts
@@ -718,6 +721,8 @@ model/wTWalletConfigurationSaveWalletRecordSmsOptInSourceID.ts
 model/wTWalletCornerStyle.ts
 model/wTWalletHeaderStyle.ts
 model/wTWalletItemRedemption.ts
+model/wTWalletMenuSectionColors.ts
+model/wTWalletMenuStyle.ts
 model/wTWalletObjectPrefixCounts.ts
 model/wTWalletOrdering.ts
 model/wTWalletPageView.ts

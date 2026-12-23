@@ -46,7 +46,6 @@ export * from './chatCompletionMessageToolCall';
 export * from './chatCompletionMessageToolCallFunction';
 export * from './claimTicketRequest';
 export * from './contentStatus';
-export * from './countClaimedComps200Response';
 export * from './createFile200Response';
 export * from './createRunOnThreadRequest';
 export * from './createStaticVoucherCampaign';
@@ -97,6 +96,7 @@ export * from './gaming';
 export * from './gamingAgeLimit';
 export * from './helpDeskRequest';
 export * from './imageGrid';
+export * from './importTicketsFromFile409Response';
 export * from './importTicketsRequest';
 export * from './importedList';
 export * from './importedListRecipient';
@@ -109,7 +109,6 @@ export * from './ledgerEntryTransactionType';
 export * from './linkBook';
 export * from './linkBookSection';
 export * from './loginStatus200Response';
-export * from './loginStatus200ResponseAnyOf';
 export * from './lounge';
 export * from './mSAnalyticsMemberCountPartitionedByDate';
 export * from './mSAnalyticsMemberPointsRedeemedPartitionedByDate';
@@ -241,6 +240,7 @@ export * from './sSOptInSource';
 export * from './sSOutboundStatuses';
 export * from './saveMerchantCreditPaymentDesignRequest';
 export * from './saveTicketSettingsRequest';
+export * from './seatCount';
 export * from './service';
 export * from './setDefaultPaymentMethodRequest';
 export * from './simpleSMSBroadcast';
@@ -366,6 +366,8 @@ export * from './wTEmployee';
 export * from './wTEmployeeAPIKey';
 export * from './wTEmployeeAPIKeyCreateParams';
 export * from './wTEmployeeAPIKeyUpdateParams';
+export * from './wTEmployeeAlertServiceCreate';
+export * from './wTEmployeeAlertStatus';
 export * from './wTEmployeeCreate';
 export * from './wTEmployeeCreateDocument';
 export * from './wTEmployeeCreateMediaFile';
@@ -609,6 +611,7 @@ export * from './wTTCPAPrivacyRequestForMerchantMerchantID';
 export * from './wTTCPAPrivacyRequestResult';
 export * from './wTTicket';
 export * from './wTTicketCreateParams';
+export * from './wTTicketImportStarted';
 export * from './wTTicketReachStats';
 export * from './wTTicketUpdateParams';
 export * from './wTTierThresholdApplyResult';
@@ -650,6 +653,8 @@ export * from './wTWalletConfigurationSaveWalletRecordSmsOptInSourceID';
 export * from './wTWalletCornerStyle';
 export * from './wTWalletHeaderStyle';
 export * from './wTWalletItemRedemption';
+export * from './wTWalletMenuSectionColors';
+export * from './wTWalletMenuStyle';
 export * from './wTWalletObjectPrefixCounts';
 export * from './wTWalletOrdering';
 export * from './wTWalletPageView';
@@ -729,7 +734,6 @@ import { ChatCompletionMessageToolCall } from './chatCompletionMessageToolCall';
 import { ChatCompletionMessageToolCallFunction } from './chatCompletionMessageToolCallFunction';
 import { ClaimTicketRequest } from './claimTicketRequest';
 import { ContentStatus } from './contentStatus';
-import { CountClaimedComps200Response } from './countClaimedComps200Response';
 import { CreateFile200Response } from './createFile200Response';
 import { CreateRunOnThreadRequest } from './createRunOnThreadRequest';
 import { CreateStaticVoucherCampaign } from './createStaticVoucherCampaign';
@@ -780,6 +784,7 @@ import { Gaming } from './gaming';
 import { GamingAgeLimit } from './gamingAgeLimit';
 import { HelpDeskRequest } from './helpDeskRequest';
 import { ImageGrid } from './imageGrid';
+import { ImportTicketsFromFile409Response } from './importTicketsFromFile409Response';
 import { ImportTicketsRequest } from './importTicketsRequest';
 import { ImportedList } from './importedList';
 import { ImportedListRecipient } from './importedListRecipient';
@@ -792,7 +797,6 @@ import { LedgerEntryTransactionType } from './ledgerEntryTransactionType';
 import { LinkBook } from './linkBook';
 import { LinkBookSection } from './linkBookSection';
 import { LoginStatus200Response } from './loginStatus200Response';
-import { LoginStatus200ResponseAnyOf } from './loginStatus200ResponseAnyOf';
 import { Lounge } from './lounge';
 import { MSAnalyticsMemberCountPartitionedByDate } from './mSAnalyticsMemberCountPartitionedByDate';
 import { MSAnalyticsMemberPointsRedeemedPartitionedByDate } from './mSAnalyticsMemberPointsRedeemedPartitionedByDate';
@@ -924,6 +928,7 @@ import { SSOptInSource } from './sSOptInSource';
 import { SSOutboundStatuses } from './sSOutboundStatuses';
 import { SaveMerchantCreditPaymentDesignRequest } from './saveMerchantCreditPaymentDesignRequest';
 import { SaveTicketSettingsRequest } from './saveTicketSettingsRequest';
+import { SeatCount } from './seatCount';
 import { Service } from './service';
 import { SetDefaultPaymentMethodRequest } from './setDefaultPaymentMethodRequest';
 import { SimpleSMSBroadcast } from './simpleSMSBroadcast';
@@ -1049,6 +1054,8 @@ import { WTEmployee } from './wTEmployee';
 import { WTEmployeeAPIKey } from './wTEmployeeAPIKey';
 import { WTEmployeeAPIKeyCreateParams } from './wTEmployeeAPIKeyCreateParams';
 import { WTEmployeeAPIKeyUpdateParams } from './wTEmployeeAPIKeyUpdateParams';
+import { WTEmployeeAlertServiceCreate } from './wTEmployeeAlertServiceCreate';
+import { WTEmployeeAlertStatus } from './wTEmployeeAlertStatus';
 import { WTEmployeeCreate } from './wTEmployeeCreate';
 import { WTEmployeeCreateDocument } from './wTEmployeeCreateDocument';
 import { WTEmployeeCreateMediaFile } from './wTEmployeeCreateMediaFile';
@@ -1292,6 +1299,7 @@ import { WTTCPAPrivacyRequestForMerchantMerchantID } from './wTTCPAPrivacyReques
 import { WTTCPAPrivacyRequestResult } from './wTTCPAPrivacyRequestResult';
 import { WTTicket } from './wTTicket';
 import { WTTicketCreateParams } from './wTTicketCreateParams';
+import { WTTicketImportStarted } from './wTTicketImportStarted';
 import { WTTicketReachStats } from './wTTicketReachStats';
 import { WTTicketUpdateParams } from './wTTicketUpdateParams';
 import { WTTierThresholdApplyResult } from './wTTierThresholdApplyResult';
@@ -1333,6 +1341,8 @@ import { WTWalletConfigurationSaveWalletRecordSmsOptInSourceID } from './wTWalle
 import { WTWalletCornerStyle } from './wTWalletCornerStyle';
 import { WTWalletHeaderStyle } from './wTWalletHeaderStyle';
 import { WTWalletItemRedemption } from './wTWalletItemRedemption';
+import { WTWalletMenuSectionColors } from './wTWalletMenuSectionColors';
+import { WTWalletMenuStyle } from './wTWalletMenuStyle';
 import { WTWalletObjectPrefixCounts } from './wTWalletObjectPrefixCounts';
 import { WTWalletOrdering } from './wTWalletOrdering';
 import { WTWalletPageView } from './wTWalletPageView';
@@ -1428,7 +1438,6 @@ let typeMap: {[index: string]: any} = {
     "ChatCompletionMessageToolCallFunction": ChatCompletionMessageToolCallFunction,
     "ClaimTicketRequest": ClaimTicketRequest,
     "ContentStatus": ContentStatus,
-    "CountClaimedComps200Response": CountClaimedComps200Response,
     "CreateFile200Response": CreateFile200Response,
     "CreateRunOnThreadRequest": CreateRunOnThreadRequest,
     "CreateStaticVoucherCampaign": CreateStaticVoucherCampaign,
@@ -1479,6 +1488,7 @@ let typeMap: {[index: string]: any} = {
     "GamingAgeLimit": GamingAgeLimit,
     "HelpDeskRequest": HelpDeskRequest,
     "ImageGrid": ImageGrid,
+    "ImportTicketsFromFile409Response": ImportTicketsFromFile409Response,
     "ImportTicketsRequest": ImportTicketsRequest,
     "ImportedList": ImportedList,
     "ImportedListRecipient": ImportedListRecipient,
@@ -1490,7 +1500,6 @@ let typeMap: {[index: string]: any} = {
     "LinkBook": LinkBook,
     "LinkBookSection": LinkBookSection,
     "LoginStatus200Response": LoginStatus200Response,
-    "LoginStatus200ResponseAnyOf": LoginStatus200ResponseAnyOf,
     "Lounge": Lounge,
     "MSAnalyticsMemberCountPartitionedByDate": MSAnalyticsMemberCountPartitionedByDate,
     "MSAnalyticsMemberPointsRedeemedPartitionedByDate": MSAnalyticsMemberPointsRedeemedPartitionedByDate,
@@ -1620,6 +1629,7 @@ let typeMap: {[index: string]: any} = {
     "SSOutboundStatuses": SSOutboundStatuses,
     "SaveMerchantCreditPaymentDesignRequest": SaveMerchantCreditPaymentDesignRequest,
     "SaveTicketSettingsRequest": SaveTicketSettingsRequest,
+    "SeatCount": SeatCount,
     "Service": Service,
     "SetDefaultPaymentMethodRequest": SetDefaultPaymentMethodRequest,
     "SimpleSMSBroadcast": SimpleSMSBroadcast,
@@ -1742,6 +1752,8 @@ let typeMap: {[index: string]: any} = {
     "WTEmployeeAPIKey": WTEmployeeAPIKey,
     "WTEmployeeAPIKeyCreateParams": WTEmployeeAPIKeyCreateParams,
     "WTEmployeeAPIKeyUpdateParams": WTEmployeeAPIKeyUpdateParams,
+    "WTEmployeeAlertServiceCreate": WTEmployeeAlertServiceCreate,
+    "WTEmployeeAlertStatus": WTEmployeeAlertStatus,
     "WTEmployeeCreate": WTEmployeeCreate,
     "WTEmployeeCreateDocument": WTEmployeeCreateDocument,
     "WTEmployeeCreateMediaFile": WTEmployeeCreateMediaFile,
@@ -1984,6 +1996,7 @@ let typeMap: {[index: string]: any} = {
     "WTTCPAPrivacyRequestResult": WTTCPAPrivacyRequestResult,
     "WTTicket": WTTicket,
     "WTTicketCreateParams": WTTicketCreateParams,
+    "WTTicketImportStarted": WTTicketImportStarted,
     "WTTicketReachStats": WTTicketReachStats,
     "WTTicketUpdateParams": WTTicketUpdateParams,
     "WTTierThresholdApplyResult": WTTierThresholdApplyResult,
@@ -2025,6 +2038,8 @@ let typeMap: {[index: string]: any} = {
     "WTWalletCornerStyle": WTWalletCornerStyle,
     "WTWalletHeaderStyle": WTWalletHeaderStyle,
     "WTWalletItemRedemption": WTWalletItemRedemption,
+    "WTWalletMenuSectionColors": WTWalletMenuSectionColors,
+    "WTWalletMenuStyle": WTWalletMenuStyle,
     "WTWalletObjectPrefixCounts": WTWalletObjectPrefixCounts,
     "WTWalletOrdering": WTWalletOrdering,
     "WTWalletPageView": WTWalletPageView,

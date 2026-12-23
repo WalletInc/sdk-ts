@@ -90,6 +90,11 @@ WTAuthenticationLoginResponse.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "merchantLogoURL",
+        "baseName": "merchantLogoURL",
+        "type": "any"
+    },
+    {
         "name": "mfaSetupRequired",
         "baseName": "mfaSetupRequired",
         "type": "any"

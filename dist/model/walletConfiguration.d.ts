@@ -7,10 +7,14 @@ import { WTWalletConfigurationSaveWalletRecordPassBrandKit } from './wTWalletCon
 import { WTWalletConfigurationSaveWalletRecordSmsOptInSourceID } from './wTWalletConfigurationSaveWalletRecordSmsOptInSourceID';
 import { WTWalletCornerStyle } from './wTWalletCornerStyle';
 import { WTWalletHeaderStyle } from './wTWalletHeaderStyle';
+import { WTWalletMenuSectionColors } from './wTWalletMenuSectionColors';
+import { WTWalletMenuStyle } from './wTWalletMenuStyle';
 export declare class WalletConfiguration extends null<String, any> {
     'headerBackgroundColor': any | null;
     'headerButtonColor': any | null;
     'headerStyle'?: WTWalletHeaderStyle;
+    'menuStyle'?: WTWalletMenuStyle;
+    'menuSectionColors'?: WTWalletMenuSectionColors;
     'pageBackgroundColor'?: any | null;
     'cardBackgroundColor'?: any | null;
     'cardTextColor'?: any | null;

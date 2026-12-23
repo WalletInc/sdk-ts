@@ -1,6 +1,6 @@
-export declare class LoginStatus200ResponseAnyOf {
-    'message': string;
+export declare class ImportTicketsFromFile409Response {
     'code': string;
+    'message': string;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

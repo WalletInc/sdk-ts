@@ -1,5 +1,7 @@
 import { WTPublicVanityPageMerchant } from './wTPublicVanityPageMerchant';
 import { WTWalletHeaderStyle } from './wTWalletHeaderStyle';
+import { WTWalletMenuSectionColors } from './wTWalletMenuSectionColors';
+import { WTWalletMenuStyle } from './wTWalletMenuStyle';
 export declare class WTPublicVanityPage extends null<String, any> {
     'id'?: string;
     'merchantID'?: string;
@@ -7,6 +9,8 @@ export declare class WTPublicVanityPage extends null<String, any> {
     'companyLogoURL'?: string;
     'headerBackgroundColor'?: string;
     'headerStyle'?: WTWalletHeaderStyle;
+    'menuStyle'?: WTWalletMenuStyle;
+    'menuSectionColors'?: WTWalletMenuSectionColors;
     'mobileAppIconURL'?: string;
     'androidSHA256Fingerprint'?: any | null;
     'isCall'?: boolean;

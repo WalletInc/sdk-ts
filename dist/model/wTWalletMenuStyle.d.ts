@@ -1,6 +1,4 @@
-export declare class CountClaimedComps200Response {
-    'seats': number;
-    'count': number;
+export declare class WTWalletMenuStyle {
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

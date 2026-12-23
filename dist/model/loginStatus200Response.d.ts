@@ -1,6 +1,6 @@
 export declare class LoginStatus200Response {
-    'message': any | null;
     'code': any | null;
+    'message': any | null;
     'status': LoginStatus200Response.StatusEnum;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
