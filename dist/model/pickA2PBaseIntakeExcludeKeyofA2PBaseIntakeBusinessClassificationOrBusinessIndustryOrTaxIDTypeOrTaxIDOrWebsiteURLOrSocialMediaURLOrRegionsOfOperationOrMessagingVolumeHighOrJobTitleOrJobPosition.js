@@ -25,6 +25,11 @@ PickA2PBaseIntakeExcludeKeyofA2PBaseIntakeBusinessClassificationOrBusinessIndust
         "type": "string"
     },
     {
+        "name": "phoneNumber",
+        "baseName": "phoneNumber",
+        "type": "string"
+    },
+    {
         "name": "billingConsent",
         "baseName": "billingConsent",
         "type": "A2PBillingConsent"
@@ -67,11 +72,6 @@ PickA2PBaseIntakeExcludeKeyofA2PBaseIntakeBusinessClassificationOrBusinessIndust
     {
         "name": "country",
         "baseName": "country",
-        "type": "string"
-    },
-    {
-        "name": "phoneNumber",
-        "baseName": "phoneNumber",
         "type": "string"
     },
     {

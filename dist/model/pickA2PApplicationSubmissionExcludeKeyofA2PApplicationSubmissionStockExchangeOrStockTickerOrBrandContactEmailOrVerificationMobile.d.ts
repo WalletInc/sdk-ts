@@ -9,6 +9,7 @@ export declare class PickA2PApplicationSubmissionExcludeKeyofA2PApplicationSubmi
     'firstName': string;
     'lastName': string;
     'email': string;
+    'phoneNumber': string;
     'businessClassification': BusinessClassification;
     'businessIndustry': BusinessIndustry;
     'taxIDType': BusinessRegistrationIdentifier;
@@ -28,7 +29,6 @@ export declare class PickA2PApplicationSubmissionExcludeKeyofA2PApplicationSubmi
     'state': string;
     'postalCode': string;
     'country': string;
-    'phoneNumber': string;
     'privacyPolicyUrl'?: string;
     'isTwilioTermsRead': boolean;
     'isWalletSmsTermsRead': boolean;

@@ -25,6 +25,11 @@ A2PSoleProprietorSubmission.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "phoneNumber",
+        "baseName": "phoneNumber",
+        "type": "any"
+    },
+    {
         "name": "billingConsent",
         "baseName": "billingConsent",
         "type": "A2PBillingConsent"
@@ -67,11 +72,6 @@ A2PSoleProprietorSubmission.attributeTypeMap = [
     {
         "name": "country",
         "baseName": "country",
-        "type": "any"
-    },
-    {
-        "name": "phoneNumber",
-        "baseName": "phoneNumber",
         "type": "any"
     },
     {

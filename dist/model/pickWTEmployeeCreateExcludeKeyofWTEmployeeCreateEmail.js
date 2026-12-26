@@ -25,13 +25,13 @@ PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmail.attributeTypeMap = [
         "type": "string"
     },
     {
-        "name": "jobTitle",
-        "baseName": "jobTitle",
+        "name": "phoneNumber",
+        "baseName": "phoneNumber",
         "type": "string"
     },
     {
-        "name": "phoneNumber",
-        "baseName": "phoneNumber",
+        "name": "jobTitle",
+        "baseName": "jobTitle",
         "type": "string"
     },
     {

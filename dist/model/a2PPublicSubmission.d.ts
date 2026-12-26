@@ -9,6 +9,7 @@ export declare class A2PPublicSubmission {
     'firstName': any | null;
     'lastName': any | null;
     'email': any | null;
+    'phoneNumber': any | null;
     'businessClassification': BusinessClassificationPublic;
     'businessIndustry': BusinessIndustry;
     'taxIDType': BusinessRegistrationIdentifier;
@@ -28,7 +29,6 @@ export declare class A2PPublicSubmission {
     'state': any | null;
     'postalCode': any | null;
     'country': any | null;
-    'phoneNumber': any | null;
     'privacyPolicyUrl'?: any | null;
     'isTwilioTermsRead': any | null;
     'isWalletSmsTermsRead': any | null;

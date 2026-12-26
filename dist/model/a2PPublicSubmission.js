@@ -25,6 +25,11 @@ A2PPublicSubmission.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "phoneNumber",
+        "baseName": "phoneNumber",
+        "type": "any"
+    },
+    {
         "name": "businessClassification",
         "baseName": "businessClassification",
         "type": "BusinessClassificationPublic"
@@ -117,11 +122,6 @@ A2PPublicSubmission.attributeTypeMap = [
     {
         "name": "country",
         "baseName": "country",
-        "type": "any"
-    },
-    {
-        "name": "phoneNumber",
-        "baseName": "phoneNumber",
         "type": "any"
     },
     {

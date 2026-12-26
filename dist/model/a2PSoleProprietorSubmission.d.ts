@@ -4,6 +4,7 @@ export declare class A2PSoleProprietorSubmission {
     'firstName': any | null;
     'lastName': any | null;
     'email': any | null;
+    'phoneNumber': any | null;
     'billingConsent'?: A2PBillingConsent;
     'businessName': any | null;
     'businessType': BusinessTypeSoleProprietorship;
@@ -13,7 +14,6 @@ export declare class A2PSoleProprietorSubmission {
     'state': any | null;
     'postalCode': any | null;
     'country': any | null;
-    'phoneNumber': any | null;
     'privacyPolicyUrl'?: any | null;
     'isTwilioTermsRead': any | null;
     'isWalletSmsTermsRead': any | null;

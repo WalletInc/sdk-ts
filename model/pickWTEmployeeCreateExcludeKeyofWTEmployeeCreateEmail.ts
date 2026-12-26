@@ -1,6 +1,6 @@
 /**
  * wallet-api
- * Wallet Inc. API reference.  **Spec version 2.77.1**, built 2026-12-24T19:37:13.239Z
+ * Wallet Inc. API reference.  **Spec version 2.77.1**, built 2026-12-26T07:05:53.502Z
  *
  * The version of the OpenAPI document: 2.77.1
  * Contact: development@wallet.inc
@@ -23,8 +23,8 @@ export class PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmail {
     'employeeID': string;
     'firstName': string;
     'lastName': string;
-    'jobTitle': string;
     'phoneNumber': string;
+    'jobTitle': string;
     'isPublicRepresentative': boolean;
     'walletSequenceNumber': number;
     'department': string;
@@ -56,13 +56,13 @@ export class PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmail {
             "type": "string"
         },
         {
-            "name": "jobTitle",
-            "baseName": "jobTitle",
+            "name": "phoneNumber",
+            "baseName": "phoneNumber",
             "type": "string"
         },
         {
-            "name": "phoneNumber",
-            "baseName": "phoneNumber",
+            "name": "jobTitle",
+            "baseName": "jobTitle",
             "type": "string"
         },
         {

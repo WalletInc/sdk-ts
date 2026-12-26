@@ -1,6 +1,6 @@
 /**
  * wallet-api
- * Wallet Inc. API reference.  **Spec version 2.77.1**, built 2026-12-24T19:37:13.239Z
+ * Wallet Inc. API reference.  **Spec version 2.77.1**, built 2026-12-26T07:05:53.502Z
  *
  * The version of the OpenAPI document: 2.77.1
  * Contact: development@wallet.inc
@@ -26,6 +26,7 @@ export class PickA2PApplicationSubmissionExcludeKeyofA2PApplicationSubmissionSto
     'firstName': string;
     'lastName': string;
     'email': string;
+    'phoneNumber': string;
     'businessClassification': BusinessClassification;
     'businessIndustry': BusinessIndustry;
     'taxIDType': BusinessRegistrationIdentifier;
@@ -45,7 +46,6 @@ export class PickA2PApplicationSubmissionExcludeKeyofA2PApplicationSubmissionSto
     'state': string;
     'postalCode': string;
     'country': string;
-    'phoneNumber': string;
     'privacyPolicyUrl'?: string;
     'isTwilioTermsRead': boolean;
     'isWalletSmsTermsRead': boolean;
@@ -73,6 +73,11 @@ export class PickA2PApplicationSubmissionExcludeKeyofA2PApplicationSubmissionSto
         {
             "name": "email",
             "baseName": "email",
+            "type": "string"
+        },
+        {
+            "name": "phoneNumber",
+            "baseName": "phoneNumber",
             "type": "string"
         },
         {
@@ -168,11 +173,6 @@ export class PickA2PApplicationSubmissionExcludeKeyofA2PApplicationSubmissionSto
         {
             "name": "country",
             "baseName": "country",
-            "type": "string"
-        },
-        {
-            "name": "phoneNumber",
-            "baseName": "phoneNumber",
             "type": "string"
         },
         {

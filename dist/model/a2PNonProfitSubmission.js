@@ -25,6 +25,11 @@ A2PNonProfitSubmission.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "phoneNumber",
+        "baseName": "phoneNumber",
+        "type": "any"
+    },
+    {
         "name": "businessClassification",
         "baseName": "businessClassification",
         "type": "BusinessClassificationNonProfit"
@@ -117,11 +122,6 @@ A2PNonProfitSubmission.attributeTypeMap = [
     {
         "name": "country",
         "baseName": "country",
-        "type": "any"
-    },
-    {
-        "name": "phoneNumber",
-        "baseName": "phoneNumber",
         "type": "any"
     },
     {

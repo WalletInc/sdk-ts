@@ -6,8 +6,8 @@ export declare class PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmail {
     'employeeID': string;
     'firstName': string;
     'lastName': string;
-    'jobTitle': string;
     'phoneNumber': string;
+    'jobTitle': string;
     'isPublicRepresentative': boolean;
     'walletSequenceNumber': number;
     'department': string;

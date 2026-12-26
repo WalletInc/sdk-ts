@@ -6,8 +6,8 @@ export declare class WTEmployeeUpdate extends null<String, any> {
     'employeeID': any | null;
     'firstName': any | null;
     'lastName': any | null;
-    'jobTitle': any | null;
     'phoneNumber': any | null;
+    'jobTitle': any | null;
     'isPublicRepresentative': any | null;
     'walletSequenceNumber': any | null;
     'department': any | null;

@@ -1,6 +1,6 @@
 /**
  * wallet-api
- * Wallet Inc. API reference.  **Spec version 2.77.1**, built 2026-12-24T19:37:13.239Z
+ * Wallet Inc. API reference.  **Spec version 2.77.1**, built 2026-12-26T07:05:53.502Z
  *
  * The version of the OpenAPI document: 2.77.1
  * Contact: development@wallet.inc
@@ -18,6 +18,7 @@ export class A2PSoleProprietorSubmission {
     'firstName': any | null;
     'lastName': any | null;
     'email': any | null;
+    'phoneNumber': any | null;
     'billingConsent'?: A2PBillingConsent;
     'businessName': any | null;
     'businessType': BusinessTypeSoleProprietorship;
@@ -27,7 +28,6 @@ export class A2PSoleProprietorSubmission {
     'state': any | null;
     'postalCode': any | null;
     'country': any | null;
-    'phoneNumber': any | null;
     'privacyPolicyUrl'?: any | null;
     'isTwilioTermsRead': any | null;
     'isWalletSmsTermsRead': any | null;
@@ -56,6 +56,11 @@ export class A2PSoleProprietorSubmission {
         {
             "name": "email",
             "baseName": "email",
+            "type": "any"
+        },
+        {
+            "name": "phoneNumber",
+            "baseName": "phoneNumber",
             "type": "any"
         },
         {
@@ -101,11 +106,6 @@ export class A2PSoleProprietorSubmission {
         {
             "name": "country",
             "baseName": "country",
-            "type": "any"
-        },
-        {
-            "name": "phoneNumber",
-            "baseName": "phoneNumber",
             "type": "any"
         },
         {

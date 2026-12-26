@@ -25,6 +25,11 @@ PickA2PApplicationSubmissionExcludeKeyofA2PApplicationSubmissionStockExchangeOrS
         "type": "string"
     },
     {
+        "name": "phoneNumber",
+        "baseName": "phoneNumber",
+        "type": "string"
+    },
+    {
         "name": "businessClassification",
         "baseName": "businessClassification",
         "type": "BusinessClassification"
@@ -117,11 +122,6 @@ PickA2PApplicationSubmissionExcludeKeyofA2PApplicationSubmissionStockExchangeOrS
     {
         "name": "country",
         "baseName": "country",
-        "type": "string"
-    },
-    {
-        "name": "phoneNumber",
-        "baseName": "phoneNumber",
         "type": "string"
     },
     {

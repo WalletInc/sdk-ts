@@ -8,6 +8,7 @@ export declare class A2PGovernmentSubmission {
     'firstName': any | null;
     'lastName': any | null;
     'email': any | null;
+    'phoneNumber': any | null;
     'businessClassification': BusinessClassificationGovernment;
     'businessIndustry': BusinessIndustryGOVERNMENT;
     'taxIDType': BusinessRegistrationIdentifier;
@@ -27,7 +28,6 @@ export declare class A2PGovernmentSubmission {
     'state': any | null;
     'postalCode': any | null;
     'country': any | null;
-    'phoneNumber': any | null;
     'privacyPolicyUrl'?: any | null;
     'isTwilioTermsRead': any | null;
     'isWalletSmsTermsRead': any | null;

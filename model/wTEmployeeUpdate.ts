@@ -1,6 +1,6 @@
 /**
  * wallet-api
- * Wallet Inc. API reference.  **Spec version 2.77.1**, built 2026-12-24T19:37:13.239Z
+ * Wallet Inc. API reference.  **Spec version 2.77.1**, built 2026-12-26T07:05:53.502Z
  *
  * The version of the OpenAPI document: 2.77.1
  * Contact: development@wallet.inc
@@ -20,8 +20,8 @@ export class WTEmployeeUpdate extends null<String, any> {
     'employeeID': any | null;
     'firstName': any | null;
     'lastName': any | null;
-    'jobTitle': any | null;
     'phoneNumber': any | null;
+    'jobTitle': any | null;
     'isPublicRepresentative': any | null;
     'walletSequenceNumber': any | null;
     'department': any | null;
@@ -53,13 +53,13 @@ export class WTEmployeeUpdate extends null<String, any> {
             "type": "any"
         },
         {
-            "name": "jobTitle",
-            "baseName": "jobTitle",
+            "name": "phoneNumber",
+            "baseName": "phoneNumber",
             "type": "any"
         },
         {
-            "name": "phoneNumber",
-            "baseName": "phoneNumber",
+            "name": "jobTitle",
+            "baseName": "jobTitle",
             "type": "any"
         },
         {

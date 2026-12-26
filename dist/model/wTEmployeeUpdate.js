@@ -25,13 +25,13 @@ WTEmployeeUpdate.attributeTypeMap = [
         "type": "any"
     },
     {
-        "name": "jobTitle",
-        "baseName": "jobTitle",
+        "name": "phoneNumber",
+        "baseName": "phoneNumber",
         "type": "any"
     },
     {
-        "name": "phoneNumber",
-        "baseName": "phoneNumber",
+        "name": "jobTitle",
+        "baseName": "jobTitle",
         "type": "any"
     },
     {

@@ -4,6 +4,7 @@ export declare class PickA2PBaseIntakeExcludeKeyofA2PBaseIntakeBusinessClassific
     'firstName': string;
     'lastName': string;
     'email': string;
+    'phoneNumber': string;
     'billingConsent'?: A2PBillingConsent;
     'businessName': string;
     'businessType': BusinessType;
@@ -13,7 +14,6 @@ export declare class PickA2PBaseIntakeExcludeKeyofA2PBaseIntakeBusinessClassific
     'state': string;
     'postalCode': string;
     'country': string;
-    'phoneNumber': string;
     'privacyPolicyUrl'?: string;
     'isTwilioTermsRead': boolean;
     'isWalletSmsTermsRead': boolean;
