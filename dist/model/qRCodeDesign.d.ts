@@ -1,8 +1,12 @@
 import { AmenityId } from './amenityId';
 export declare class QRCodeDesign extends null<String, any> {
     'name': any | null;
-    'serializedJsonConfiguration': object;
-    'serializedJsonBorder'?: object;
+    'serializedJsonConfiguration': {
+        [key: string]: any;
+    };
+    'serializedJsonBorder'?: {
+        [key: string]: any;
+    };
     'id': AmenityId;
     'createdAt': Date;
     'updatedAt': Date;

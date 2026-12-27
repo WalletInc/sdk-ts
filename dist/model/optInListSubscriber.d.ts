@@ -16,6 +16,7 @@ export declare class OptInListSubscriber extends null<String, any> {
     'updatedAt': any | null;
     'isActive': any | null;
     'optedStatus'?: any | null;
+    'isPendingReconfirmation'?: any | null;
     'source'?: SSOptInSource;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

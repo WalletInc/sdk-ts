@@ -152,7 +152,7 @@ Employee.attributeTypeMap = [
     {
         "name": "schedule",
         "baseName": "schedule",
-        "type": "object"
+        "type": "{ [key: string]: any; }"
     },
     {
         "name": "isEmailNotificationDisabled",

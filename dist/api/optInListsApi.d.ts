@@ -33,7 +33,7 @@ export declare class OptInListsApi {
     setDefaultAuthentication(auth: Authentication): void;
     setApiKey(key: OptInListsApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
-    countOptInListSubscribers(listID: string, isSubscribed?: boolean, isPendingAge21Verification?: boolean, isArchiveIncluded?: boolean, startDate?: Date, endDate?: Date, options?: {
+    countOptInListSubscribers(listID: string, isSubscribed?: boolean, isPendingAge21Verification?: boolean, isArchiveIncluded?: boolean, startDate?: Date, endDate?: Date, isPendingReconfirmation?: boolean, options?: {
         headers: {
             [name: string]: string;
         };
@@ -105,7 +105,7 @@ export declare class OptInListsApi {
         response: http.IncomingMessage;
         body: Array<OptInListSource>;
     }>;
-    fetchOptInListSubscribers(listID: string, isSubscribed?: boolean, isPendingAge21Verification?: boolean, isArchiveIncluded?: boolean, options?: {
+    fetchOptInListSubscribers(listID: string, isSubscribed?: boolean, isPendingAge21Verification?: boolean, isArchiveIncluded?: boolean, isPendingReconfirmation?: boolean, options?: {
         headers: {
             [name: string]: string;
         };
@@ -113,7 +113,7 @@ export declare class OptInListsApi {
         response: http.IncomingMessage;
         body: Array<OptInListSubscriber>;
     }>;
-    fetchOptInListSubscribersByPage(listID: string, pageSize?: number, pageNum?: number, isSubscribed?: boolean, isPendingAge21Verification?: boolean, isArchiveIncluded?: boolean, options?: {
+    fetchOptInListSubscribersByPage(listID: string, pageSize?: number, pageNum?: number, isSubscribed?: boolean, isPendingAge21Verification?: boolean, isArchiveIncluded?: boolean, isPendingReconfirmation?: boolean, options?: {
         headers: {
             [name: string]: string;
         };

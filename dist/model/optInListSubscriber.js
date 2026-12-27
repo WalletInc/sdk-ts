@@ -80,6 +80,11 @@ OptInListSubscriber.attributeTypeMap = [
         "type": "any"
     },
     {
+        "name": "isPendingReconfirmation",
+        "baseName": "isPendingReconfirmation",
+        "type": "any"
+    },
+    {
         "name": "source",
         "baseName": "Source",
         "type": "SSOptInSource"

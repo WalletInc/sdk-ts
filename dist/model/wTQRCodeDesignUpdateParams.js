@@ -17,12 +17,12 @@ WTQRCodeDesignUpdateParams.attributeTypeMap = [
     {
         "name": "serializedJsonConfiguration",
         "baseName": "serializedJsonConfiguration",
-        "type": "object"
+        "type": "{ [key: string]: any; }"
     },
     {
         "name": "serializedJsonBorder",
         "baseName": "serializedJsonBorder",
-        "type": "object"
+        "type": "{ [key: string]: any; }"
     }
 ];
 //# sourceMappingURL=wTQRCodeDesignUpdateParams.js.map

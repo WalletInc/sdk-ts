@@ -32,7 +32,9 @@ export declare class WTEmployee extends null<String, any> {
     'failedLoginAttempts'?: any | null;
     'lastLoginDate'?: any | null;
     'cfuvid'?: any | null;
-    'schedule'?: object;
+    'schedule'?: {
+        [key: string]: any;
+    };
     'isEmailNotificationDisabled'?: any | null;
     'chromeTheme'?: EmployeeChromeTheme;
     'isPageTipsDisabled'?: any | null;

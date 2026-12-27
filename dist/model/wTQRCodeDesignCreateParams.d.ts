@@ -1,7 +1,11 @@
 export declare class WTQRCodeDesignCreateParams extends null<String, any> {
     'name': any | null;
-    'serializedJsonConfiguration': object;
-    'serializedJsonBorder'?: object;
+    'serializedJsonConfiguration': {
+        [key: string]: any;
+    };
+    'serializedJsonBorder'?: {
+        [key: string]: any;
+    };
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

@@ -69,7 +69,7 @@ class OptInListsApi {
     addInterceptor(interceptor) {
         this.interceptors.push(interceptor);
     }
-    countOptInListSubscribers(listID, isSubscribed, isPendingAge21Verification, isArchiveIncluded, startDate, endDate, options = { headers: {} }) {
+    countOptInListSubscribers(listID, isSubscribed, isPendingAge21Verification, isArchiveIncluded, startDate, endDate, isPendingReconfirmation, options = { headers: {} }) {
         return __awaiter(this, void 0, void 0, function* () {
             const localVarPath = this.basePath + '/v2/sms/optInList/subscribers/count/{listID}'
                 .replace('{' + 'listID' + '}', encodeURIComponent(String(listID)));
@@ -100,6 +100,9 @@ class OptInListsApi {
             }
             if (endDate !== undefined) {
                 localVarQueryParameters['endDate'] = models_1.ObjectSerializer.serialize(endDate, "Date");
+            }
+            if (isPendingReconfirmation !== undefined) {
+                localVarQueryParameters['isPendingReconfirmation'] = models_1.ObjectSerializer.serialize(isPendingReconfirmation, "boolean");
             }
             Object.assign(localVarHeaderParams, options.headers);
             let localVarUseFormData = false;
@@ -670,7 +673,7 @@ class OptInListsApi {
             });
         });
     }
-    fetchOptInListSubscribers(listID, isSubscribed, isPendingAge21Verification, isArchiveIncluded, options = { headers: {} }) {
+    fetchOptInListSubscribers(listID, isSubscribed, isPendingAge21Verification, isArchiveIncluded, isPendingReconfirmation, options = { headers: {} }) {
         return __awaiter(this, void 0, void 0, function* () {
             const localVarPath = this.basePath + '/v2/sms/optInList/subscribers/{listID}'
                 .replace('{' + 'listID' + '}', encodeURIComponent(String(listID)));
@@ -695,6 +698,9 @@ class OptInListsApi {
             }
             if (isArchiveIncluded !== undefined) {
                 localVarQueryParameters['isArchiveIncluded'] = models_1.ObjectSerializer.serialize(isArchiveIncluded, "boolean");
+            }
+            if (isPendingReconfirmation !== undefined) {
+                localVarQueryParameters['isPendingReconfirmation'] = models_1.ObjectSerializer.serialize(isPendingReconfirmation, "boolean");
             }
             Object.assign(localVarHeaderParams, options.headers);
             let localVarUseFormData = false;
@@ -743,7 +749,7 @@ class OptInListsApi {
             });
         });
     }
-    fetchOptInListSubscribersByPage(listID, pageSize, pageNum, isSubscribed, isPendingAge21Verification, isArchiveIncluded, options = { headers: {} }) {
+    fetchOptInListSubscribersByPage(listID, pageSize, pageNum, isSubscribed, isPendingAge21Verification, isArchiveIncluded, isPendingReconfirmation, options = { headers: {} }) {
         return __awaiter(this, void 0, void 0, function* () {
             const localVarPath = this.basePath + '/v2/sms/optInList/subscribers/page/{listID}'
                 .replace('{' + 'listID' + '}', encodeURIComponent(String(listID)));
@@ -774,6 +780,9 @@ class OptInListsApi {
             }
             if (isArchiveIncluded !== undefined) {
                 localVarQueryParameters['isArchiveIncluded'] = models_1.ObjectSerializer.serialize(isArchiveIncluded, "boolean");
+            }
+            if (isPendingReconfirmation !== undefined) {
+                localVarQueryParameters['isPendingReconfirmation'] = models_1.ObjectSerializer.serialize(isPendingReconfirmation, "boolean");
             }
             Object.assign(localVarHeaderParams, options.headers);
             let localVarUseFormData = false;
